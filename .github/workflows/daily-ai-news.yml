@@ -29,6 +29,7 @@ jobs:
       - name: 最新AIニュースを収集・要約
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python scripts/fetch_and_summarize.py
 
       - name: 更新されたニュースデータをコミット＆プッシュ
