@@ -14,6 +14,7 @@ import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -34,10 +35,12 @@ LOOKBACK_HOURS = 54
 MAX_ARCHIVE_DAYS = 30
 TARGET_ARTICLE_COUNT = 6
 
-FALLBACK_MODELS = [
+PRIORITY_MODELS = [
+    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3-flash",
+    "gemini-3-flash-preview",
     "gemini-flash-latest",
-    "gemini-2.5-flash",
-    "gemini-2.5-flash-lite",
 ]
 
 VALID_CATEGORIES = {
@@ -352,26 +355,36 @@ def _extract_version(model_name: str) -> float:
 
 
 def discover_available_models(api_key: str) -> list[str]:
-    """現在このAPIキーで利用可能な generateContent 対応モデル一覧を自動取得する"""
-    url = "https://generativelanguage.googleapis.com/v1beta/models"
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": USER_AGENT,
-            "x-goog-api-key": api_key,
-        },
-        method="GET",
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        err_body = exc.read().decode("utf-8", errors="replace")[:500]
-        log(f"[WARN] モデル一覧の自動取得に失敗 HTTP {exc.code}: {err_body}")
-        return []
-    except Exception as exc:
-        log(f"[WARN] モデル一覧の自動取得に失敗: {exc}")
-        return []
+    """現在このAPIキーで利用可能な generateContent 対応モデル一覧を全ページ自動取得する"""
+    all_models: list[dict[str, Any]] = []
+    next_token = ""
+
+    for _ in range(5):
+        url = "https://generativelanguage.googleapis.com/v1beta/models?pageSize=200"
+        if next_token:
+            url += f"&pageToken={urllib.parse.quote(next_token)}"
+        req = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": USER_AGENT,
+                "x-goog-api-key": api_key,
+            },
+            method="GET",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            all_models.extend(data.get("models", []))
+            next_token = str(data.get("nextPageToken") or "").strip()
+            if not next_token:
+                break
+        except urllib.error.HTTPError as exc:
+            err_body = exc.read().decode("utf-8", errors="replace")[:500]
+            log(f"[WARN] モデル一覧の自動取得に失敗 HTTP {exc.code}: {err_body}")
+            break
+        except Exception as exc:
+            log(f"[WARN] モデル一覧の自動取得に失敗: {exc}")
+            break
 
     skip_tokens = (
         "tts",
@@ -383,9 +396,10 @@ def discover_available_models(api_key: str) -> list[str]:
         "deep-research",
         "thinking",
         "vision",
+        "exp-",
     )
     supported: list[str] = []
-    for m in data.get("models", []):
+    for m in all_models:
         methods = m.get("supportedGenerationMethods") or []
         if "generateContent" not in methods:
             continue
@@ -399,23 +413,25 @@ def discover_available_models(api_key: str) -> list[str]:
             continue
         supported.append(name)
 
-    def priority(name: str) -> tuple[int, float, str]:
+    def priority(name: str) -> tuple[float, int, str]:
         lower = name.lower()
-        ver = -_extract_version(lower)
+        ver = _extract_version(lower)
+        # 新しいバージョン（例: 3.5 > 3.0 > 2.5）を最優先、同バージョン内では flash > flash-lite > pro
         if lower == "gemini-flash-latest":
-            return (0, ver, lower)
-        if "flash" in lower and "lite" not in lower and "preview" not in lower and "exp" not in lower:
-            return (1, ver, lower)
-        if "flash-lite" in lower and "preview" not in lower and "exp" not in lower:
-            return (2, ver, lower)
-        if "flash" in lower:
-            return (3, ver, lower)
-        if "pro" in lower and "preview" not in lower and "exp" not in lower:
-            return (4, ver, lower)
-        return (5, ver, lower)
+            return (-99.0, 0, lower)
+        tier = 5
+        if "flash" in lower and "lite" not in lower and "preview" not in lower:
+            tier = 1
+        elif "flash-lite" in lower and "preview" not in lower:
+            tier = 2
+        elif "flash" in lower:
+            tier = 3
+        elif "pro" in lower and "preview" not in lower:
+            tier = 4
+        return (-ver, tier, lower)
 
     supported.sort(key=priority)
-    log(f"[INFO] 利用可能なGeminiモデル(優先順・上位8件): {supported[:8]}")
+    log(f"[INFO] 利用可能なGeminiモデル(最新優先・上位10件): {supported[:10]}")
     return supported
 
 
@@ -424,7 +440,7 @@ def call_gemini_api(prompt: str, api_key: str) -> dict[str, Any]:
     discovered = discover_available_models(api_key)
 
     models: list[str] = []
-    for m in ([env_model] if env_model else []) + discovered[:6] + FALLBACK_MODELS:
+    for m in ([env_model] if env_model else []) + PRIORITY_MODELS + discovered[:12]:
         if m and m not in models:
             models.append(m)
 
@@ -438,7 +454,10 @@ def call_gemini_api(prompt: str, api_key: str) -> dict[str, Any]:
     body = json.dumps(payload).encode("utf-8")
 
     last_error: Exception | None = None
-    for model in models:
+    idx = 0
+    while idx < len(models):
+        model = models[idx]
+        idx += 1
         endpoint = (
             f"https://generativelanguage.googleapis.com/v1beta/models/"
             f"{model}:generateContent"
@@ -475,6 +494,11 @@ def call_gemini_api(prompt: str, api_key: str) -> dict[str, Any]:
         except urllib.error.HTTPError as exc:
             err_body = exc.read().decode("utf-8", errors="replace")[:500]
             log(f"[WARN] モデル {model} でHTTPエラー {exc.code}: {err_body}")
+            # エラー文に推奨モデル（例: models/gemini-3.5-flash-lite）が書かれていれば自動追加
+            for suggested in re.findall(r"models/(gemini-[a-z0-9.-]+)", err_body):
+                suggested = suggested.rstrip(".")
+                if suggested and suggested not in models:
+                    models.insert(idx, suggested)
             last_error = exc
         except Exception as exc:
             log(f"[WARN] モデル {model} でエラー: {exc}")
