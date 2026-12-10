@@ -34,10 +34,10 @@ LOOKBACK_HOURS = 54
 MAX_ARCHIVE_DAYS = 30
 TARGET_ARTICLE_COUNT = 6
 
-DEFAULT_MODELS = [
+FALLBACK_MODELS = [
+    "gemini-flash-latest",
     "gemini-2.5-flash",
     "gemini-2.5-flash-lite",
-    "gemini-2.0-flash",
 ]
 
 VALID_CATEGORIES = {
@@ -51,6 +51,10 @@ USER_AGENT = (
     "Mozilla/5.0 (compatible; AINewsMorningBot/1.0; "
     "+https://github.com/actions)"
 )
+
+
+def log(msg: str) -> None:
+    print(msg, flush=True)
 
 
 def clean_html(text: str | None) -> str:
@@ -228,9 +232,9 @@ def collect_candidates(now_jst: datetime, excluded_urls: set[str]) -> list[dict[
         try:
             raw = fetch_url(url)
             parsed = parse_feed(raw, feed)
-            print(f"[OK] {name}: {len(parsed)}件取得")
+            log(f"[OK] {name}: {len(parsed)}件取得")
         except Exception as exc:
-            print(f"[WARN] {name} の取得に失敗しました: {exc}", file=sys.stderr)
+            log(f"[WARN] {name} の取得に失敗しました: {exc}")
             continue
 
         for item in parsed:
@@ -303,7 +307,7 @@ def build_prompt(candidates: list[dict[str, Any]], today_str: str) -> str:
 4. **正確性**: 候補のタイトル・概要に書かれていない数値や事実を捏造しない。英語記事は自然な日本語に翻訳・要約する。
 5. **スマホ最適化**:
    - `title`: 30〜42文字程度のわかりやすい日本語見出し
-   - `summary_points`: 必ず **3行（要素数3の配列）**。各行35〜55文字程度で、体言止めや簡潔な常体・ですます調を統一して読みやすく（丁寧なです・ます調推奨）
+   - `summary_points`: 必ず **3行（要素数3の配列）**。各行35〜55文字程度で、丁寧なです・ます調で読みやすく
    - `why_it_matters`: 「押さえどころ」として、なぜ重要か・生活や仕事にどう関わるかを1〜2文（60〜95文字程度）で解説
    - `morning_brief`: 今日のAI界隈の全体感をひとことで掴める導入コメント（2文、70〜110文字程度）
 6. **URLと公開日時**: 必ず候補リスト内の `url` と `published_at` をそのまま正確に引き継ぐ。
@@ -337,11 +341,92 @@ def build_prompt(candidates: list[dict[str, Any]], today_str: str) -> str:
 """
 
 
+def _extract_version(model_name: str) -> float:
+    m = re.search(r"gemini-(\d+(?:\.\d+)?)", model_name.lower())
+    if m:
+        try:
+            return float(m.group(1))
+        except ValueError:
+            pass
+    return 0.0
+
+
+def discover_available_models(api_key: str) -> list[str]:
+    """現在このAPIキーで利用可能な generateContent 対応モデル一覧を自動取得する"""
+    url = "https://generativelanguage.googleapis.com/v1beta/models"
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": USER_AGENT,
+            "x-goog-api-key": api_key,
+        },
+        method="GET",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        err_body = exc.read().decode("utf-8", errors="replace")[:500]
+        log(f"[WARN] モデル一覧の自動取得に失敗 HTTP {exc.code}: {err_body}")
+        return []
+    except Exception as exc:
+        log(f"[WARN] モデル一覧の自動取得に失敗: {exc}")
+        return []
+
+    skip_tokens = (
+        "tts",
+        "image",
+        "audio",
+        "embedding",
+        "robotics",
+        "computer-use",
+        "deep-research",
+        "thinking",
+        "vision",
+    )
+    supported: list[str] = []
+    for m in data.get("models", []):
+        methods = m.get("supportedGenerationMethods") or []
+        if "generateContent" not in methods:
+            continue
+        name = str(m.get("name") or "")
+        if name.startswith("models/"):
+            name = name[len("models/") :]
+        lower = name.lower()
+        if not lower.startswith("gemini-"):
+            continue
+        if any(tok in lower for tok in skip_tokens):
+            continue
+        supported.append(name)
+
+    def priority(name: str) -> tuple[int, float, str]:
+        lower = name.lower()
+        ver = -_extract_version(lower)
+        if lower == "gemini-flash-latest":
+            return (0, ver, lower)
+        if "flash" in lower and "lite" not in lower and "preview" not in lower and "exp" not in lower:
+            return (1, ver, lower)
+        if "flash-lite" in lower and "preview" not in lower and "exp" not in lower:
+            return (2, ver, lower)
+        if "flash" in lower:
+            return (3, ver, lower)
+        if "pro" in lower and "preview" not in lower and "exp" not in lower:
+            return (4, ver, lower)
+        return (5, ver, lower)
+
+    supported.sort(key=priority)
+    log(f"[INFO] 利用可能なGeminiモデル(優先順・上位8件): {supported[:8]}")
+    return supported
+
+
 def call_gemini_api(prompt: str, api_key: str) -> dict[str, Any]:
     env_model = os.environ.get("GEMINI_MODEL", "").strip()
-    models = ([env_model] if env_model else []) + [
-        m for m in DEFAULT_MODELS if m != env_model
-    ]
+    discovered = discover_available_models(api_key)
+
+    models: list[str] = []
+    for m in ([env_model] if env_model else []) + discovered[:6] + FALLBACK_MODELS:
+        if m and m not in models:
+            models.append(m)
 
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
@@ -356,16 +441,19 @@ def call_gemini_api(prompt: str, api_key: str) -> dict[str, Any]:
     for model in models:
         endpoint = (
             f"https://generativelanguage.googleapis.com/v1beta/models/"
-            f"{model}:generateContent?key={api_key}"
+            f"{model}:generateContent"
         )
         req = urllib.request.Request(
             endpoint,
             data=body,
-            headers={"Content-Type": "application/json"},
+            headers={
+                "Content-Type": "application/json",
+                "x-goog-api-key": api_key,
+            },
             method="POST",
         )
         try:
-            print(f"[INFO] Gemini API 呼び出し中: {model}")
+            log(f"[INFO] Gemini API 呼び出し中: {model}")
             with urllib.request.urlopen(req, timeout=90) as resp:
                 result = json.loads(resp.read().decode("utf-8"))
 
@@ -378,22 +466,18 @@ def call_gemini_api(prompt: str, api_key: str) -> dict[str, Any]:
             if not raw_text:
                 raise ValueError("レスポンステキストが空です")
 
-            # 万が一コードフェンスが含まれていた場合に除去
             raw_text = re.sub(r"^```(?:json)?\s*", "", raw_text)
             raw_text = re.sub(r"\s*```$", "", raw_text)
 
             parsed = json.loads(raw_text)
-            print(f"[OK] Gemini API 成功 ({model})")
+            log(f"[OK] Gemini API 成功 ({model})")
             return parsed
         except urllib.error.HTTPError as exc:
             err_body = exc.read().decode("utf-8", errors="replace")[:500]
-            print(
-                f"[WARN] モデル {model} でHTTPエラー {exc.code}: {err_body}",
-                file=sys.stderr,
-            )
+            log(f"[WARN] モデル {model} でHTTPエラー {exc.code}: {err_body}")
             last_error = exc
         except Exception as exc:
-            print(f"[WARN] モデル {model} でエラー: {exc}", file=sys.stderr)
+            log(f"[WARN] モデル {model} でエラー: {exc}")
             last_error = exc
 
     raise RuntimeError(f"すべてのGeminiモデル呼び出しに失敗しました: {last_error}")
@@ -520,30 +604,29 @@ def save_outputs(digest: dict[str, Any]) -> None:
         json.dumps(index_payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
-    print(f"[OK] 保存完了: {LATEST_FILE} / {archive_file}（記事数: {len(digest['articles'])}件）")
+    log(f"[OK] 保存完了: {LATEST_FILE} / {archive_file}（記事数: {len(digest['articles'])}件）")
 
 
 def main() -> int:
-    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    api_key = re.sub(r"\s+", "", os.environ.get("GEMINI_API_KEY", ""))
     if not api_key:
-        print(
+        log(
             "[ERROR] 環境変数 GEMINI_API_KEY が設定されていません。"
-            "GitHub の Settings > Secrets and variables > Actions に登録してください。",
-            file=sys.stderr,
+            "GitHub の Settings > Secrets and variables > Actions に登録してください。"
         )
         return 1
 
     now_jst = datetime.now(JST)
     today_str = now_jst.strftime("%Y-%m-%d")
-    print(f"[INFO] AI朝刊 生成開始: {today_str} ({now_jst.strftime('%H:%M JST')})")
+    log(f"[INFO] AI朝刊 生成開始: {today_str} ({now_jst.strftime('%H:%M JST')})")
 
     excluded_urls = load_recent_covered_urls(today_str, days=3)
     candidates = collect_candidates(now_jst, excluded_urls)
     if not candidates:
-        print("[ERROR] RSSから記事候補を取得できませんでした。", file=sys.stderr)
+        log("[ERROR] RSSから記事候補を取得できませんでした。")
         return 1
 
-    print(f"[INFO] 候補記事 {len(candidates)} 件をGemini APIへ送信します")
+    log(f"[INFO] 候補記事 {len(candidates)} 件をGemini APIへ送信します")
     prompt = build_prompt(candidates, today_str)
     llm_data = call_gemini_api(prompt, api_key)
     digest = sanitize_digest(llm_data, candidates, now_jst)
