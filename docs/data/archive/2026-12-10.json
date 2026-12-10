@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10T06:30:00+09:00",
+  "estimated_minutes": 3,
+  "is_sample": true,
+  "morning_brief": "これは初期サンプル画面です。GitHub Actions を1回実行すると、毎朝6:30ごろ最新AIニュースへ自動更新され、通勤中に3分でサクッと確認できます。",
+  "articles": [
+    {
+      "id": "sample-01",
+      "title": "次世代マルチモーダルAIモデルが公開、推論速度とコスト効率が大幅向上",
+      "category": "最新モデル",
+      "importance": 3,
+      "reading_seconds": 35,
+      "summary_points": [
+        "テキスト・画像・音声を統合処理できる最新フラッグシップモデルが発表されました。",
+        "従来比で応答速度が約2倍に向上し、API利用コストも大幅に引き下げられています。",
+        "無料プランのユーザーにも順次ロールアウトされる予定です。"
+      ],
+      "why_it_matters": "日常の調べものや資料作成のレスポンスがさらに高速化され、実用ハードルが一段下がります。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "published_at": "2026-12-10T05:00:00+09:00"
+    },
+    {
+      "id": "sample-02",
+      "title": "会議議事録からタスク登録まで全自動化する無料AIアシスタントが話題",
+      "category": "注目ツール",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "オンライン会議の音声をリアルタイム文字起こしし、決定事項を自動抽出します。",
+        "担当者別のToDoリストを生成し、カレンダーやチャットへ直接連携できます。",
+        "日本語の専門用語認識精度も大幅に改善されました。"
+      ],
+      "why_it_matters": "議事録作成の手間を数分からゼロに近づけられるため、すぐ仕事に取り入れやすい領域です。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "published_at": "2026-12-10T03:30:00+09:00"
+    },
+    {
+      "id": "sample-03",
+      "title": "国内企業の生成AI導入率が過去最高に、業務定着の鍵は「専用ワークフロー化」",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "最新調査で国内中堅・大手企業の生成AI活用が実験段階から本格運用へ移行しています。",
+        "単発チャット利用だけでなく、社内データ連携や定型業務の自動化が成果を上げています。",
+        "一方で社員のリテラシー差を埋める社内ガイドライン整備が課題となっています。"
+      ],
+      "why_it_matters": "「AIをどう使うか」から「どの業務に組み込むか」へフェーズが移りつつあります。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/",
+      "published_at": "2026-12-09T22:00:00+09:00"
+    },
+    {
+      "id": "sample-04",
+      "title": "オープンソースの軽量推論モデルがノートPC単体で高速動作を実現",
+      "category": "開発・技術",
+      "importance": 1,
+      "reading_seconds": 25,
+      "summary_points": [
+        "量子化技術の改善により、小型モデルながら従来の中規模モデル並みの精度を達成しました。",
+        "ローカル環境でオフライン動作できるため、機密データの処理にも活用しやすくなっています。",
+        "主要フレームワーク向けの実行レシピも同時に公開されました。"
+      ],
+      "why_it_matters": "クラウドAPIに頼らず手元の端末で完結するローカルAIの実用範囲が広がっています。",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "published_at": "2026-12-09T19:00:00+09:00"
+    }
+  ]
+}

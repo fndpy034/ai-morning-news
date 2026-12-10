@@ -1,0 +1,52 @@
+{
+  "feeds": [
+    {
+      "name": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/search?q=(%E7%94%9F%E6%88%90AI+OR+ChatGPT+OR+Gemini+OR+Claude+OR+OpenAI)+when:2d&hl=ja&gl=JP&ceid=JP:ja",
+      "lang": "ja",
+      "category_hint": "ビジネス・動向"
+    },
+    {
+      "name": "ITmedia AI+",
+      "url": "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml",
+      "lang": "ja",
+      "category_hint": "ビジネス・動向"
+    },
+    {
+      "name": "Zenn (AIトピック)",
+      "url": "https://zenn.dev/topics/ai/feed",
+      "lang": "ja",
+      "category_hint": "開発・技術"
+    },
+    {
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/rss.xml",
+      "lang": "en",
+      "category_hint": "最新モデル"
+    },
+    {
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/rss/",
+      "lang": "en",
+      "category_hint": "最新モデル"
+    },
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "lang": "en",
+      "category_hint": "注目ツール"
+    },
+    {
+      "name": "The Verge AI",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "lang": "en",
+      "category_hint": "注目ツール"
+    },
+    {
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "lang": "en",
+      "category_hint": "開発・技術"
+    }
+  ]
+}

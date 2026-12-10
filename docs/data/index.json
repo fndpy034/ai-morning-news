@@ -1,0 +1,12 @@
+{
+  "updated_at": "2026-12-10T06:30:00+09:00",
+  "dates": [
+    {
+      "date": "2026-12-10",
+      "count": 4,
+      "estimated_minutes": 3,
+      "morning_brief": "これは初期サンプル画面です。GitHub Actions を1回実行すると、毎朝6:30ごろ最新AIニュースへ自動更新され、通勤中に3分でサクッと確認できます。",
+      "is_sample": true
+    }
+  ]
+}
