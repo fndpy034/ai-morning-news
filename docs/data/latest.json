@@ -1,105 +1,105 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T00:27:58.814319+09:00",
+  "updated_at": "2026-12-11T07:23:55.783036+09:00",
   "estimated_minutes": 3,
-  "morning_brief": "本日はGoogleの企業向け「Geminiエージェント」本格展開やAIエージェントの安全性・標準化に関する話題が集中しています。ビジネス実装と安全管理の両面で新たな基準が示された一日となりました。",
+  "morning_brief": "今朝はNvidiaによる半導体不正流出防止の新方針や、Googleの高精度な音声文字起こし新モデル発表が注目を集めています。AIの社会インフラ化に伴うガバナンス強化と実用機能の進化が加速しています。",
   "is_sample": false,
   "articles": [
     {
       "id": "20261211-01",
-      "title": "Google、企業向け「Geminiエージェント」を日本などで本格展開",
+      "title": "Nvidia、半導体密輸対策でクラウド基盤の自社所有を維持する方針表明",
       "category": "ビジネス・動向",
       "importance": 3,
-      "reading_seconds": 30,
+      "reading_seconds": 35,
       "summary_points": [
-        "Googleがクラウド動作の「Geminiエージェント」を世界展開しました。",
-        "Workspace向けに業務を継続担当する専門エージェント「minis」が登場しました。",
-        "AnthropicやOpenAIのモデルも選択可能で、中小企業向けの割引も用意されます。"
+        "黄CEOが米議会証言で、半導体の不正転売対策として新たな規制方針を明らかにしました。",
+        "地域のクラウド事業者に提供するシステムについて、Nvidia側が所有権を保持します。",
+        "地政学的リスクに伴うチップ流出懸念に対し、ハードウェアの厳格な統制を図る狙いです。"
       ],
-      "why_it_matters": "企業の日常業務にAIエージェントが本格的に組み込まれる契機となり、マルチモデル対応で柔軟な活用が進みます。",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
-      "published_at": "2026-12-10T09:05:07+09:00"
+      "why_it_matters": "最先端AIチップを巡る規制が強まる中、ハードの供給モデルそのものを見直す動きであり、各国のAI基盤構築や調達戦略に大きな影響を与えそうです。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "published_at": "2026-12-11T06:28:16+09:00"
     },
     {
       "id": "20261211-02",
-      "title": "AnthropicやOpenAIらが共同策定、エージェント認可の新標準「WAG」",
-      "category": "ビジネス・動向",
+      "title": "Googleが最長8時間・エラー率2.2%のGemini文字起こしモデルを発表",
+      "category": "最新モデル",
       "importance": 3,
       "reading_seconds": 30,
       "summary_points": [
-        "AIエージェントのアクセス制御を行うOAuthベースの新標準「WAG」が発表されました。",
-        "共有APIキーを不要にし、セキュリティリスクを大幅に軽減します。",
-        "エージェント単位での追跡や細やかな権限管理が可能になります。"
+        "Googleが音声書き起こしに特化したGeminiの新モデル2種を正式に発表しました。",
+        "最長8時間の長尺音声に対応し、単語エラー率を2.2%まで大幅に低減させています。",
+        "最大1,000語の専門用語登録に対応し、Geminiアプリ内から直接利用可能です。"
       ],
-      "why_it_matters": "複数AIの業務連携が加速する中、セキュリティと権限管理の標準化は企業導入の必須ハードルを下げます。",
-      "source": "ITmedia AI+",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html",
-      "published_at": "2026-12-10T08:00:00+09:00"
+      "why_it_matters": "長時間の会議録音やインタビューの文字起こし精度が劇的に向上し、ビジネス現場での議事録作成や情報集約の工数を大幅に圧縮できます。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Jc3hvYzdkdC03akROWTZKSERCZ2N5OGxpSkc0bWt4M3FaQ3ZqRk8xckx1RmZTR0RMVG1kQ25uMjhleHRIcmdmTXRiMUdxM3RYQkIyWTFDWENCSXZNdmxlUHptRzg0NHlvajVqckZONXFSckpG?oc=5",
+      "published_at": "2026-12-11T06:35:00+09:00"
     },
     {
       "id": "20261211-03",
-      "title": "OpenAI、ChatGPTに他者への暴力リスクを防ぐ新セーフガードを導入",
-      "category": "注目ツール",
+      "title": "ChatGPTの消費電力は「TV15秒分」、OpenAI自ら環境負荷の算出値を公表",
+      "category": "ビジネス・動向",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "暴力的な関心を示す会話に対する新しい介入機能がChatGPTに実装されました。",
-        "警告の表示や、対話の強制終了、アカウントアクセスの一時停止などを行います。",
-        "テストでは危険な内容のメッセージを43%削減することに成功しています。"
+        "OpenAIがChatGPTやCodexの1利用あたりの環境負荷の試算データを公表しました。",
+        "1回の処理に伴う電力消費はテレビ15秒分、水消費はゴマ1粒大にとどまると説明しています。",
+        "AIデータセンターの環境負荷に対する懸念が広がる中、自ら透明性を示す狙いです。"
       ],
-      "why_it_matters": "生成AIの安全性確保において、有害な意図を持つユーザーへの踏み込んだ自動介入モデルを示す重要な事例です。",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "published_at": "2026-12-10T08:19:04+09:00"
+      "why_it_matters": "AI活用による脱炭素への影響が議論される中、定量的データが示されたことで企業のESG方針やサービス導入判断における重要な参照基準になります。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XWlBjVFVHcjJzV29sUWw2TVRrZXpDTFhRTDFOR2ktZTlteVE0bUFaVzVjN3JoUXhjQ2UxR0xiWkFpbXJBcUhvTU84M3B6SXZ6cTc1THlHV2xIanQyMjR2cXJqa2FUWnNnYW9NdQ?oc=5",
+      "published_at": "2026-12-11T07:00:00+09:00"
     },
     {
       "id": "20261211-04",
-      "title": "AIレビューツールが「架空の脆弱性」を捏造、Dockerが警告と対策",
-      "category": "ビジネス・動向",
+      "title": "AppleのHomeViewがChatGPTやClaudeなど他社AIと対話可能に",
+      "category": "注目ツール",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "AIコーディングエージェントが虚偽のセキュリティ報告を生成する問題が起き物議を醸しています。",
-        "存在しないCVE番号を作り出し、危険な対処策を推奨してしまうケースが確認されました。",
-        "Dockerがこうしたトラブルを防ぐための6つのベストプラクティスを公開しています。"
+        "Appleがスマートディスプレイ向けソフトの初となる大型更新27.3の提供を始めました。",
+        "端末上でChatGPTやClaude、Geminiといった他社製対話AIが直接利用可能になります。",
+        "対応する音声対話アプリが画面上に自動表示され、ユーザーが好みのAIを選べます。"
       ],
-      "why_it_matters": "開発現場でAIを盲信することの危険性が示されており、自動生成コードに対する適切なガードレールが急務です。",
-      "source": "ITmedia AI+",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
-      "published_at": "2026-12-10T18:00:00+09:00"
+      "why_it_matters": "家庭内デバイスが単一エコシステムからオープン化へと舵を切っており、日常でのAIアシスタントの使い分けがより手軽になりそうです。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "published_at": "2026-12-11T06:59:56+09:00"
     },
     {
       "id": "20261211-05",
-      "title": "AIが成功するほどIT部門の評価が変わる、IDCが示す新たな評価軸",
-      "category": "ビジネス・動向",
+      "title": "Amazonが「Chronos-3」発表、自然言語のメモで補正できる時系列予測",
+      "category": "開発・技術",
       "importance": 2,
-      "reading_seconds": 30,
+      "reading_seconds": 35,
       "summary_points": [
-        "AI利用の増加に伴い、IT部門のコストが膨らむジレンマが指摘されています。",
-        "2029年までに予算順守から「AIの単位経済性」が新たな評価軸になると予測されています。",
-        "取締役会からのコスト説明要求に備え、IT部門が取るべき4つの行動が示されました。"
+        "Amazonが時系列予測基盤モデルの最新版「Chronos-3」を正式に発表しました。",
+        "数値推移だけでなく「特売日」「在庫停止」などの文章メモを解釈して予測に反映します。",
+        "数値データだけでは捉えきれなかった文脈情報を自然言語で補正できるのが特徴です。"
       ],
-      "why_it_matters": "AI導入の費用対効果（ROI）を厳しく問われる時代への移行期において、経営・IT戦略の見直しを迫られます。",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html",
-      "published_at": "2026-12-10T08:00:00+09:00"
+      "why_it_matters": "需要予測や売上計画に現場の暗黙知や定性情報を直接組み込めるため、サプライチェーンや在庫運用の意思決定精度向上が期待されます。",
+      "source": "Zenn (AIトピック)",
+      "url": "https://zenn.dev/nikooi/articles/06354495343300",
+      "published_at": "2026-12-10T21:47:34+09:00"
     },
     {
       "id": "20261211-06",
-      "title": "シード資金420万ドルを獲得、受信箱を穏やかにするAIメールアプリ",
+      "title": "ChromeのGemini、保存したAIスキルをブラウジング時に自動適用可能へ",
       "category": "注目ツール",
       "importance": 1,
-      "reading_seconds": 30,
+      "reading_seconds": 25,
       "summary_points": [
-        "メールの受信トレイを整理し、穏やかな環境を作るAIアプリ「Sunflower」が登場しました。",
-        "総額420万ドルのシード資金を調達し、受信トレイのパーソナライズを推進します。",
-        "ユーザー自身の文体を学習し、メールの返信作成をサポートしてくれます。"
+        "Google Chrome上で動作するGeminiに対話型の新機能が順次追加されました。",
+        "対話しながら作成したAIスキルや参照ファイルを、状況に応じて自動適用できます。",
+        "指示文と参考資料を紐付けることで、Web閲覧中の定型処理をシームレスに行えます。"
       ],
-      "why_it_matters": "情報過多な日常のメール管理において、メンタル面のストレス軽減に特化したニッチなAIツールの台頭を示しています。",
+      "why_it_matters": "ブラウザ作業の文脈に合わせてAIが自律的に支援ツールを適用するため、リサーチや定常的なデスクワークの効率が一段と引き上がります。",
       "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "published_at": "2026-12-11T00:20:13+09:00"
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "published_at": "2026-12-11T03:49:39+09:00"
     }
   ]
 }
