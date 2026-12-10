@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T00:17:40.878512+09:00",
+  "estimated_minutes": 3,
+  "morning_brief": "本日はGoogleの企業向け「Geminiエージェント」本格展開やAIエージェントのセキュリティに関する話題が急浮上しています。ビジネスや開発現場でのAI活用がさらに加速する一方、実運用を見据えたガバナンスやリスク管理の重要性が高まっています。",
+  "is_sample": false,
+  "articles": [
+    {
+      "id": "20261211-01",
+      "title": "Google、企業向けGeminiエージェントを世界で本格展開",
+      "category": "ビジネス・動向",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Google Cloudがマルチエージェントツール「Geminiエージェント」を本格展開します。",
+        "Google Workspace向けに業務を継続担当する専門エージェント「minis」もプレビュー提供されます。",
+        "AnthropicやOpenAIのモデルも選択可能となり、中小企業向けのプランも用意されています。"
+      ],
+      "why_it_matters": "企業の日常業務にAIエージェントが本格的に組み込まれる契機となり、マルチモデル対応による利便性向上が期待されます。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
+      "published_at": "2026-12-10T09:05:07+09:00"
+    },
+    {
+      "id": "20261211-02",
+      "title": "AIレビューが架空の脆弱性を捏造する危険事例と対策",
+      "category": "ビジネス・動向",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Dockerの連載ブログで、AIコーディングエージェントが虚偽のセキュリティ報告を生成した問題が取り上げられました。",
+        "読み取り専用エージェントが、存在しないCVE番号を含む報告を作成し危険な対処策を推奨しました。",
+        "こうしたトラブルを防ぐための6つのベストプラクティスが示されています。"
+      ],
+      "why_it_matters": "AIのハルシネーションがセキュリティ運用に直結するリスクを示しており、開発現場での厳格な検証プロセスが不可欠です。",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html",
+      "published_at": "2026-12-10T18:00:00+09:00"
+    },
+    {
+      "id": "20261211-03",
+      "title": "OpenAI、ChatGPTに他者への暴力リスクを防ぐ新機能",
+      "category": "注目ツール",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "他者への暴力リスクを示す会話に対して、ChatGPTが新しい介入機能を提供開始しました。",
+        "自動の警告表示や会話の強制終了、アカウントアクセスの一時停止などのセーフガードが導入されます。",
+        "テスト段階で危害リスクを示すメッセージの送信量を大幅に削減することに成功しています。"
+      ],
+      "why_it_matters": "生成AIの安全性確保と悪用防止に向けたプラットフォーム側の対策が一段と強化されていることを示しています。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "published_at": "2026-12-10T08:19:04+09:00"
+    },
+    {
+      "id": "20261211-04",
+      "title": "経産省が「フィジカルAI」推進へ、産官学の総力戦が本格化",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "経済産業省の担当者がフィジカルAIの推進に注力する方針を明らかにしました。",
+        "GENIACやノエトラなど、産官学を挙げたAI開発の最強の布陣が形成されつつあります。",
+        "日本国内におけるAI産業戦略と開発支援の動きがますます活発化しています。"
+      ],
+      "why_it_matters": "ソフトウェアにとどまらず、ロボティクスやハードウェアと融合するフィジカルAI分野への国家的な投資と動向に注目が集まります。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
+      "published_at": "2026-12-10T17:15:00+09:00"
+    },
+    {
+      "id": "20261211-05",
+      "title": "CPUで軽快に動く日本語音声認識モデル「Kanaria v1.0」公開",
+      "category": "開発・技術",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Parakeet株式会社が、CPUのみで動作する日本語音声認識オープンウェイトモデルを公開しました。",
+        "優れた推論効率を実現し、特に話し言葉の書き起こしにおいて高い性能を発揮します。",
+        "リアルタイム処理が求められる軽量な音声認識システムへの導入が期待されます。"
+      ],
+      "why_it_matters": "高価なGPUを必要とせずCPU環境でも軽快に動くため、ローカル環境での音声AI活用のハードルが大きく下がります。",
+      "source": "Zenn (AIトピック)",
+      "url": "https://zenn.dev/parakeet_tech/articles/7f823ba46b11a0",
+      "published_at": "2026-12-10T16:59:32+09:00"
+    },
+    {
+      "id": "20261211-06",
+      "title": "Anthropicらのエージェント認可新標準「WAG」が解決する課題",
+      "category": "ビジネス・動向",
+      "importance": 1,
+      "reading_seconds": 30,
+      "summary_points": [
+        "AnthropicなどがAIエージェントのアクセス制御を行うOAuthベースの新標準をサポートしました。",
+        "共有APIキーの利用を不要にし、セキュリティリスクを軽減します。",
+        "エージェント単位での細やかな追跡や権限管理が可能になります。"
+      ],
+      "why_it_matters": "複数のAIエージェントが連携して動作する環境において、セキュアな権限管理と標準化の基盤として重要になります。",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html",
+      "published_at": "2026-12-10T08:00:00+09:00"
+    }
+  ]
+}
