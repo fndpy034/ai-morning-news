@@ -7,9 +7,11 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
-  group: daily-ai-news
+  group: pages
   cancel-in-progress: false
 
 jobs:
@@ -41,3 +43,22 @@ jobs:
             git commit -m "chore: update AI news digest (${DATE_JST})"
             git push
           fi
+
+      - name: Pages設定を初期化
+        uses: actions/configure-pages@v5
+
+      - name: 公開ファイル(docs)をアップロード
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: update-news
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: GitHub Pages へ公開
+        id: deployment
+        uses: actions/deploy-pages@v4
