@@ -1,0 +1,43 @@
+name: Daily AI News Digest
+
+on:
+  schedule:
+    - cron: '15 21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-ai-news
+  cancel-in-progress: false
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: リポジトリを取得
+        uses: actions/checkout@v4
+
+      - name: Pythonをセットアップ
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 最新AIニュースを収集・要約
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/fetch_and_summarize.py
+
+      - name: 更新されたニュースデータをコミット＆プッシュ
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/
+          if git diff --staged --quiet; then
+            echo "変更なしのためコミットをスキップしました"
+          else
+            DATE_JST=$(TZ=Asia/Tokyo date +"%Y-%m-%d")
+            git commit -m "chore: update AI news digest (${DATE_JST})"
+            git push
+          fi
