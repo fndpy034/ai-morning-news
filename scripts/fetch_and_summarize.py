@@ -13,6 +13,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -36,11 +37,11 @@ MAX_ARCHIVE_DAYS = 30
 TARGET_ARTICLE_COUNT = 6
 
 PRIORITY_MODELS = [
+    "gemini-flash-latest",
     "gemini-3.5-flash",
     "gemini-3.5-flash-lite",
-    "gemini-3-flash",
+    "gemini-3.1-flash-lite",
     "gemini-3-flash-preview",
-    "gemini-flash-latest",
 ]
 
 VALID_CATEGORIES = {
@@ -396,6 +397,7 @@ def discover_available_models(api_key: str) -> list[str]:
         "deep-research",
         "thinking",
         "vision",
+        "transcribe",
         "exp-",
     )
     supported: list[str] = []
@@ -454,55 +456,74 @@ def call_gemini_api(prompt: str, api_key: str) -> dict[str, Any]:
     body = json.dumps(payload).encode("utf-8")
 
     last_error: Exception | None = None
-    idx = 0
-    while idx < len(models):
-        model = models[idx]
-        idx += 1
-        endpoint = (
-            f"https://generativelanguage.googleapis.com/v1beta/models/"
-            f"{model}:generateContent"
-        )
-        req = urllib.request.Request(
-            endpoint,
-            data=body,
-            headers={
-                "Content-Type": "application/json",
-                "x-goog-api-key": api_key,
-            },
-            method="POST",
-        )
-        try:
-            log(f"[INFO] Gemini API 呼び出し中: {model}")
-            with urllib.request.urlopen(req, timeout=90) as resp:
-                result = json.loads(resp.read().decode("utf-8"))
+    retry_delays = [0, 12, 25]
+    candidate_models = list(models)
 
-            candidates = result.get("candidates") or []
-            if not candidates:
-                raise ValueError(f"candidatesが空です: {result}")
+    for round_num, delay in enumerate(retry_delays, start=1):
+        if delay > 0:
+            log(f"[INFO] 混雑(503)のため {delay} 秒待機してから再試行します (第{round_num}ラウンド)...")
+            time.sleep(delay)
 
-            parts = candidates[0].get("content", {}).get("parts", [])
-            raw_text = "".join(p.get("text", "") for p in parts).strip()
-            if not raw_text:
-                raise ValueError("レスポンステキストが空です")
+        next_round_models: list[str] = []
+        idx = 0
+        while idx < len(candidate_models):
+            model = candidate_models[idx]
+            idx += 1
+            endpoint = (
+                f"https://generativelanguage.googleapis.com/v1beta/models/"
+                f"{model}:generateContent"
+            )
+            req = urllib.request.Request(
+                endpoint,
+                data=body,
+                headers={
+                    "Content-Type": "application/json",
+                    "x-goog-api-key": api_key,
+                },
+                method="POST",
+            )
+            try:
+                log(f"[INFO] Gemini API 呼び出し中: {model}")
+                with urllib.request.urlopen(req, timeout=90) as resp:
+                    result = json.loads(resp.read().decode("utf-8"))
 
-            raw_text = re.sub(r"^```(?:json)?\s*", "", raw_text)
-            raw_text = re.sub(r"\s*```$", "", raw_text)
+                candidates = result.get("candidates") or []
+                if not candidates:
+                    raise ValueError(f"candidatesが空です: {result}")
 
-            parsed = json.loads(raw_text)
-            log(f"[OK] Gemini API 成功 ({model})")
-            return parsed
-        except urllib.error.HTTPError as exc:
-            err_body = exc.read().decode("utf-8", errors="replace")[:500]
-            log(f"[WARN] モデル {model} でHTTPエラー {exc.code}: {err_body}")
-            # エラー文に推奨モデル（例: models/gemini-3.5-flash-lite）が書かれていれば自動追加
-            for suggested in re.findall(r"models/(gemini-[a-z0-9.-]+)", err_body):
-                suggested = suggested.rstrip(".")
-                if suggested and suggested not in models:
-                    models.insert(idx, suggested)
-            last_error = exc
-        except Exception as exc:
-            log(f"[WARN] モデル {model} でエラー: {exc}")
-            last_error = exc
+                parts = candidates[0].get("content", {}).get("parts", [])
+                raw_text = "".join(p.get("text", "") for p in parts).strip()
+                if not raw_text:
+                    raise ValueError("レスポンステキストが空です")
+
+                raw_text = re.sub(r"^```(?:json)?\s*", "", raw_text)
+                raw_text = re.sub(r"\s*```$", "", raw_text)
+
+                parsed = json.loads(raw_text)
+                log(f"[OK] Gemini API 成功 ({model})")
+                return parsed
+            except urllib.error.HTTPError as exc:
+                err_body = exc.read().decode("utf-8", errors="replace")[:500]
+                log(f"[WARN] モデル {model} でHTTPエラー {exc.code}: {err_body}")
+                if exc.code in (500, 502, 503, 504):
+                    if model not in next_round_models:
+                        next_round_models.append(model)
+                elif exc.code == 429 and "limit: 0" not in err_body:
+                    if model not in next_round_models:
+                        next_round_models.append(model)
+                # エラー文に推奨モデル（例: models/gemini-3.5-flash-lite）が書かれていれば自動追加
+                for suggested in re.findall(r"models/(gemini-[a-z0-9.-]+)", err_body):
+                    suggested = suggested.rstrip(".")
+                    if suggested and suggested not in candidate_models:
+                        candidate_models.insert(idx, suggested)
+                last_error = exc
+            except Exception as exc:
+                log(f"[WARN] モデル {model} でエラー: {exc}")
+                last_error = exc
+
+        if not next_round_models:
+            break
+        candidate_models = next_round_models[:6]
 
     raise RuntimeError(f"すべてのGeminiモデル呼び出しに失敗しました: {last_error}")
 
