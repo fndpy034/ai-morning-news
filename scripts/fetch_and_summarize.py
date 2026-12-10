@@ -44,6 +44,15 @@ PRIORITY_MODELS = [
     "gemini-3-flash-preview",
 ]
 
+GROQ_PRIORITY_MODELS = [
+    "llama-3.3-70b-versatile",
+    "meta-llama/llama-4-maverick-17b-128e-instruct",
+    "meta-llama/llama-4-scout-17b-16e-instruct",
+    "openai/gpt-oss-120b",
+    "qwen/qwen3-32b",
+    "llama-3.1-8b-instant",
+]
+
 VALID_CATEGORIES = {
     "最新モデル",
     "注目ツール",
@@ -456,7 +465,7 @@ def call_gemini_api(prompt: str, api_key: str) -> dict[str, Any]:
     body = json.dumps(payload).encode("utf-8")
 
     last_error: Exception | None = None
-    retry_delays = [0, 12, 25]
+    retry_delays = [0, 8]
     candidate_models = list(models)
 
     for round_num, delay in enumerate(retry_delays, start=1):
@@ -526,6 +535,135 @@ def call_gemini_api(prompt: str, api_key: str) -> dict[str, Any]:
         candidate_models = next_round_models[:6]
 
     raise RuntimeError(f"すべてのGeminiモデル呼び出しに失敗しました: {last_error}")
+
+
+def discover_groq_models(api_key: str) -> list[str]:
+    """現在利用可能な Groq のチャットモデル一覧を自動取得する"""
+    req = urllib.request.Request(
+        "https://api.groq.com/openai/v1/models",
+        headers={
+            "Authorization": f"Bearer {api_key}",
+            "Accept": "application/json",
+            "User-Agent": USER_AGENT,
+        },
+        method="GET",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+    except Exception as exc:
+        log(f"[WARN] Groqモデル一覧の自動取得に失敗: {exc}")
+        return []
+
+    skip_tokens = (
+        "whisper",
+        "tts",
+        "guard",
+        "orpheus",
+        "playai",
+        "distil",
+        "allam",
+        "compound",
+    )
+    found: list[str] = []
+    for item in data.get("data", []):
+        model_id = str(item.get("id") or "").strip()
+        lower = model_id.lower()
+        if not model_id or any(tok in lower for tok in skip_tokens):
+            continue
+        found.append(model_id)
+
+    log(f"[INFO] 利用可能なGroqモデル(上位10件): {found[:10]}")
+    return found
+
+
+def call_groq_api(prompt: str, api_key: str) -> dict[str, Any]:
+    env_model = os.environ.get("GROQ_MODEL", "").strip()
+    discovered = discover_groq_models(api_key)
+
+    models: list[str] = []
+    for m in ([env_model] if env_model else []) + GROQ_PRIORITY_MODELS + discovered:
+        if m and m not in models:
+            models.append(m)
+
+    last_error: Exception | None = None
+    for model in models[:8]:
+        payload = {
+            "model": model,
+            "messages": [
+                {
+                    "role": "system",
+                    "content": "あなたは日本語のAIニュース編集長です。指示されたスキーマに従い、有効なJSONオブジェクトのみを出力してください。",
+                },
+                {"role": "user", "content": prompt},
+            ],
+            "temperature": 0.3,
+            "response_format": {"type": "json_object"},
+        }
+        body = json.dumps(payload).encode("utf-8")
+        req = urllib.request.Request(
+            "https://api.groq.com/openai/v1/chat/completions",
+            data=body,
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+                "Accept": "application/json",
+                "User-Agent": USER_AGENT,
+            },
+            method="POST",
+        )
+        try:
+            log(f"[INFO] Groq API 呼び出し中: {model}")
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                result = json.loads(resp.read().decode("utf-8"))
+
+            choices = result.get("choices") or []
+            if not choices:
+                raise ValueError(f"choicesが空です: {result}")
+
+            raw_text = str(choices[0].get("message", {}).get("content") or "").strip()
+            if not raw_text:
+                raise ValueError("レスポンステキストが空です")
+
+            raw_text = re.sub(r"<think>.*?</think>", "", raw_text, flags=re.DOTALL).strip()
+            raw_text = re.sub(r"^```(?:json)?\s*", "", raw_text)
+            raw_text = re.sub(r"\s*```$", "", raw_text)
+
+            parsed = json.loads(raw_text)
+            log(f"[OK] Groq API 成功 ({model})")
+            return parsed
+        except urllib.error.HTTPError as exc:
+            err_body = exc.read().decode("utf-8", errors="replace")[:500]
+            log(f"[WARN] Groqモデル {model} でHTTPエラー {exc.code}: {err_body}")
+            last_error = exc
+        except Exception as exc:
+            log(f"[WARN] Groqモデル {model} でエラー: {exc}")
+            last_error = exc
+
+    raise RuntimeError(f"すべてのGroqモデル呼び出しに失敗しました: {last_error}")
+
+
+def generate_summary_with_fallback(
+    prompt: str, gemini_key: str, groq_key: str
+) -> dict[str, Any]:
+    errors: list[str] = []
+
+    if gemini_key:
+        try:
+            return call_gemini_api(prompt, gemini_key)
+        except Exception as exc:
+            log(f"[WARN] Gemini API 失敗のためフォールバックを確認します: {exc}")
+            errors.append(f"Gemini: {exc}")
+
+    if groq_key:
+        log("[INFO] 予備AI（Groq API）へ自動切替します")
+        try:
+            return call_groq_api(prompt, groq_key)
+        except Exception as exc:
+            log(f"[WARN] Groq API でも失敗しました: {exc}")
+            errors.append(f"Groq: {exc}")
+
+    raise RuntimeError(" / ".join(errors) or "利用可能なAI APIキーがありません")
 
 
 def sanitize_digest(
@@ -653,10 +791,11 @@ def save_outputs(digest: dict[str, Any]) -> None:
 
 
 def main() -> int:
-    api_key = re.sub(r"\s+", "", os.environ.get("GEMINI_API_KEY", ""))
-    if not api_key:
+    gemini_key = re.sub(r"\s+", "", os.environ.get("GEMINI_API_KEY", ""))
+    groq_key = re.sub(r"\s+", "", os.environ.get("GROQ_API_KEY", ""))
+    if not gemini_key and not groq_key:
         log(
-            "[ERROR] 環境変数 GEMINI_API_KEY が設定されていません。"
+            "[ERROR] GEMINI_API_KEY または GROQ_API_KEY が設定されていません。"
             "GitHub の Settings > Secrets and variables > Actions に登録してください。"
         )
         return 1
@@ -671,9 +810,9 @@ def main() -> int:
         log("[ERROR] RSSから記事候補を取得できませんでした。")
         return 1
 
-    log(f"[INFO] 候補記事 {len(candidates)} 件をGemini APIへ送信します")
+    log(f"[INFO] 候補記事 {len(candidates)} 件をAI要約へ送信します")
     prompt = build_prompt(candidates, today_str)
-    llm_data = call_gemini_api(prompt, api_key)
+    llm_data = generate_summary_with_fallback(prompt, gemini_key, groq_key)
     digest = sanitize_digest(llm_data, candidates, now_jst)
     save_outputs(digest)
     return 0
