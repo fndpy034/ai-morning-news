@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-12",
-  "updated_at": "2026-12-12T07:14:24.242537+09:00",
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13T07:21:14.022415+09:00",
   "estimated_minutes": 3,
-  "morning_brief": "今朝はOpenAIの新フラッグシップモデル「GPT-6.3 Astra」の発表が最大の目玉となっています。音声や動画の直接理解、外部ツール連携の深化など、AIの産業活用や日常の業務効率化に向けた進化が加速しています。",
+  "morning_brief": "OpenAIによる最新モデルGPT-6.3 Astraの発表をはじめ、AIの進化とビジネス面での模索が続いています。若者の利用率急増や開発手法の標準化など、AIが生活と業務に深く浸透しつつある最新動向をお届けします。",
   "is_sample": false,
   "articles": [
     {
-      "id": "20261212-01",
-      "title": "OpenAIが新旗艦モデル「GPT-6.3 Astra」を発表！動画・音声を直接理解",
+      "id": "20261213-01",
+      "title": "OpenAIが最新モデル「GPT-6.3 Astra」発表、動画・音声を直接理解",
       "category": "最新モデル",
       "importance": 3,
       "reading_seconds": 30,
       "summary_points": [
-        "OpenAIは難易度の高いタスクに対応する新フラッグシップモデル「GPT-6.3 Astra」を発表しました。",
-        "画像切り出し等を挟まず、動画や音声データをネイティブに直接認識・処理できる点が最大の特徴です。",
-        "処理効率の向上により、レスポンスの高速化や利用上限の大幅な引き上げなども実現されています。"
+        "OpenAIが新モデル「GPT-6.3 Astra」を発表し、動画や音声をそのまま処理可能になりました。",
+        "1日以上自律稼働できる持続モードを導入し、コーディングや業務の自律処理能力を高めています。",
+        "利用料金は従来と同等に抑えられ、ChatGPTでは前世代と比べて約3倍の利用枠が提供されます。"
       ],
-      "why_it_matters": "従来の静止画変換を介さず直接マルチメディアを処理できるため、映像や音声を用いたAIアプリケーションの開発や業務活用が飛躍的に進化します。",
-      "source": "OpenAI News",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "published_at": "2026-12-12T04:00:00+09:00"
+      "why_it_matters": "映像や音声を介したリアルタイム対話や、長時間に及ぶ複雑な自動化タスクの処理が可能になり、業務効率化のレベルが大きく進化します。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "published_at": "2026-12-12T09:26:31+09:00"
     },
     {
-      "id": "20261212-02",
-      "title": "Googleが文字起こし特化AI「Gemini Transcribe 1」発表、YouTubeにも導入",
-      "category": "最新モデル",
+      "id": "20261213-02",
+      "title": "OpenAIの収益成長に減速の兆候、11月の売上目標に未達との報道",
+      "category": "ビジネス・動向",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "Googleが音声の文字起こしに特化した新モデル「Gemini Transcribe 1」を発表しました。",
-        "リアルタイム処理向けのモデルも用意され、API利用料金の引き下げと高精度化を両立しています。",
-        "GeminiアプリやYouTubeの自動字幕機能へ即座に導入され、今後はChrome等にも展開予定です。"
+        "OpenAIが11月の主要な収益目標の大部分を達成できなかったと米メディアが報じました。",
+        "急速な事業拡大を続けてきた同社ですが、売上の急成長にブレーキがかかる懸念が出ています。",
+        "巨額のAIインフラ投資に対する投資回収への圧力が、今後さらに強まる可能性があります。"
       ],
-      "why_it_matters": "高精度かつ低コストな音声認識が日常ツールに統合されることで、会議の議事録作成や動画コンテンツのローカライズ作業が大幅に効率化されます。",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-      "published_at": "2026-12-11T12:32:56+09:00"
+      "why_it_matters": "AI業界全体の収益化モデルや投資対効果が問われ始めており、企業向け料金体系やAI開発競争のペースに変化を与える可能性があります。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "published_at": "2026-12-13T02:27:55+09:00"
     },
     {
-      "id": "20261212-03",
-      "title": "MetaのAIエージェント「Muse」がAdobeと連携！会話でPhotoshop操作可能に",
+      "id": "20261213-03",
+      "title": "Claude Codeの暴走を防ぐ「CLAUDE.md」テンプレートと基本ルール",
+      "category": "開発・技術",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "AI開発ツールはプロジェクトのルールを知らないと勝手にファイルを書き換える問題が起きます。",
+        "Claude Codeではリポジトリに「CLAUDE.md」を配置することで指示遵守率が上がります。",
+        "勝手なファイル変更や不十分なテストでの完了宣言を防ぐ7つの必須ルールが紹介されています。"
+      ],
+      "why_it_matters": "AIエージェントに開発を任せる際の事故を防ぎ、品質を一定に保つための標準的プラクティスとして実務ですぐに活用できます。",
+      "source": "Zenn (AIトピック)",
+      "url": "https://zenn.dev/holidai/articles/2db78c0f000c04",
+      "published_at": "2026-12-13T02:24:31+09:00"
+    },
+    {
+      "id": "20261213-04",
+      "title": "Google Cloudが「Geminiエージェント」提供開始、業務自動化が本格化",
       "category": "注目ツール",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "Metaは中小企業向けAI「Muse for Small Business」に他社連携コネクタ機能を追加しました。",
-        "Adobeとの連携により、Museの対話画面からPhotoshopやAcrobatの機能を呼び出せます。",
-        "まずは米国向けに提供が開始され、他の主要AIアシスタントとの連携拡大も進められています。"
+        "Google Cloudがエンタープライズ向けの「Geminiエージェント」をグローバル提供開始しました。",
+        "Gemini 4 Neonへの最適化や特化型AI「minis」により、組織の多様な業務を支援します。",
+        "Microsoft Entra ID連携などガバナンス機能も強化され、安全な導入を可能にします。"
       ],
-      "why_it_matters": "専門的なデザインソフトやPDF編集ツールを自然言語で操作できるようになり、ノンデザイナーでも高度なクリエイティブ制作や資料編集が可能になります。",
+      "why_it_matters": "単なる対話型AIから組織内で自律して働く「AI社員」としての運用が本格化し、社内業務プロセス全体の構造改革が促進されます。",
       "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
-      "published_at": "2026-12-11T11:40:18+09:00"
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "published_at": "2026-12-11T18:00:00+09:00"
     },
     {
-      "id": "20261212-04",
-      "title": "日立とSakana AIが協業発表！セキュリティ重視の「国産AI」産業適用を目指す",
-      "category": "ビジネス・動向",
-      "importance": 2,
-      "reading_seconds": 30,
-      "summary_points": [
-        "日立製作所とSakana AIが、日本の産業向けAI適用の推進に向けて協業を発表しました。",
-        "データ主権を保護するソブリンAIや、高度なセキュリティ対策の強化を中心に連携します。",
-        "国内の製造業や重要インフラ分野における安心・安全なAI活用基盤の構築を目指します。"
-      ],
-      "why_it_matters": "海外ベンダーに依存しない「国産AI」の構築が進むことで、機密データを扱う国内企業が安心してAIを業務に組み込める環境が整いつつあります。",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
-      "published_at": "2026-12-11T16:00:03+09:00"
-    },
-    {
-      "id": "20261212-05",
-      "title": "生成AIで浮いた時間の85％は別の仕事へ！デンマーク2.5万人調査で判明",
-      "category": "ビジネス・動向",
-      "importance": 2,
-      "reading_seconds": 30,
-      "summary_points": [
-        "シカゴ大などが生成AI普及による労働者への影響を検証した大規模な調査論文を発表しました。",
-        "AI導入で削減された時間のうち、休憩や余暇に充てられた割合はわずかで85％は別業務に使われました。",
-        "労働時間の短縮ではなく、業務量の増加やタスクのシフトが起きている現状が浮き彫りになりました。"
-      ],
-      "why_it_matters": "AI導入による生産性向上が必ずしも労働者のゆとりに繋がらない実態が示されており、企業における業務設計や評価制度の見直しが必要とされています。",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
-      "published_at": "2026-12-11T12:00:00+09:00"
-    },
-    {
-      "id": "20261212-06",
-      "title": "Claude有料プランの毎月余るAPI枠をGitHubのPR自動レビューに活用",
+      "id": "20261213-05",
+      "title": "テトリスでAIサイバー攻撃を妨害？動画ゲームを用いた最新の防御実験",
       "category": "開発・技術",
       "importance": 1,
       "reading_seconds": 30,
       "summary_points": [
-        "Claudeの有料プランに付属する毎月のAPIクレジットの有効活用方法が共有されました。",
-        "使い切れずに失効しがちな枠を使い、GitHub Actionsでコードの自動レビューを構築しています。",
-        "実際の構成手順やトークン消費量、費用感が具体的に解説されておりすぐに試せる内容です。"
+        "セキュリティ企業Tracebitが、サイバー攻撃を実行するAIエージェントの妨害実験を行いました。",
+        "テトリスやインベーダーゲームを障害物として配置したところ、AIがそちらに夢中になりました。",
+        "AIエージェントが注意を削がれやすい習性を突いた、斬新な防御アプローチとして注目されています。"
       ],
-      "why_it_matters": "サブスク特典の未使用クレジットを開発プロセスに還元することで、追加費用をかけずにコード品質の向上と開発効率化を自動で実現できます。",
-      "source": "Zenn (AIトピック)",
-      "url": "https://zenn.dev/ait/articles/claude-monthly-api-credits-pr-review",
-      "published_at": "2026-12-11T20:51:03+09:00"
+      "why_it_matters": "自律型AIエージェントの意外な弱点や特性を明らかにするもので、今後のAIセキュリティ対策における新しい発想のヒントとなります。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "published_at": "2026-12-13T04:13:34+09:00"
+    },
+    {
+      "id": "20261213-06",
+      "title": "若者の生成AI利用率が8割に到達、2年前の3割から急増し日常化が進む",
+      "category": "ビジネス・動向",
+      "importance": 1,
+      "reading_seconds": 30,
+      "summary_points": [
+        "仙台大学の調査により、若者の生成AI利用率が8割に達していることが判明しました。",
+        "2024年時点の3割から大幅に増加しており、AIが日常生活の一部として浸透しています。",
+        "学習や日常の疑問解決において、チャット型AIを活用することが若者の間で当たり前になっています。"
+      ],
+      "why_it_matters": "若年層のデジタル体験の前提が「AI利用」へとシフトしていることを示しており、採用や新サービス開発における需要の変化を捉える上で重要です。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FVkVjcVFPNlQzVzVycWJOQkZSTDhEbFVzUTRKYy1rVl9SUXdINEZ6QzktZmJVOXhBXzROVUpXVE1DaGkzcmY4R3BKRnhDeS1w?oc=5",
+      "published_at": "2026-12-12T19:58:13+09:00"
     }
   ]
 }

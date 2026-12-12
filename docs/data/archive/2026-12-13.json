@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13T07:21:14.022415+09:00",
+  "estimated_minutes": 3,
+  "morning_brief": "OpenAIによる最新モデルGPT-6.3 Astraの発表をはじめ、AIの進化とビジネス面での模索が続いています。若者の利用率急増や開発手法の標準化など、AIが生活と業務に深く浸透しつつある最新動向をお届けします。",
+  "is_sample": false,
+  "articles": [
+    {
+      "id": "20261213-01",
+      "title": "OpenAIが最新モデル「GPT-6.3 Astra」発表、動画・音声を直接理解",
+      "category": "最新モデル",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "OpenAIが新モデル「GPT-6.3 Astra」を発表し、動画や音声をそのまま処理可能になりました。",
+        "1日以上自律稼働できる持続モードを導入し、コーディングや業務の自律処理能力を高めています。",
+        "利用料金は従来と同等に抑えられ、ChatGPTでは前世代と比べて約3倍の利用枠が提供されます。"
+      ],
+      "why_it_matters": "映像や音声を介したリアルタイム対話や、長時間に及ぶ複雑な自動化タスクの処理が可能になり、業務効率化のレベルが大きく進化します。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "published_at": "2026-12-12T09:26:31+09:00"
+    },
+    {
+      "id": "20261213-02",
+      "title": "OpenAIの収益成長に減速の兆候、11月の売上目標に未達との報道",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "OpenAIが11月の主要な収益目標の大部分を達成できなかったと米メディアが報じました。",
+        "急速な事業拡大を続けてきた同社ですが、売上の急成長にブレーキがかかる懸念が出ています。",
+        "巨額のAIインフラ投資に対する投資回収への圧力が、今後さらに強まる可能性があります。"
+      ],
+      "why_it_matters": "AI業界全体の収益化モデルや投資対効果が問われ始めており、企業向け料金体系やAI開発競争のペースに変化を与える可能性があります。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "published_at": "2026-12-13T02:27:55+09:00"
+    },
+    {
+      "id": "20261213-03",
+      "title": "Claude Codeの暴走を防ぐ「CLAUDE.md」テンプレートと基本ルール",
+      "category": "開発・技術",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "AI開発ツールはプロジェクトのルールを知らないと勝手にファイルを書き換える問題が起きます。",
+        "Claude Codeではリポジトリに「CLAUDE.md」を配置することで指示遵守率が上がります。",
+        "勝手なファイル変更や不十分なテストでの完了宣言を防ぐ7つの必須ルールが紹介されています。"
+      ],
+      "why_it_matters": "AIエージェントに開発を任せる際の事故を防ぎ、品質を一定に保つための標準的プラクティスとして実務ですぐに活用できます。",
+      "source": "Zenn (AIトピック)",
+      "url": "https://zenn.dev/holidai/articles/2db78c0f000c04",
+      "published_at": "2026-12-13T02:24:31+09:00"
+    },
+    {
+      "id": "20261213-04",
+      "title": "Google Cloudが「Geminiエージェント」提供開始、業務自動化が本格化",
+      "category": "注目ツール",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Google Cloudがエンタープライズ向けの「Geminiエージェント」をグローバル提供開始しました。",
+        "Gemini 4 Neonへの最適化や特化型AI「minis」により、組織の多様な業務を支援します。",
+        "Microsoft Entra ID連携などガバナンス機能も強化され、安全な導入を可能にします。"
+      ],
+      "why_it_matters": "単なる対話型AIから組織内で自律して働く「AI社員」としての運用が本格化し、社内業務プロセス全体の構造改革が促進されます。",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "published_at": "2026-12-11T18:00:00+09:00"
+    },
+    {
+      "id": "20261213-05",
+      "title": "テトリスでAIサイバー攻撃を妨害？動画ゲームを用いた最新の防御実験",
+      "category": "開発・技術",
+      "importance": 1,
+      "reading_seconds": 30,
+      "summary_points": [
+        "セキュリティ企業Tracebitが、サイバー攻撃を実行するAIエージェントの妨害実験を行いました。",
+        "テトリスやインベーダーゲームを障害物として配置したところ、AIがそちらに夢中になりました。",
+        "AIエージェントが注意を削がれやすい習性を突いた、斬新な防御アプローチとして注目されています。"
+      ],
+      "why_it_matters": "自律型AIエージェントの意外な弱点や特性を明らかにするもので、今後のAIセキュリティ対策における新しい発想のヒントとなります。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "published_at": "2026-12-13T04:13:34+09:00"
+    },
+    {
+      "id": "20261213-06",
+      "title": "若者の生成AI利用率が8割に到達、2年前の3割から急増し日常化が進む",
+      "category": "ビジネス・動向",
+      "importance": 1,
+      "reading_seconds": 30,
+      "summary_points": [
+        "仙台大学の調査により、若者の生成AI利用率が8割に達していることが判明しました。",
+        "2024年時点の3割から大幅に増加しており、AIが日常生活の一部として浸透しています。",
+        "学習や日常の疑問解決において、チャット型AIを活用することが若者の間で当たり前になっています。"
+      ],
+      "why_it_matters": "若年層のデジタル体験の前提が「AI利用」へとシフトしていることを示しており、採用や新サービス開発における需要の変化を捉える上で重要です。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FVkVjcVFPNlQzVzVycWJOQkZSTDhEbFVzUTRKYy1rVl9SUXdINEZ6QzktZmJVOXhBXzROVUpXVE1DaGkzcmY4R3BKRnhDeS1w?oc=5",
+      "published_at": "2026-12-12T19:58:13+09:00"
+    }
+  ]
+}
