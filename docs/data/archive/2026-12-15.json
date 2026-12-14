@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-15",
+  "updated_at": "2026-12-15T07:13:53.129825+09:00",
+  "estimated_minutes": 3,
+  "morning_brief": "OpenAIがMacを音声で直接高速操作する「Skydive」を発表し、Googleも対抗エージェントを投入するなど自律操作競争が激化しています。主要業務ソフト連携や大型調達も相次ぎ、実務自動化が加速しています。",
+  "is_sample": false,
+  "articles": [
+    {
+      "id": "20261215-01",
+      "title": "OpenAIが「Skydive」発表、音声と画面でMacを高速自動操作",
+      "category": "注目ツール",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "画面のライブ映像と音声を新モデルに直接入力し、PCをリアルタイム操作できます。",
+        "従来の画面キャプチャ方式に比べて最大26倍という圧倒的な高速応答を実現しました。",
+        "まずは有料会員向けにMac版から提供され、Windows版も近日登場する予定です。"
+      ],
+      "why_it_matters": "AIが単なる対話相手から、ユーザーの代わりに画面を見て実作業を代行する実行エージェントへと本格的にシフトしたことを示す大きな節目です。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+      "published_at": "2026-12-15T06:49:14+09:00"
+    },
+    {
+      "id": "20261215-02",
+      "title": "GoogleがGeminiエージェントを刷新、先行するMetaらに対抗",
+      "category": "注目ツール",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "GoogleがGeminiの大幅刷新を行い、自律型AIエージェント機能を強化しました。",
+        "MetaのMuseなど人気エージェントに対抗し、米国や韓国など複数地域で順次展開します。",
+        "複雑なタスクを主体的にこなすエージェント機能の一般普及が一段と加速しそうです。"
+      ],
+      "why_it_matters": "大手テック各社がチャットAIから自律実行型エージェントへの移行を一気に進めており、業務の自動化競争が次のステージに入ったことを象徴しています。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "published_at": "2026-12-15T02:00:00+09:00"
+    },
+    {
+      "id": "20261215-03",
+      "title": "Perplexityが企業向け需要の拡大で評価額350億ドルの資金調達",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "AI検索大手のPerplexityが評価額350億ドルで新たな資金調達を実施しました。",
+        "今回の大型ラウンドには大手半導体メーカーのNvidiaも出資に参加しています。",
+        "一般消費者向けから企業向けAI検索への事業シフトが順調に成果を上げています。"
+      ],
+      "why_it_matters": "企業内データ検索のデファクトスタンダードを巡る競争において、巨額資金と半導体大手との提携を得たことで同社の立ち位置がより強固になりました。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "published_at": "2026-12-15T05:41:52+09:00"
+    },
+    {
+      "id": "20261215-04",
+      "title": "Appleが「iOS 27.3」を公開、SiriのAI機能をさらに拡充",
+      "category": "注目ツール",
+      "importance": 2,
+      "reading_seconds": 25,
+      "summary_points": [
+        "AppleがiOS 27.3を配信開始し、進化したSiri AIの機能をさらに拡大しました。",
+        "Safariやヘルスケア、Apple TVなど標準アプリへのAI連携も強化されています。",
+        "大型刷新以降も着実な機能改善を続けており、マルチタスク対応への期待が高まります。"
+      ],
+      "why_it_matters": "iPhoneユーザーにとって身近な標準アプリでのAI体験が底上げされ、日常的なスマホ操作の利便性が一段と高まるアップデートとなります。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "published_at": "2026-12-15T03:32:19+09:00"
+    },
+    {
+      "id": "20261215-05",
+      "title": "ClaudeがIntuitの会計ソフトと連携、企業管理の自動化を加速",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 25,
+      "summary_points": [
+        "AnthropicのClaudeが米大手Intuitの管理・会計ソフトウェアと公式に連携しました。",
+        "財務データや帳票処理の自動化が進み、経理やバックオフィス業務の効率化が期待されます。",
+        "高い業務効率化の恩恵がある一方、正確性の担保やデータ管理面での注意も指摘されています。"
+      ],
+      "why_it_matters": "基幹の会計領域に生成AIが直接組み込まれることで、中小企業から大企業まで経理作業の自動化が一気に現実的なフェーズへと突入します。",
+      "source": "ZDNET Japan",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oUTY0eEJSUzBCcW5GdFRfQ0dsZDhBTGtUVHFzZEtKalIwTjZDSWl1WlJFVkdRYTREdnJvbkRlclQ4ZmNJNW1rb2hBNTJ4aHJwVHNv?oc=5",
+      "published_at": "2026-12-15T07:00:00+09:00"
+    },
+    {
+      "id": "20261215-06",
+      "title": "重みを変えず指示基盤を自己改善する新OSS「Harness²」登場",
+      "category": "開発・技術",
+      "importance": 1,
+      "reading_seconds": 25,
+      "summary_points": [
+        "Google Researchがモデルの重み更新を行わない自己改善型フレームワークを公開しました。",
+        "プロンプトやツール連携方針などハーネスの8要素を試行錯誤して自律的に改善します。",
+        "再学習コストをかけずにAIエージェントの性能を現場で最適化する新手法として注目です。"
+      ],
+      "why_it_matters": "巨大モデルを再学習する莫大な計算資源を使わずに、運用の枠組みだけでエージェントを賢く育てられる実用的なアプローチを提示しています。",
+      "source": "Zenn (AIトピック)",
+      "url": "https://zenn.dev/matsushima_a/articles/day-075-recursive-agent-harness-self-improvement",
+      "published_at": "2026-12-14T20:04:13+09:00"
+    }
+  ]
+}
