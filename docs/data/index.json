@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-15T07:13:53.129825+09:00",
+  "updated_at": "2026-12-16T07:23:09.535722+09:00",
   "dates": [
+    {
+      "date": "2026-12-16",
+      "count": 6,
+      "estimated_minutes": 3,
+      "morning_brief": "本日はGoogleによるGeminiのMac操作機能の無料化や音楽生成AIの発表など、ツール面の進化が目立ちます。さらにOpenAIのサイバー安全保障連携やメディアライセンス契約などビジネス動向も活発です。",
+      "is_sample": false
+    },
     {
       "date": "2026-12-15",
       "count": 6,

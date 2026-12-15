@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T07:23:09.535722+09:00",
+  "estimated_minutes": 3,
+  "morning_brief": "本日はGoogleによるGeminiのMac操作機能の無料化や音楽生成AIの発表など、ツール面の進化が目立ちます。さらにOpenAIのサイバー安全保障連携やメディアライセンス契約などビジネス動向も活発です。",
+  "is_sample": false,
+  "articles": [
+    {
+      "id": "20261216-01",
+      "title": "Googleが「Gemini」のMac操作機能を無料提供、ルーティン作業を自動化",
+      "category": "注目ツール",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "GoogleはMac版GeminiアプリにてPC操作自動化機能を無料開放したと発表しました。",
+        "チャット画面からバックグラウンドでライブプレビューを見ながら作業を監視可能です。",
+        "PDFからのデータ抽出やWebフォーム入力など、繰り返しの作業を自動化できます。"
+      ],
+      "why_it_matters": "日常的なPC上の単純作業をAIエージェントに直接委任できるようになり、個人のデスクワークにおける生産性が劇的に飛躍する一歩となります。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "published_at": "2026-12-16T06:45:14+09:00"
+    },
+    {
+      "id": "20261216-02",
+      "title": "Googleが音楽生成AI「Lyria 4」発表、最長5分の楽曲制作や部分修正が可能に",
+      "category": "最新モデル",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Googleが楽曲構成の計画から生成まで対応する最新の音楽生成AIモデルを発表しました。",
+        "イントロからサビなどの構成要素や使用楽器、歌詞、BPMを事前に指定できます。",
+        "タイムスタンプ指定により、全体の雰囲気を壊さず特定のセクションのみを修正可能です。"
+      ],
+      "why_it_matters": "楽曲の細かい修正やパーツごとの調整が可能になったことで、プロのクリエイターにとっても実用的な制作アシスタントとして活用が進むと見込まれます。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83NmRGNVN4czJTMEJyVjFUbVRqNUwwZGRaaTRVQWpzVk5KdVN0SWtJSEpZc3NTVXZXZ3B3UkFhdVRnVkNGVnk1OHpVV0ZGaFpRcHFV?oc=5",
+      "published_at": "2026-12-16T04:45:00+09:00"
+    },
+    {
+      "id": "20261216-03",
+      "title": "OpenAIが米国家サイバー統括室と協力覚書を締結、AI悪用や脆弱性を共有",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "OpenAIが米国家サイバー統括室とサイバーセキュリティ分野の協力覚書を結びました。",
+        "最新AIの悪用動向やシステム上のゼロデイ脆弱性情報を相互に共有していきます。",
+        "国家レベルでの安全性確保に向け、高度化するサイバー脅威への対抗策を強化します。"
+      ],
+      "why_it_matters": "高度なAI技術が悪用されるリスクを防止するため、民間トップ企業と政府機関が直接連携する動きが本格化していることを示しています。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/",
+      "published_at": "2026-12-16T06:00:00+09:00"
+    },
+    {
+      "id": "20261216-04",
+      "title": "米NYタイムズがGoogleとAIコンテンツのライセンス契約、記事学習等を許諾",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "ニューヨーク・タイムズがGoogleと複数年のAIライセンス提携を締結しました。",
+        "Googleは同社の記事データをAIモデルの学習やプロダクト要約に利用可能となります。",
+        "著作権問題を巡るメディアとAI開発企業間の正当な対価支払いと提携の流れが深まります。"
+      ],
+      "why_it_matters": "信頼性の高い報道コンテンツをAIが正当に利用するための権利ビジネスが標準化しつつあり、情報のエコシステム構築に向けた重要な取引です。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "published_at": "2026-12-16T06:11:25+09:00"
+    },
+    {
+      "id": "20261216-05",
+      "title": "AnthropicのClaude、iOSとAndroidで言葉からスマホ用ウィジェット生成可能に",
+      "category": "注目ツール",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Claudeのモバイル版アプリにて言葉で指示するだけでウィジェットを作成可能になりました。",
+        "作成したい機能やデザインを自然言語で記述するだけでAIが自動生成してくれます。",
+        "モバイル環境におけるAI機能の利便性が向上し、日常的なアクセシビリティが高まります。"
+      ],
+      "why_it_matters": "プログラミング知識がなくても自分専用のスマホツールを瞬時に作成できるようになり、個人に最適化したモバイル体験が実現します。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "published_at": "2026-12-15T21:24:20+09:00"
+    },
+    {
+      "id": "20261216-06",
+      "title": "社内リポジトリのAI適用度をスコア化し、開発エージェントの自走環境を整える取り組み",
+      "category": "開発・技術",
+      "importance": 1,
+      "reading_seconds": 30,
+      "summary_points": [
+        "自走型AIエージェントがコード構築しやすいリポジトリ環境への改善が注目されています。",
+        "社内の運用プロダクトにおけるAI適用度を点数評価し組織全体の底上げを目指します。",
+        "ハーネスエンジニアリングに基づき開発プロセスのAI適応力を向上させる試みです。"
+      ],
+      "why_it_matters": "個人の作業補助にとどまらず、組織のコードベース自体をAIフレンドリーに最適化する戦略が今後のソフトウェア開発の競争力を左右します。",
+      "source": "Zenn (AIトピック)",
+      "url": "https://zenn.dev/jigjp_engineer/articles/a54edccbdacbd5",
+      "published_at": "2026-12-15T21:18:54+09:00"
+    }
+  ]
+}
