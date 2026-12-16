@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-16T07:23:09.535722+09:00",
+  "updated_at": "2026-12-17T06:45:06.638910+09:00",
   "dates": [
+    {
+      "date": "2026-12-17",
+      "count": 6,
+      "estimated_minutes": 3,
+      "morning_brief": "本日は米州でのフロンティアAI訴訟や、Googleのサイバー防御AI「Gemini Titanium」の発表など、セキュリティと法規制を巡る動きが活発化しています。また、国内ではMac版GeminiのPC操作自動化機能の無料提供開始など、日常に直結するエージェント機能の進化も加速しています。",
+      "is_sample": false
+    },
     {
       "date": "2026-12-16",
       "count": 6,

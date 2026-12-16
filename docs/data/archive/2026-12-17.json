@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T06:45:06.638910+09:00",
+  "estimated_minutes": 3,
+  "morning_brief": "本日は米州でのフロンティアAI訴訟や、Googleのサイバー防御AI「Gemini Titanium」の発表など、セキュリティと法規制を巡る動きが活発化しています。また、国内ではMac版GeminiのPC操作自動化機能の無料提供開始など、日常に直結するエージェント機能の進化も加速しています。",
+  "is_sample": false,
+  "articles": [
+    {
+      "id": "20261217-01",
+      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "category": "ビジネス・動向",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Googleがデスクトップ版Geminiアプリの新機能を発表しました。",
+        "Mac版ではPC操作を自動化する「computer use」機能が日本の無料ユーザーにも開放されます。",
+        "Windows版へのミニチャット追加や、OSに応じた便利な連携機能も順次導入されます。"
+      ],
+      "why_it_matters": "AIエージェントによるPC操作の自動化が身近な無料環境で試せるようになり、日常の作業効率化が一気に加速します。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+      "published_at": "2026-12-16T11:22:44+09:00"
+    },
+    {
+      "id": "20261217-02",
+      "title": "グーグル、サイバー防御AI「Gemini Titanium」発表 Chromiumで未知の脆弱性140件発見",
+      "category": "最新モデル",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Googleがフロンティアサイバー防御AI「Gemini Titanium」を新たに発表しました。",
+        "Chromiumの検証において、これまでに未知の脆弱性を140件発見する実績を上げています。",
+        "高度化するサイバー攻撃に対抗する次世代のセキュリティ基盤として大きな期待が寄せられています。"
+      ],
+      "why_it_matters": "最先端のAIモデルがシステム防衛や脆弱性発見に直接活用され、企業のセキュリティ対策のあり方を大きく変える重要発表です。",
+      "source": "ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zVjZnNk5aOHVOV1gwdVRaSWZIaVdtOE0zZXJLaUw1a2hWbnBMNk5zRDlab3RDSnhnbG9ZbmpUVDZXZG8ycU5ucFhTMlNrOUl4Nkkw?oc=5",
+      "published_at": "2026-12-17T05:24:00+09:00"
+    },
+    {
+      "id": "20261217-03",
+      "title": "米複数州が大手AI企業を提訴、「超危険な活動」とされるフロンティアAI開発の差し止め要求",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "アメリカの4州の司法長官らが、主要なAI企業を相手取って訴訟を起こしました。",
+        "新法制定を待たず、長年の過失法や公害防止法などを根拠に危険な開発の停止を求めています。",
+        "AIの急速な進化と公共の安全リスクを巡り、法的責任の追及が新たなフェーズに入っています。"
+      ],
+      "why_it_matters": "法規制の整備を待たずに既存の法律でAI開発を牽制する動きが始まり、今後のビジネス展開や開発スピードに影響を与える可能性があります。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "published_at": "2026-12-16T22:13:06+09:00"
+    },
+    {
+      "id": "20261217-04",
+      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に",
+      "category": "注目ツール",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "OpenAIはChatGPTのAIエージェント「dot」のメール連携機能をPlusプランに段階的提供します。",
+        "専用アドレス宛てにメールで仕事を依頼でき、代理での第三者へのメール送信も可能になります。",
+        "あわせて回答の読み上げ音声の改善も発表され、利便性がさらに向上しています。"
+      ],
+      "why_it_matters": "メールという日常的なインターフェースを通じてAIエージェントに業務を直接委託できるようになり、実用性が飛躍的に高まります。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+      "published_at": "2026-12-16T12:29:50+09:00"
+    },
+    {
+      "id": "20261217-05",
+      "title": "アドビ、PhotoshopやLightroomで「すべての生成AI機能」を無効化する設定を追加",
+      "category": "注目ツール",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Adobeが、クリエイティブツール群に生成AI機能を完全にオフにする設定の導入を発表しました。",
+        "まずはPhotoshopとLightroomから順次機能が提供される予定です。",
+        "クリエイターからのコントロール性や透明性を高めてほしいという強い要望に応えた形です。"
+      ],
+      "why_it_matters": "盛りだくさんのAI機能をあえてオフにする選択肢が用意されたことで、プロの現場におけるツール運用の自由度が向上します。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "published_at": "2026-12-17T00:45:27+09:00"
+    },
+    {
+      "id": "20261217-06",
+      "title": "AIガバナンスを整備している企業は4割止まり、Gartner調査で判明した最大の障壁",
+      "category": "ビジネス・動向",
+      "importance": 1,
+      "reading_seconds": 30,
+      "summary_points": [
+        "業務でのAI利用組織が92％に達する一方、正式なガバナンス整備は41％にとどまることが分かりました。",
+        "実効性のあるガバナンス構築を阻む最大の障壁として、多くの組織が技術以外の要素を挙げています。",
+        "急速なAI導入の裏で、社内ルールの策定や定着化が追いついていない現状が浮き彫りになりました。"
+      ],
+      "why_it_matters": "自社のAI活用におけるガバナンス体制を見直し、安全かつ持続的な運用ルールを構築する重要性を再認識させられるデータです。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
+      "published_at": "2026-12-16T16:00:00+09:00"
+    }
+  ]
+}
