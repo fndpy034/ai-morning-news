@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-17",
-  "updated_at": "2026-12-17T06:45:06.638910+09:00",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T06:44:20.046342+09:00",
   "estimated_minutes": 3,
-  "morning_brief": "本日は米州でのフロンティアAI訴訟や、Googleのサイバー防御AI「Gemini Titanium」の発表など、セキュリティと法規制を巡る動きが活発化しています。また、国内ではMac版GeminiのPC操作自動化機能の無料提供開始など、日常に直結するエージェント機能の進化も加速しています。",
+  "morning_brief": "今朝はサイバー防御特化モデルや別アプリ連携機能など、AIの実務活用を押し進める技術発表が相次ぎました。一方で過度な解読力に伴うプライバシー懸念や現場の運用課題も浮き彫りとなり、利便性と安全性の調和が一段と問われています。",
   "is_sample": false,
   "articles": [
     {
-      "id": "20261217-01",
-      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
-      "category": "ビジネス・動向",
-      "importance": 3,
-      "reading_seconds": 30,
-      "summary_points": [
-        "Googleがデスクトップ版Geminiアプリの新機能を発表しました。",
-        "Mac版ではPC操作を自動化する「computer use」機能が日本の無料ユーザーにも開放されます。",
-        "Windows版へのミニチャット追加や、OSに応じた便利な連携機能も順次導入されます。"
-      ],
-      "why_it_matters": "AIエージェントによるPC操作の自動化が身近な無料環境で試せるようになり、日常の作業効率化が一気に加速します。",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
-      "published_at": "2026-12-16T11:22:44+09:00"
-    },
-    {
-      "id": "20261217-02",
-      "title": "グーグル、サイバー防御AI「Gemini Titanium」発表 Chromiumで未知の脆弱性140件発見",
+      "id": "20261218-01",
+      "title": "Googleがサイバー防御特化型AI「Gemini Titanium」を発表",
       "category": "最新モデル",
       "importance": 3,
       "reading_seconds": 30,
       "summary_points": [
-        "Googleがフロンティアサイバー防御AI「Gemini Titanium」を新たに発表しました。",
-        "Chromiumの検証において、これまでに未知の脆弱性を140件発見する実績を上げています。",
-        "高度化するサイバー攻撃に対抗する次世代のセキュリティ基盤として大きな期待が寄せられています。"
+        "Googleはセキュリティ防御に特化した新AIモデル「Gemini Titanium」を発表しました。",
+        "システム内の脆弱性発見から修正までを自動化し、すでに100件以上のゼロデイ脆弱性を検出しています。",
+        "利用にあたっては審査を通過した特定の組織に対して限定的に提供される方針です。"
       ],
-      "why_it_matters": "最先端のAIモデルがシステム防衛や脆弱性発見に直接活用され、企業のセキュリティ対策のあり方を大きく変える重要発表です。",
-      "source": "ビジネス+IT",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zVjZnNk5aOHVOV1gwdVRaSWZIaVdtOE0zZXJLaUw1a2hWbnBMNk5zRDlab3RDSnhnbG9ZbmpUVDZXZG8ycU5ucFhTMlNrOUl4Nkkw?oc=5",
-      "published_at": "2026-12-17T05:24:00+09:00"
+      "why_it_matters": "高度化するサイバー攻撃に対し、AI主導の自動防御が新たなセキュリティ標準となりつつあります。社内システムの運用保守や安全性向上に大きな影響を与える注目の動向です。",
+      "source": "PC Watch",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhcGlxOWhYX250aDBBMjM2ek53VEZTUEx2R3V3WVNYNEZxTTVkVjIzUWp4UmJhYV8tYzhUYUNMSlV3QVQ2ekJFaUNrbGNlM09aRXdCQ0k2cUZPV2ZwcnZPUVltSQ?oc=5",
+      "published_at": "2026-12-17T12:31:52+09:00"
     },
     {
-      "id": "20261217-03",
-      "title": "米複数州が大手AI企業を提訴、「超危険な活動」とされるフロンティアAI開発の差し止め要求",
+      "id": "20261218-02",
+      "title": "Anthropic、別アプリへ直接音声入力できるClaude機能をベータ公開",
+      "category": "注目ツール",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Anthropicはデスクトップ版Claudeに、他アプリへ直接音声入力できる新機能をベータ公開しました。",
+        "設定を有効にすれば、会話や音声によるテキスト作成、タスク実行などを別アプリ上で行えます。",
+        "Windows、Mac、Linuxに対応し、アプリ間でコピペする手間を大幅に削減します。"
+      ],
+      "why_it_matters": "AIを画面の向こう側のチャットではなく、OSレベルで動作する作業アシスタントとして活用可能になります。日常業務の入力作業やメール作成を大幅に効率化できる期待の機能です。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "published_at": "2026-12-18T03:38:15+09:00"
+    },
+    {
+      "id": "20261218-03",
+      "title": "OpenAIの最新AI「GPT-6.3 Astra」の高度解析とプライバシー懸念",
+      "category": "最新モデル",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "OpenAIのフラッグシップモデル「GPT-6.3 Astra」が驚異的な解析能力を見せています。",
+        "シュレッダーにかかった文書の復元や筆跡からの解読など、機密情報の推測能力がSNSで話題です。",
+        "高度なビジョン能力の進化に伴い、個人のプライバシー侵害や監視への悪用を懸念する声が高まっています。"
+      ],
+      "why_it_matters": "モデルのマルチモーダル性能が飛躍する一方で、企業の機密漏洩リスクや情報保護のあり方が再考を迫られています。セキュリティポリシーの見直しが急務となりそうです。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "published_at": "2026-12-18T05:01:21+09:00"
+    },
+    {
+      "id": "20261218-04",
+      "title": "仏Mistral AI、中国製に対抗する高効率オープンAIモデル2種を公開",
+      "category": "最新モデル",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "フランスのAIスタートアップMistralが、高効率なオープンウェイトモデル2種を新たにリリースしました。",
+        "性能と計算効率の双方を高めることで、台頭する中国勢のオープンモデルに対抗する狙いがあります。",
+        "商用・ローカル環境での活用を目指す開発者層を中心に大きな注目を集めています。"
+      ],
+      "why_it_matters": "オープンソース・オープンウェイト領域での競争が激化しています。自社インフラで安全かつ低コストに高性能モデルを動かしたい企業にとって選択肢が大きく広がります。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "published_at": "2026-12-18T03:29:37+09:00"
+    },
+    {
+      "id": "20261218-05",
+      "title": "企業のAIエージェント導入が難航する「真の元凶」をAnthropicが指摘",
       "category": "ビジネス・動向",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "アメリカの4州の司法長官らが、主要なAI企業を相手取って訴訟を起こしました。",
-        "新法制定を待たず、長年の過失法や公害防止法などを根拠に危険な開発の停止を求めています。",
-        "AIの急速な進化と公共の安全リスクを巡り、法的責任の追及が新たなフェーズに入っています。"
+        "Anthropicの技術者が、企業のAIエージェント導入が遅れる真の理由について分析を公表しました。",
+        "障害の原因はエージェント自体の技術的構築難易度ではなく、別要因にあると大半のエンジニアが指摘します。",
+        "運用ルールや組織プロセス側の課題が、AI自律化の妨げになっている実態が浮き彫りになりました。"
       ],
-      "why_it_matters": "法規制の整備を待たずに既存の法律でAI開発を牽制する動きが始まり、今後のビジネス展開や開発スピードに影響を与える可能性があります。",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "published_at": "2026-12-16T22:13:06+09:00"
-    },
-    {
-      "id": "20261217-04",
-      "title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に",
-      "category": "注目ツール",
-      "importance": 2,
-      "reading_seconds": 30,
-      "summary_points": [
-        "OpenAIはChatGPTのAIエージェント「dot」のメール連携機能をPlusプランに段階的提供します。",
-        "専用アドレス宛てにメールで仕事を依頼でき、代理での第三者へのメール送信も可能になります。",
-        "あわせて回答の読み上げ音声の改善も発表され、利便性がさらに向上しています。"
-      ],
-      "why_it_matters": "メールという日常的なインターフェースを通じてAIエージェントに業務を直接委託できるようになり、実用性が飛躍的に高まります。",
+      "why_it_matters": "単に高度なAIを導入するだけでは現場の自律化は進みません。権限設計やワークフローの最適化など、組織・運用側の環境整備がDX成功の鍵を握ることを示唆しています。",
       "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
-      "published_at": "2026-12-16T12:29:50+09:00"
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
+      "published_at": "2026-12-17T14:00:00+09:00"
     },
     {
-      "id": "20261217-05",
-      "title": "アドビ、PhotoshopやLightroomで「すべての生成AI機能」を無効化する設定を追加",
+      "id": "20261218-06",
+      "title": "Adobe、Photoshop等の生成AI機能一括オフ設定をプロ向けに提供",
       "category": "注目ツール",
-      "importance": 2,
-      "reading_seconds": 30,
-      "summary_points": [
-        "Adobeが、クリエイティブツール群に生成AI機能を完全にオフにする設定の導入を発表しました。",
-        "まずはPhotoshopとLightroomから順次機能が提供される予定です。",
-        "クリエイターからのコントロール性や透明性を高めてほしいという強い要望に応えた形です。"
-      ],
-      "why_it_matters": "盛りだくさんのAI機能をあえてオフにする選択肢が用意されたことで、プロの現場におけるツール運用の自由度が向上します。",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "published_at": "2026-12-17T00:45:27+09:00"
-    },
-    {
-      "id": "20261217-06",
-      "title": "AIガバナンスを整備している企業は4割止まり、Gartner調査で判明した最大の障壁",
-      "category": "ビジネス・動向",
       "importance": 1,
       "reading_seconds": 30,
       "summary_points": [
-        "業務でのAI利用組織が92％に達する一方、正式なガバナンス整備は41％にとどまることが分かりました。",
-        "実効性のあるガバナンス構築を阻む最大の障壁として、多くの組織が技術以外の要素を挙げています。",
-        "急速なAI導入の裏で、社内ルールの策定や定着化が追いついていない現状が浮き彫りになりました。"
+        "Adobeは「Photoshop」と「Lightroom」に生成AIを一括無効化する設定を追加しました。",
+        "環境設定をオフにすることで生成塗りつぶし等を停止しつつ、従来の標準機能は継続利用可能です。",
+        "報道写真家など改ざんを避けるプロの要望に応えたもので、来年には他ソフトにも拡大予定です。"
       ],
-      "why_it_matters": "自社のAI活用におけるガバナンス体制を見直し、安全かつ持続的な運用ルールを構築する重要性を再認識させられるデータです。",
+      "why_it_matters": "写真の真正性や倫理面を重視するプロ業務において、AI非使用の証明が容易になります。企業やクリエイターがクライアントの信頼を担保するための重要な選択肢となります。",
       "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
-      "published_at": "2026-12-16T16:00:00+09:00"
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110/",
+      "published_at": "2026-12-17T10:57:52+09:00"
     }
   ]
 }
