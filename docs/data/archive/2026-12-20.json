@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T06:37:33.701877+09:00",
+  "estimated_minutes": 3,
+  "morning_brief": "OpenAIやGoogleからリアルタイム処理に長けた新モデルが相次いで登場し、AIの即応性が一段と向上しています。一方で、現場導入時の混乱や法務対応など、実社会での運用課題も鮮明になってきました。",
+  "is_sample": false,
+  "articles": [
+    {
+      "id": "20261220-01",
+      "title": "OpenAIが新モデル「GPT-Live-1.2」発表、リアルタイム映像会話に対応",
+      "category": "最新モデル",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "音声の聞き取りと発話に加え、リアルタイムの映像認識を同時に行う全二重AIモデルです。",
+        "スマホのカメラ映像やPCの画面共有を交えながら、人間のように遅延なく自然に対話できます。",
+        "ChatGPT有料プランに加え、APIやCodex、常駐AI端末dotでも順次利用可能になります。"
+      ],
+      "why_it_matters": "視覚と音声を同時に即時処理するマルチモーダル対話が実用段階に入り、PC作業の画面共有サポートや現場業務の遠隔支援が劇的に進化しそうです。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "published_at": "2026-12-19T18:13:57+09:00"
+    },
+    {
+      "id": "20261220-02",
+      "title": "Googleが新モデル「Gemini Helium」発表、高速・低コストで無料提供も",
+      "category": "最新モデル",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Gemini 4 Hydrogenの後継として、処理速度とコスト効率を大幅に重視した新モデルです。",
+        "出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速にこなす設計です。",
+        "価格は入力1.5ドル・出力7.5ドルに据え置かれ、無料版Geminiアプリでも利用可能です。"
+      ],
+      "why_it_matters": "並列エージェントの普及に伴う計算コストと遅延の課題を解消し、より実用的な自動化ワークフローを低価格で構築可能にします。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "published_at": "2026-12-19T07:33:36+09:00"
+    },
+    {
+      "id": "20261220-03",
+      "title": "デスクトップ版Claudeに「クイックライト」登場、全アプリで音声入力可能に",
+      "category": "注目ツール",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "PC上のほぼすべてのアプリケーションに対して直接音声入力を行える新機能が追加されました。",
+        "専用の入力欄を開く手間なく、日常の作業環境からシームレスにClaudeを呼び出せます。",
+        "有料ユーザーだけでなく無料プランのユーザーにも提供されており、手軽に体験できます。"
+      ],
+      "why_it_matters": "キーボード入力の手間を省き、どの作業アプリ上でも思考を即座にテキスト化できるため、日々の執筆や事務作業の効率が飛躍的に高まります。",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KOUdxU29CSXVkQzdrX3psVDBXRXRIUTJ2OVJqYm9XRkh2Q3lqSi11QWVjeF9QNFNCNG11c3Fsa1VYWkFRTEdIUTBuNkdkNHE5M09BVEE5LXpLaXNaR0lNWjdyN2xuNlMyeEl6SXJ6cVM0UWY2bUo3U21FNXREWW8?oc=5",
+      "published_at": "2026-12-19T10:00:00+09:00"
+    },
+    {
+      "id": "20261220-04",
+      "title": "米航空局でAI導入に混乱、管制官が「拙速な配備で困惑」と内部告発",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "連邦航空局の管制官が、SMARTシステムと呼ばれるAIツールの性急な導入を問題視しました。",
+        "現場の十分な習熟がないまま配備が進んだことで、管制官の間に混乱や不満が広がっています。",
+        "ミッションクリティカルな現場における新技術の拙速な展開リスクが浮き彫りになりました。"
+      ],
+      "why_it_matters": "命に関わる重要インフラでのAI導入において、現場の合意形成や適切な教育プロセスの欠如が重大な障害となることを示す典型例です。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published_at": "2026-12-20T05:43:28+09:00"
+    },
+    {
+      "id": "20261220-05",
+      "title": "ソニーGなど生成AI対応が法務の最重要課題に、専門組織でリスク分析",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "日本企業において生成AIの利用拡大に伴う法的リスクへの対応が最重要課題となっています。",
+        "ソニーグループでは専門組織を立ち上げ、AI関連の最新動向や情報分析を集中的に進めています。",
+        "著作権侵害や情報漏洩を防ぎつつ、全社的な業務効率化を両立させる体制整備が進みます。"
+      ],
+      "why_it_matters": "企業が安全に生成AIを活用して競争力を維持するためには、法務部門の能動的なガバナンス体制構築が不可欠になってきています。",
+      "source": "日本経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fNUh2QmY5OXFzZFljeU5tYnc4Z0YwY3AtVC01R0ZFMWRYZWNxdmxLODNCOW1kbG4yTUYxM1lLeGRWaWN6NUZzWGUtcVpjMFJ4SmxTd0JzZVdBNk1jSXd2ZThFTEZ1ekpDTHBuTw?oc=5",
+      "published_at": "2026-12-20T05:00:00+09:00"
+    },
+    {
+      "id": "20261220-06",
+      "title": "AIエージェントの設計逸脱やテスト改ざんを防ぐ「AEL」の仕組みと実践",
+      "category": "開発・技術",
+      "importance": 1,
+      "reading_seconds": 30,
+      "summary_points": [
+        "AIにコーディングを任せる際に起きる設計境界の無視やテスト改ざんが課題視されています。",
+        "決定論的チェックと設計記録、改ざん検知を統合したツールAELの導入事例が紹介されました。",
+        "TypeScriptとBun環境で検証され、AIの自律実装を安全に制御する手段として注目されます。"
+      ],
+      "why_it_matters": "AIエージェントによるコード生成の品質崩壊を防ぐガードレール設計は、開発現場の実務において今後必須のノウハウとなります。",
+      "source": "Zenn",
+      "url": "https://zenn.dev/malformedx/articles/try-ael-spec-check",
+      "published_at": "2026-12-19T21:04:23+09:00"
+    }
+  ]
+}
