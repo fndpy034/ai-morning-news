@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T06:53:08.962164+09:00",
+  "estimated_minutes": 3,
+  "morning_brief": "OpenAIによる難関数学の証明主張やPC操作AIの展開が進む一方、Anthropicの能力制限や専門家の警告など安全性への議論が過熱しています。技術の加速と規制・統制のせめぎ合いが鮮明な朝です。",
+  "is_sample": false,
+  "articles": [
+    {
+      "id": "20261221-01",
+      "title": "OpenAI、数学未解決問題「BSD予想」の証明を主張 約900頁の論文公開",
+      "category": "最新モデル",
+      "importance": 3,
+      "reading_seconds": 35,
+      "summary_points": [
+        "OpenAIがミレニアム懸賞問題の一つであるBSD予想の一部を証明したと発表しました。",
+        "提出された主論文は約900ページに及び、形式検証言語Leanで検証されたコードも膨大です。",
+        "数学界で長年未解決だった難問へのAI適用として、学術界に大きな衝撃を与えています。"
+      ],
+      "why_it_matters": "AIが単なる言語生成を超え、高度な論理検証や先端科学の未踏領域を解明する段階へ突入したことを示しており、今後の研究開発パラダイムを激変させる可能性があります。",
+      "source": "ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Zd1FiVURTOXViX0xZdThUbEFVSEljSnVRREpPdFN0RTRGWlZBWl9iZEpBUW40Z3MzUFR5RzFiNVg4OG9Fa0FJSGRhcnA2RHNvejdF?oc=5",
+      "published_at": "2026-12-21T04:54:00+09:00"
+    },
+    {
+      "id": "20261221-02",
+      "title": "Anthropicが次期Claudeの研究能力を制限へ 安全策か競争阻害かで波紋",
+      "category": "ビジネス・動向",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Anthropicは次期Claude OpusでLLMの事前学習に関する研究利用を制限すると発表しました。",
+        "AIが自律的にAIを高度化させる自己再帰的な加速を警戒した安全対策と説明されています。",
+        "一方で社内モデルは対象外なため、競合他社や米政府筋からは独占的な囲い込みとの批判も出ています。"
+      ],
+      "why_it_matters": "AIの自己進化リスクを防ぐ安全基準のあり方と、特定大手による技術独占の是非をめぐる議論が表面化しており、今後の業界規制の行方を占う重要局面です。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "published_at": "2026-12-20T07:32:15+09:00"
+    },
+    {
+      "id": "20261221-03",
+      "title": "ChatGPTの画面操作機能「Skydive」がWindowsにも提供拡大",
+      "category": "注目ツール",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "OpenAIはデスクトップ画面を認識して直接操作するSkydiveをWindows向けにも展開しました。",
+        "先行していたmacOS版に続き、ChatGPTデスクトップアプリ経由で手軽に利用可能になります。",
+        "当初限定されていた上位のProプランから、より安価な一般プランへも一時的にアクセスを開放しました。"
+      ],
+      "why_it_matters": "指示出しだけでPCの反復操作や事務作業を丸ごとAIエージェントに任せるワークフローが、Windows環境の一般ビジネス層へ一気に普及する足がかりになります。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published_at": "2026-12-19T08:04:08+09:00"
+    },
+    {
+      "id": "20261221-04",
+      "title": "DeepMind安全性責任者が退任 「AI版チェルノブイリ」を警告し減速訴え",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Google DeepMindでAI内部機構の解明を主導したニール・ナンダ氏が辞任を表明しました。",
+        "モデルの推論監視が高度化に追いついておらず、業界全体の開発ペース減速を強く訴えています。",
+        "今後は破局的リスクを防ぐため、AI評価を専門に行う非営利組織METRへと籍を移します。"
+      ],
+      "why_it_matters": "トップ研究者自らが開発速度に対する安全監視の限界を告発した形となり、各国の安全規制や企業のガバナンス体制見直しへのプレッシャーが一段と高まりそうです。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "published_at": "2026-12-20T08:17:45+09:00"
+    },
+    {
+      "id": "20261221-05",
+      "title": "米上院が新たな半導体輸出規制法案を可決 下院での審議へ進展",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 25,
+      "summary_points": [
+        "米上院は先端半導体および関連技術の輸出管理を一段と強化する新たな法案を可決しました。",
+        "AI開発に不可欠な計算基盤の国外流出を防ぐ狙いがあり、下院でも週内に審議される見込みです。",
+        "先端チップの国際供給網やグローバルなAIインフラ投資に影響を与える可能性があります。"
+      ],
+      "why_it_matters": "国家間のハイテク覇権争いがハードウェア規制の形でさらに強まり、ハードウェア調達コストやクラウド基盤の展開戦略に直接波及する要因となります。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "published_at": "2026-12-21T06:05:06+09:00"
+    },
+    {
+      "id": "20261221-06",
+      "title": "サイボウズが社内生成AI利用率93％を達成 ガイドライン刷新の内幕",
+      "category": "ビジネス・動向",
+      "importance": 1,
+      "reading_seconds": 25,
+      "summary_points": [
+        "サイボウズは社内ルールの抜本的見直しにより、社員の生成AI利用率を93%まで引き上げました。",
+        "「厳格すぎて使えない」という初期の縛りを改め、実務で安全に試せる運用指針へと再構築しました。",
+        "現場の創意工夫を阻害しないガバナンス設計が、全社的な業務効率化の鍵となったと伝えています。"
+      ],
+      "why_it_matters": "ルールで縛りすぎて活用が進まない多くの日本企業にとって、安全管理と活用推進を両立させた組織変革の実践知として非常に参考になる事例です。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81R1BaOVhfTUo5WVJVRXhtS0tOZno2N1FtaDJMcDcwbGlNakVGT0JkZ084U2ZIX2U3R3RLUmNNbER0dHlUdDFHeDZlU2tqZFlWLTJXX1ZZcEpJOVk?oc=5",
+      "published_at": "2026-12-21T06:00:07+09:00"
+    }
+  ]
+}

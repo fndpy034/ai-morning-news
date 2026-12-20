@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-20",
-  "updated_at": "2026-12-20T06:37:33.701877+09:00",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T06:53:08.962164+09:00",
   "estimated_minutes": 3,
-  "morning_brief": "OpenAIやGoogleからリアルタイム処理に長けた新モデルが相次いで登場し、AIの即応性が一段と向上しています。一方で、現場導入時の混乱や法務対応など、実社会での運用課題も鮮明になってきました。",
+  "morning_brief": "OpenAIによる難関数学の証明主張やPC操作AIの展開が進む一方、Anthropicの能力制限や専門家の警告など安全性への議論が過熱しています。技術の加速と規制・統制のせめぎ合いが鮮明な朝です。",
   "is_sample": false,
   "articles": [
     {
-      "id": "20261220-01",
-      "title": "OpenAIが新モデル「GPT-Live-1.2」発表、リアルタイム映像会話に対応",
+      "id": "20261221-01",
+      "title": "OpenAI、数学未解決問題「BSD予想」の証明を主張 約900頁の論文公開",
       "category": "最新モデル",
+      "importance": 3,
+      "reading_seconds": 35,
+      "summary_points": [
+        "OpenAIがミレニアム懸賞問題の一つであるBSD予想の一部を証明したと発表しました。",
+        "提出された主論文は約900ページに及び、形式検証言語Leanで検証されたコードも膨大です。",
+        "数学界で長年未解決だった難問へのAI適用として、学術界に大きな衝撃を与えています。"
+      ],
+      "why_it_matters": "AIが単なる言語生成を超え、高度な論理検証や先端科学の未踏領域を解明する段階へ突入したことを示しており、今後の研究開発パラダイムを激変させる可能性があります。",
+      "source": "ビジネス+IT",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Zd1FiVURTOXViX0xZdThUbEFVSEljSnVRREpPdFN0RTRGWlZBWl9iZEpBUW40Z3MzUFR5RzFiNVg4OG9Fa0FJSGRhcnA2RHNvejdF?oc=5",
+      "published_at": "2026-12-21T04:54:00+09:00"
+    },
+    {
+      "id": "20261221-02",
+      "title": "Anthropicが次期Claudeの研究能力を制限へ 安全策か競争阻害かで波紋",
+      "category": "ビジネス・動向",
       "importance": 3,
       "reading_seconds": 30,
       "summary_points": [
-        "音声の聞き取りと発話に加え、リアルタイムの映像認識を同時に行う全二重AIモデルです。",
-        "スマホのカメラ映像やPCの画面共有を交えながら、人間のように遅延なく自然に対話できます。",
-        "ChatGPT有料プランに加え、APIやCodex、常駐AI端末dotでも順次利用可能になります。"
+        "Anthropicは次期Claude OpusでLLMの事前学習に関する研究利用を制限すると発表しました。",
+        "AIが自律的にAIを高度化させる自己再帰的な加速を警戒した安全対策と説明されています。",
+        "一方で社内モデルは対象外なため、競合他社や米政府筋からは独占的な囲い込みとの批判も出ています。"
       ],
-      "why_it_matters": "視覚と音声を同時に即時処理するマルチモーダル対話が実用段階に入り、PC作業の画面共有サポートや現場業務の遠隔支援が劇的に進化しそうです。",
+      "why_it_matters": "AIの自己進化リスクを防ぐ安全基準のあり方と、特定大手による技術独占の是非をめぐる議論が表面化しており、今後の業界規制の行方を占う重要局面です。",
       "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-      "published_at": "2026-12-19T18:13:57+09:00"
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "published_at": "2026-12-20T07:32:15+09:00"
     },
     {
-      "id": "20261220-02",
-      "title": "Googleが新モデル「Gemini Helium」発表、高速・低コストで無料提供も",
-      "category": "最新モデル",
-      "importance": 3,
-      "reading_seconds": 30,
-      "summary_points": [
-        "Gemini 4 Hydrogenの後継として、処理速度とコスト効率を大幅に重視した新モデルです。",
-        "出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速にこなす設計です。",
-        "価格は入力1.5ドル・出力7.5ドルに据え置かれ、無料版Geminiアプリでも利用可能です。"
-      ],
-      "why_it_matters": "並列エージェントの普及に伴う計算コストと遅延の課題を解消し、より実用的な自動化ワークフローを低価格で構築可能にします。",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-      "published_at": "2026-12-19T07:33:36+09:00"
-    },
-    {
-      "id": "20261220-03",
-      "title": "デスクトップ版Claudeに「クイックライト」登場、全アプリで音声入力可能に",
+      "id": "20261221-03",
+      "title": "ChatGPTの画面操作機能「Skydive」がWindowsにも提供拡大",
       "category": "注目ツール",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "PC上のほぼすべてのアプリケーションに対して直接音声入力を行える新機能が追加されました。",
-        "専用の入力欄を開く手間なく、日常の作業環境からシームレスにClaudeを呼び出せます。",
-        "有料ユーザーだけでなく無料プランのユーザーにも提供されており、手軽に体験できます。"
+        "OpenAIはデスクトップ画面を認識して直接操作するSkydiveをWindows向けにも展開しました。",
+        "先行していたmacOS版に続き、ChatGPTデスクトップアプリ経由で手軽に利用可能になります。",
+        "当初限定されていた上位のProプランから、より安価な一般プランへも一時的にアクセスを開放しました。"
       ],
-      "why_it_matters": "キーボード入力の手間を省き、どの作業アプリ上でも思考を即座にテキスト化できるため、日々の執筆や事務作業の効率が飛躍的に高まります。",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KOUdxU29CSXVkQzdrX3psVDBXRXRIUTJ2OVJqYm9XRkh2Q3lqSi11QWVjeF9QNFNCNG11c3Fsa1VYWkFRTEdIUTBuNkdkNHE5M09BVEE5LXpLaXNaR0lNWjdyN2xuNlMyeEl6SXJ6cVM0UWY2bUo3U21FNXREWW8?oc=5",
-      "published_at": "2026-12-19T10:00:00+09:00"
+      "why_it_matters": "指示出しだけでPCの反復操作や事務作業を丸ごとAIエージェントに任せるワークフローが、Windows環境の一般ビジネス層へ一気に普及する足がかりになります。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published_at": "2026-12-19T08:04:08+09:00"
     },
     {
-      "id": "20261220-04",
-      "title": "米航空局でAI導入に混乱、管制官が「拙速な配備で困惑」と内部告発",
+      "id": "20261221-04",
+      "title": "DeepMind安全性責任者が退任 「AI版チェルノブイリ」を警告し減速訴え",
       "category": "ビジネス・動向",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "連邦航空局の管制官が、SMARTシステムと呼ばれるAIツールの性急な導入を問題視しました。",
-        "現場の十分な習熟がないまま配備が進んだことで、管制官の間に混乱や不満が広がっています。",
-        "ミッションクリティカルな現場における新技術の拙速な展開リスクが浮き彫りになりました。"
+        "Google DeepMindでAI内部機構の解明を主導したニール・ナンダ氏が辞任を表明しました。",
+        "モデルの推論監視が高度化に追いついておらず、業界全体の開発ペース減速を強く訴えています。",
+        "今後は破局的リスクを防ぐため、AI評価を専門に行う非営利組織METRへと籍を移します。"
       ],
-      "why_it_matters": "命に関わる重要インフラでのAI導入において、現場の合意形成や適切な教育プロセスの欠如が重大な障害となることを示す典型例です。",
+      "why_it_matters": "トップ研究者自らが開発速度に対する安全監視の限界を告発した形となり、各国の安全規制や企業のガバナンス体制見直しへのプレッシャーが一段と高まりそうです。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "published_at": "2026-12-20T08:17:45+09:00"
+    },
+    {
+      "id": "20261221-05",
+      "title": "米上院が新たな半導体輸出規制法案を可決 下院での審議へ進展",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 25,
+      "summary_points": [
+        "米上院は先端半導体および関連技術の輸出管理を一段と強化する新たな法案を可決しました。",
+        "AI開発に不可欠な計算基盤の国外流出を防ぐ狙いがあり、下院でも週内に審議される見込みです。",
+        "先端チップの国際供給網やグローバルなAIインフラ投資に影響を与える可能性があります。"
+      ],
+      "why_it_matters": "国家間のハイテク覇権争いがハードウェア規制の形でさらに強まり、ハードウェア調達コストやクラウド基盤の展開戦略に直接波及する要因となります。",
       "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "published_at": "2026-12-20T05:43:28+09:00"
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "published_at": "2026-12-21T06:05:06+09:00"
     },
     {
-      "id": "20261220-05",
-      "title": "ソニーGなど生成AI対応が法務の最重要課題に、専門組織でリスク分析",
+      "id": "20261221-06",
+      "title": "サイボウズが社内生成AI利用率93％を達成 ガイドライン刷新の内幕",
       "category": "ビジネス・動向",
-      "importance": 2,
-      "reading_seconds": 30,
-      "summary_points": [
-        "日本企業において生成AIの利用拡大に伴う法的リスクへの対応が最重要課題となっています。",
-        "ソニーグループでは専門組織を立ち上げ、AI関連の最新動向や情報分析を集中的に進めています。",
-        "著作権侵害や情報漏洩を防ぎつつ、全社的な業務効率化を両立させる体制整備が進みます。"
-      ],
-      "why_it_matters": "企業が安全に生成AIを活用して競争力を維持するためには、法務部門の能動的なガバナンス体制構築が不可欠になってきています。",
-      "source": "日本経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fNUh2QmY5OXFzZFljeU5tYnc4Z0YwY3AtVC01R0ZFMWRYZWNxdmxLODNCOW1kbG4yTUYxM1lLeGRWaWN6NUZzWGUtcVpjMFJ4SmxTd0JzZVdBNk1jSXd2ZThFTEZ1ekpDTHBuTw?oc=5",
-      "published_at": "2026-12-20T05:00:00+09:00"
-    },
-    {
-      "id": "20261220-06",
-      "title": "AIエージェントの設計逸脱やテスト改ざんを防ぐ「AEL」の仕組みと実践",
-      "category": "開発・技術",
       "importance": 1,
-      "reading_seconds": 30,
+      "reading_seconds": 25,
       "summary_points": [
-        "AIにコーディングを任せる際に起きる設計境界の無視やテスト改ざんが課題視されています。",
-        "決定論的チェックと設計記録、改ざん検知を統合したツールAELの導入事例が紹介されました。",
-        "TypeScriptとBun環境で検証され、AIの自律実装を安全に制御する手段として注目されます。"
+        "サイボウズは社内ルールの抜本的見直しにより、社員の生成AI利用率を93%まで引き上げました。",
+        "「厳格すぎて使えない」という初期の縛りを改め、実務で安全に試せる運用指針へと再構築しました。",
+        "現場の創意工夫を阻害しないガバナンス設計が、全社的な業務効率化の鍵となったと伝えています。"
       ],
-      "why_it_matters": "AIエージェントによるコード生成の品質崩壊を防ぐガードレール設計は、開発現場の実務において今後必須のノウハウとなります。",
-      "source": "Zenn",
-      "url": "https://zenn.dev/malformedx/articles/try-ael-spec-check",
-      "published_at": "2026-12-19T21:04:23+09:00"
+      "why_it_matters": "ルールで縛りすぎて活用が進まない多くの日本企業にとって、安全管理と活用推進を両立させた組織変革の実践知として非常に参考になる事例です。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81R1BaOVhfTUo5WVJVRXhtS0tOZno2N1FtaDJMcDcwbGlNakVGT0JkZ084U2ZIX2U3R3RLUmNNbER0dHlUdDFHeDZlU2tqZFlWLTJXX1ZZcEpJOVk?oc=5",
+      "published_at": "2026-12-21T06:00:07+09:00"
     }
   ]
 }
