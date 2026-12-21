@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-21T06:53:08.962164+09:00",
+  "updated_at": "2026-12-22T06:46:41.577233+09:00",
   "dates": [
+    {
+      "date": "2026-12-22",
+      "count": 6,
+      "estimated_minutes": 3,
+      "morning_brief": "今朝はAnthropicによる最新モデル「Claude Opus 5.6」の発表やOpenAIの新プログラム始動など注目のニュースが目白押しです。AIの高度化に伴い、開発者の働き方やセキュリティ活用のあり方にも変化が広がっています。",
+      "is_sample": false
+    },
     {
       "date": "2026-12-21",
       "count": 6,

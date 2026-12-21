@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T06:46:41.577233+09:00",
+  "estimated_minutes": 3,
+  "morning_brief": "今朝はAnthropicによる最新モデル「Claude Opus 5.6」の発表やOpenAIの新プログラム始動など注目のニュースが目白押しです。AIの高度化に伴い、開発者の働き方やセキュリティ活用のあり方にも変化が広がっています。",
+  "is_sample": false,
+  "articles": [
+    {
+      "id": "20261222-01",
+      "title": "「Claude Opus 5.6」登場！プログラミング性能で競合を凌駕",
+      "category": "最新モデル",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Anthropicが最新モデル「Claude Opus 5.6」を正式発表いたしました。",
+        "プログラミング能力の評価試験において「GPT-6.3 Astra」を超えるスコアを記録しました。",
+        "価格を据え置きつつ、より高度な日常的コーディングや専門業務への対応を実現しています。"
+      ],
+      "why_it_matters": "プログラミングや業務自動化の効率が飛躍的に向上するため、開発現場での生成AI選定やツール乗り換えの大きな動機となりそうです。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rZkdPWHRuU29ST29nSWdXWW5VY1FVMFdrZm0tRmo4eHhWeFA0UFJORElEVm56UmVzNV9rdkFBRi1Cd1AwWTNJRkV0dkdPNnRrOGc?oc=5",
+      "published_at": "2026-12-22T06:03:00+09:00"
+    },
+    {
+      "id": "20261222-02",
+      "title": "OpenAIが先進AIモデルの早期アクセス枠「Voyager」発表",
+      "category": "ビジネス・動向",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "OpenAIが選抜企業向けの早期アクセスプログラム「Voyager」を開始しました。",
+        "未発表の強力な新モデル「GPT-Ada」などをいち早く実証実験に提供します。",
+        "難解なビジネス課題や研究上の課題を解決し、実用化の加速を目指す取り組みです。"
+      ],
+      "why_it_matters": "企業における最先端AIの先行利用が進み、新技術を活用したエンタープライズ領域の差別化や競争が激化すると予想されます。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/voyager",
+      "published_at": "2026-12-21T23:00:00+09:00"
+    },
+    {
+      "id": "20261222-03",
+      "title": "国産フルスクラッチ言語モデル最高水準「edama-petit」公開",
+      "category": "開発・技術",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Third IntelligenceがAIモデル「edama-petit-0.1」を新しく公開しました。",
+        "国内で独自開発されたフルスクラッチのモデルとして最高水準の総合性能を誇ります。",
+        "商用利用も可能となっており、国内の多様なビジネスシーンでの活用が期待されます。"
+      ],
+      "why_it_matters": "国内発の独自開発LLMの選択肢が増えることで、データセキュリティや日本語特有の要件に対応した柔軟なシステム構築が可能になります。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/",
+      "published_at": "2026-12-21T19:59:24+09:00"
+    },
+    {
+      "id": "20261222-04",
+      "title": "AI時代に試される開発者の進路と役割変化、燃え尽きへの懸念",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "AIの普及に伴い、ソフトウェア開発者の進路や役割の変化が大きな議論を呼んでいます。",
+        "開発を離れる人、役割を変えて残る人、作業の疲れを感じる人の3パターンが顕在化しました。",
+        "単にコードを書くだけではない、新たなキャリア形成や働き方の再定義が必要とされています。"
+      ],
+      "why_it_matters": "AI主導の自動化が進む中で、エンジニア個人のスキルの方向性やメンタルヘルスを保つ働き方を考える重要性が増しています。",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
+      "published_at": "2026-12-22T05:00:00+09:00"
+    },
+    {
+      "id": "20261222-05",
+      "title": "OpenAIがセキュリティ専門家向けにモデルの利用制限を緩和",
+      "category": "注目ツール",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "OpenAIが企業の要望を受け、セキュリティ専門家向けの新モデルをリリースしました。",
+        "従来厳しく制限されていたモデル利用を緩和し、防御側が迅速にパッチを適用できるよう支援します。",
+        "企業のシステム防御力を向上させ、サイバー攻撃に対抗するスピードを高める狙いです。"
+      ],
+      "why_it_matters": "セキュリティ対抗策にAIを積極的に活用できるようになり、企業のサイバー防衛体制や脆弱性対応のスピードが劇的に改善します。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "published_at": "2026-12-22T06:35:40+09:00"
+    },
+    {
+      "id": "20261222-06",
+      "title": "Protonがプライバシー重視のAI翻訳サービスでGoogleに対抗",
+      "category": "注目ツール",
+      "importance": 1,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Protonがデータプライバシーに配慮した新しいAI翻訳サービスを発表しました。",
+        "テキストや画像、文書を75言語間で翻訳でき、ユーザーデータは保持されません。",
+        "翻訳データをAIの追加学習に使用しないため、機密情報の取り扱い時も安全に利用できます。"
+      ],
+      "why_it_matters": "情報漏洩リスクを心配せずに業務文書を翻訳できるようになるため、厳格なデータ管理が求められる企業での利用価値が高まります。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-privacy-focused-translation-service/",
+      "published_at": "2026-12-22T02:42:29+09:00"
+    }
+  ]
+}
