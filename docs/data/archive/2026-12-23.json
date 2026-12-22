@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23T06:42:54.959923+09:00",
+  "estimated_minutes": 3,
+  "morning_brief": "今朝はOpenAIの金融特化モデル「GPT-6.3 Astra」やGoogleによる検索流入減の公式言及など、実社会への深い影響を示すニュースが目立ちます。エージェント間連携やモバイル開発など実務の変革も加速しています。",
+  "is_sample": false,
+  "articles": [
+    {
+      "id": "20261223-01",
+      "title": "OpenAI、金融特化ChatGPTに新モデル「GPT-6.3 Astra」を投入",
+      "category": "最新モデル",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "OpenAIは金融業界向けChatGPTに最新モデルGPT-6.3 Astraを搭載しました。",
+        "高度な財務推論や金融特化検索、企業のスクリーニング機能を大幅に強化しています。",
+        "財務データの参照範囲も拡張され、より実践的で精緻な市場分析が可能になります。"
+      ],
+      "why_it_matters": "汎用LLMから特定産業に最適化された専門モデルへのシフトを象徴しており、金融機関の業務効率化と投資判断の精度向上に直結します。",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "2026-12-23T04:00:00+09:00"
+    },
+    {
+      "id": "20261223-02",
+      "title": "Google、AI検索機能によりWebサイトへの流入が大幅減退と認める",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Google社員が削除された公式ブログ内でAI検索による流入減を認めました。",
+        "情報源となったメディアやサイトへのクリック数が大幅に減っていると指摘しています。",
+        "検索結果内で回答が完結するゼロクリック検索の進展が改めて浮き彫りとなりました。"
+      ],
+      "why_it_matters": "企業のオウンドメディアやWebパブリッシャーのSEO戦略は根底から見直しを迫られており、トラフィック依存からの脱却が急務です。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "published_at": "2026-12-23T02:33:24+09:00"
+    },
+    {
+      "id": "20261223-03",
+      "title": "AIコーディング「Devin」がiOS対応、スマホからPR承認が可能に",
+      "category": "注目ツール",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Cognitionは自律型AIエンジニアDevinのiPhoneおよびiPad版を提供開始しました。",
+        "PCを開かずにタスクの指示出しやプルリクエストの確認、マージ作業を完結できます。",
+        "移動中や出先からでも本格的なソフトウェア開発の監督が可能になります。"
+      ],
+      "why_it_matters": "開発者が自らコードを書く時代から、モバイル端末でAIエージェントの作業を随時承認・指示する監督者モデルへの移行を加速させます。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "published_at": "2026-12-23T01:41:50+09:00"
+    },
+    {
+      "id": "20261223-04",
+      "title": "Meta、AIエージェント同士が自律通信・連携する新ネットワーク発表",
+      "category": "注目ツール",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Metaは自社AIエージェントMuse同士が通信・協調するMuse Networkを発表しました。",
+        "家族や同僚のAI同士が裏側で情報交換し、予定調整などの共通タスクを進めます。",
+        "人間が直接連絡を取り合わなくてもAI同士で認識合わせができる世界を目指します。"
+      ],
+      "why_it_matters": "人間とAIの1対1の対話から、AIエージェント同士が自律分散的に調整を行うマルチエージェント社会への重要な一歩となります。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "published_at": "2026-12-22T19:41:22+09:00"
+    },
+    {
+      "id": "20261223-05",
+      "title": "エージェントAI導入組織の7割が予算超過、見落とされがちな隠れコスト",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "IDCの調査でエージェンティックAI支出が予算を超過した組織が72％に達しました。",
+        "推論費用だけでなく品質評価やレッドチーミングのコストが計画外だったと分析されています。",
+        "専門人材の確保にかかる人件費なども予算圧迫の主要因として挙げられています。"
+      ],
+      "why_it_matters": "PoCから本番運用へ進む企業が増える中、API利用料以外の運用・安全対策コストを織り込んだ現実的な投資計画の策定が不可欠です。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+      "published_at": "2026-12-22T11:28:00+09:00"
+    },
+    {
+      "id": "20261223-06",
+      "title": "保険大手Marsh、AI前提開発で納期1年前倒し・コスト6割削減を達成",
+      "category": "開発・技術",
+      "importance": 1,
+      "reading_seconds": 30,
+      "summary_points": [
+        "米保険ブローカー大手がAIコーディングを前提にした開発プロセスの刷新論文を発表しました。",
+        "ロンドン市場向けシステム開発において稼働時期を1年前倒しし費用を約6割削減しました。",
+        "開発チームの規模を半減させつつ大規模基幹開発を成功させた実践報告となっています。"
+      ],
+      "why_it_matters": "単なるツール導入にとどまらず、開発体制やプロセス自体をAI前提に再設計することで劇的なコスト削減と高速化が実現できる好例です。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+      "published_at": "2026-12-22T12:00:00+09:00"
+    }
+  ]
+}
