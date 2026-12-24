@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T06:43:18.031586+09:00",
+  "estimated_minutes": 3,
+  "morning_brief": "OpenAIによる規制機関の提案や新モデル発表など、業界のルール作りと技術革新が同時に加速しています。身近なアプリや業務へのAI連携も進み、実務での活用法を押さえる重要性が増しています。",
+  "is_sample": false,
+  "articles": [
+    {
+      "id": "20261225-01",
+      "title": "サム・アルトマン氏、AIの「賢さ」に上限を設ける米連邦機関の新設を提案",
+      "category": "ビジネス・動向",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "OpenAIのサム・アルトマンCEOが、最先端AIを監督する新たな米連邦機関の新設を提案しました。",
+        "人間を超えるAIの知能向上に上限を設け、開発企業に安全性の検証義務を課すことを主張しています。",
+        "国際的な安全基準の策定を主導させ、急速な技術進化に対する安全対策の義務化を目指す考えです。"
+      ],
+      "why_it_matters": "フロンティアAIの開発規制が現実味を帯びる中、今後のAI活用ルールや国際標準の行方に大きな影響を与えるニュースです。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
+      "published_at": "2026-12-24T10:51:08+09:00"
+    },
+    {
+      "id": "20261225-02",
+      "title": "OpenAI、限定モデル「GPT-Ada」発表　高度な動画制作やコード生成が可能に",
+      "category": "最新モデル",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "OpenAIは限定組織向けプログラム「Voyager」を開始し、新モデル「GPT-Ada」を公開しました。",
+        "コーディング性能が大幅に向上しており、プログラム作成を通じて高度な動画制作などを実現します。",
+        "初期提供を受けたユーザーからは、多様な応用例や動画コンテンツの生成成果が相次いで報告されています。"
+      ],
+      "why_it_matters": "AIによるコーディング支援が映像制作などクリエイティブ領域へ一気に広がり、制作プロセスの変革が期待されます。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
+      "published_at": "2026-12-24T12:21:42+09:00"
+    },
+    {
+      "id": "20261225-03",
+      "title": "MetaのAI「Muse」が日本市場で拡大　確定申告準備や外部サービス連携を強化",
+      "category": "注目ツール",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "日本市場で好調なMetaのAI「Muse」が、新たに国内企業7社とのサービス連携を発表しました。",
+        "レシート画像を送信するだけでfreee会計へ取引登録できる機能など、確定申告準備にも活用可能です。",
+        "無料ランキング首位を維持する中、日常業務やプライベートの手間を削減するツールとして定着が進みます。"
+      ],
+      "why_it_matters": "対話型AIが会計ソフトなど既存インフラと直接つながることで、個人事業主やビジネスパーソンのバックオフィス作業が激変します。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+      "published_at": "2026-12-24T20:25:45+09:00"
+    },
+    {
+      "id": "20261225-04",
+      "title": "ルネサスとアトム、ヒューマノイド専用半導体の開発と工場活用に向け協業へ",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "ルネサスとロボット新興のアトムが、ヒューマノイド開発に向けた協業基本合意書を締結しました。",
+        "ロボット専用半導体の共同開発を進めると同時に、実際の半導体製造工場への実戦投入を目指します。",
+        "次世代の製造ラインにおける労働力不足解消や自動化の切り札として、今後の展開が注目されます。"
+      ],
+      "why_it_matters": "身体性を持つAI（フィジカルAI）と国産半導体大手の連携により、製造業の自動化が新たなフェーズに入ります。",
+      "source": "ITmedia AI+",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
+      "published_at": "2026-12-24T17:30:00+09:00"
+    },
+    {
+      "id": "20261225-05",
+      "title": "Anthropic開発者が明かす「Claude Code」実践的活用ノウハウ12選",
+      "category": "開発・技術",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Anthropicの「Claude Code」開発担当者が、自身の最新の活用事例12パターンを公開しました。",
+        "1年前と比べてツールの利用方法が劇的に変化しており、より直感的かつ自動化された開発手法を提示しています。",
+        "AIアシスタントに任せる範囲を広げることで、エンジニアの作業効率を最大化するヒントが満載です。"
+      ],
+      "why_it_matters": "開発現場のトップ走者が実践する具体ノウハウを知ることで、自社のAIコーディング導入や業務効率化を即座にアップデートできます。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+      "published_at": "2026-12-24T09:40:42+09:00"
+    },
+    {
+      "id": "20261225-06",
+      "title": "人気タスク管理アプリ「Things」がChatGPTおよびClaudeに対応開始",
+      "category": "注目ツール",
+      "importance": 1,
+      "reading_seconds": 30,
+      "summary_points": [
+        "定番タスク管理アプリ「Things」が、ChatGPTおよびClaudeとの直接連携機能をリリースしました。",
+        "ユーザーは好みのAIに自然言語で指示するだけで、タスク作成やプロジェクト整理、日程管理を行えます。",
+        "日常的なスケジュール調整やToDo管理がAI対話だけで完了し、個人生産性の向上につながります。"
+      ],
+      "why_it_matters": "日常的に使うタスク管理ツールが主要AIと直結することで、個人のワークフロー管理がよりシームレスかつ強力になります。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "published_at": "2026-12-24T00:00:00+09:00"
+    }
+  ]
+}
