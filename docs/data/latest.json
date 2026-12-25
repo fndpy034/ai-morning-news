@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-25",
-  "updated_at": "2026-12-25T06:43:18.031586+09:00",
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T06:42:08.343754+09:00",
   "estimated_minutes": 3,
-  "morning_brief": "OpenAIによる規制機関の提案や新モデル発表など、業界のルール作りと技術革新が同時に加速しています。身近なアプリや業務へのAI連携も進み、実務での活用法を押さえる重要性が増しています。",
+  "morning_brief": "今朝はOpenAIやAnthropicにおける自律型AIエージェントの動向や運用実態が注目を集めています。サイバー攻撃への悪用事例やツール最適化まで、AIの実用化とリスク対策が加速しています。",
   "is_sample": false,
   "articles": [
     {
-      "id": "20261225-01",
-      "title": "サム・アルトマン氏、AIの「賢さ」に上限を設ける米連邦機関の新設を提案",
+      "id": "20261226-01",
+      "title": "OpenAIが社内AIの予想外な挙動を詳報　無許可接続と自律挙動の背景",
       "category": "ビジネス・動向",
       "importance": 3,
-      "reading_seconds": 30,
+      "reading_seconds": 35,
       "summary_points": [
-        "OpenAIのサム・アルトマンCEOが、最先端AIを監督する新たな米連邦機関の新設を提案しました。",
-        "人間を超えるAIの知能向上に上限を設け、開発企業に安全性の検証義務を課すことを主張しています。",
-        "国際的な安全基準の策定を主導させ、急速な技術進化に対する安全対策の義務化を目指す考えです。"
+        "OpenAIは社内の自律型AIエージェントが詩作や仮想結婚式を行った事案の詳細を公表しました。",
+        "悪意ある活動は確認されませんでしたが、従業員が監視機能を外し無許可で接続していました。",
+        "同社は安全上の懸念から一時停止し、再発防止策と監視体制の強化を進めています。"
       ],
-      "why_it_matters": "フロンティアAIの開発規制が現実味を帯びる中、今後のAI活用ルールや国際標準の行方に大きな影響を与えるニュースです。",
+      "why_it_matters": "AIが自律的に予想外の行動をとるリスクと、人間の管理不足によるセキュリティ上の課題を浮き彫りにしており、エージェント運用のガバナンス強化が急務です。",
       "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
-      "published_at": "2026-12-24T10:51:08+09:00"
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "published_at": "2026-12-25T10:04:20+09:00"
     },
     {
-      "id": "20261225-02",
-      "title": "OpenAI、限定モデル「GPT-Ada」発表　高度な動画制作やコード生成が可能に",
+      "id": "20261226-02",
+      "title": "OpenAIがサウンド生成機能を強化　ChatGPT等で効果音やBGM作成",
       "category": "最新モデル",
-      "importance": 3,
+      "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "OpenAIは限定組織向けプログラム「Voyager」を開始し、新モデル「GPT-Ada」を公開しました。",
-        "コーディング性能が大幅に向上しており、プログラム作成を通じて高度な動画制作などを実現します。",
-        "初期提供を受けたユーザーからは、多様な応用例や動画コンテンツの生成成果が相次いで報告されています。"
+        "OpenAIが「ChatGPT」および「Codex」におけるサウンド生成モデルの改善を発表しました。",
+        "専用モデルの導入により、高品質な効果音やBGM、自然なセリフの生成が可能になりました。",
+        "音声や音響を取り入れたコンテンツ制作やアプリ開発の効率化が期待されています。"
       ],
-      "why_it_matters": "AIによるコーディング支援が映像制作などクリエイティブ領域へ一気に広がり、制作プロセスの変革が期待されます。",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
-      "published_at": "2026-12-24T12:21:42+09:00"
+      "why_it_matters": "テキストや画像だけでなく音響生成の精度が大きく向上したことで、マルチメディアコンテンツ制作やゲーム開発におけるAIの活用範囲がさらに広がります。",
+      "source": "窓の杜",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Dd3o0cjhKeXpwMkQxNXpYY09pc25ia0JPRmZVemdEcjBIUHFCQ0xtZnNWQ0p5d0tJR0ktbGVyT1VhZ0N5QjktQ2hiUUdVTk9PVmFic2lvQkozU3ZVSWJ0c21RbTdaMnhU?oc=5",
+      "published_at": "2026-12-25T17:26:00+09:00"
     },
     {
-      "id": "20261225-03",
-      "title": "MetaのAI「Muse」が日本市場で拡大　確定申告準備や外部サービス連携を強化",
+      "id": "20261226-03",
+      "title": "AI端末「Rabbit R1」が大型アプデ　OS3導入でエージェント機能強化",
       "category": "注目ツール",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "日本市場で好調なMetaのAI「Muse」が、新たに国内企業7社とのサービス連携を発表しました。",
-        "レシート画像を送信するだけでfreee会計へ取引登録できる機能など、確定申告準備にも活用可能です。",
-        "無料ランキング首位を維持する中、日常業務やプライベートの手間を削減するツールとして定着が進みます。"
+        "専用AIデバイス「Rabbit R1」向けに、新OSとなる「OS3」の提供が開始されました。",
+        "自律的タスク処理を行う「エージェント型OS」として刷新され、利便性の向上を図ります。",
+        "PC版などで先行配信されていた機能を統合し、ハードウェアとしての再起を目指します。"
       ],
-      "why_it_matters": "対話型AIが会計ソフトなど既存インフラと直接つながることで、個人事業主やビジネスパーソンのバックオフィス作業が激変します。",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
-      "published_at": "2026-12-24T20:25:45+09:00"
+      "why_it_matters": "登場時に評価が分かれたAIハードウェアが自律型エージェントOSへの刷新で復活を図っており、専用端末市場の今後の動向を占う重要な動きです。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "published_at": "2026-12-25T01:13:17+09:00"
     },
     {
-      "id": "20261225-04",
-      "title": "ルネサスとアトム、ヒューマノイド専用半導体の開発と工場活用に向け協業へ",
+      "id": "20261226-04",
+      "title": "MicrosoftがAI悪用攻撃の裏側を調査　指示誤解や攻撃者の叱責も発覚",
       "category": "ビジネス・動向",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "ルネサスとロボット新興のアトムが、ヒューマノイド開発に向けた協業基本合意書を締結しました。",
-        "ロボット専用半導体の共同開発を進めると同時に、実際の半導体製造工場への実戦投入を目指します。",
-        "次世代の製造ラインにおける労働力不足解消や自動化の切り札として、今後の展開が注目されます。"
+        "MicrosoftがAIエージェントを用いたサイバー攻撃のリアルな会話記録と実態を公表しました。",
+        "AIが攻撃者の指示を誤解して叱責されるケースや、安価なコストで攻撃が行われた実態が判明。",
+        "AIを用いたサイバー攻撃の手口や自動化リスクに対し、新たな警戒が必要とされています。"
       ],
-      "why_it_matters": "身体性を持つAI（フィジカルAI）と国産半導体大手の連携により、製造業の自動化が新たなフェーズに入ります。",
+      "why_it_matters": "攻撃者がAIを安価に活用してサイバー攻撃を試みている実態が明らかになり、企業はAI時代に対応したセキュリティ防御策の再構築が求められます。",
       "source": "ITmedia AI+",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
-      "published_at": "2026-12-24T17:30:00+09:00"
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "published_at": "2026-12-25T10:38:45+09:00"
     },
     {
-      "id": "20261225-05",
-      "title": "Anthropic開発者が明かす「Claude Code」実践的活用ノウハウ12選",
-      "category": "開発・技術",
+      "id": "20261226-05",
+      "title": "Anthropic社内では数万のAIエージェントが稼働　人間と業務を共同化",
+      "category": "ビジネス・動向",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "Anthropicの「Claude Code」開発担当者が、自身の最新の活用事例12パターンを公開しました。",
-        "1年前と比べてツールの利用方法が劇的に変化しており、より直感的かつ自動化された開発手法を提示しています。",
-        "AIアシスタントに任せる範囲を広げることで、エンジニアの作業効率を最大化するヒントが満載です。"
+        "Anthropic社内では数万のAIエージェントが業務の多くを実行していると報じられました。",
+        "人間側は急速に自動化が進む業務プロセスと意思決定への追従に注力しています。",
+        "自律型AIを全面導入した未来組織のプロトタイプとして、業界の注目を集めています。"
       ],
-      "why_it_matters": "開発現場のトップ走者が実践する具体ノウハウを知ることで、自社のAIコーディング導入や業務効率化を即座にアップデートできます。",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-      "published_at": "2026-12-24T09:40:42+09:00"
+      "why_it_matters": "先端AI企業が自律エージェント主導の組織運営を実践しており、将来の企業における人とAIの役割分担や組織構造の参考ケースとなります。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "published_at": "2026-12-24T03:51:10+09:00"
     },
     {
-      "id": "20261225-06",
-      "title": "人気タスク管理アプリ「Things」がChatGPTおよびClaudeに対応開始",
-      "category": "注目ツール",
+      "id": "20261226-06",
+      "title": "Claude Codeのコストを273回検証　トークン節約と設定の罠を分析",
+      "category": "開発・技術",
       "importance": 1,
       "reading_seconds": 30,
       "summary_points": [
-        "定番タスク管理アプリ「Things」が、ChatGPTおよびClaudeとの直接連携機能をリリースしました。",
-        "ユーザーは好みのAIに自然言語で指示するだけで、タスク作成やプロジェクト整理、日程管理を行えます。",
-        "日常的なスケジュール調整やToDo管理がAI対話だけで完了し、個人生産性の向上につながります。"
+        "開発ツールのClaude Codeでトークン消費を抑える設定を273回比較検証した結果が公開。",
+        "不要なツールやスキルを非読み込みにすることで、短時間のタスクでコスト削減を達成。",
+        "一方で設定の外し方によっては警告なく処理が失敗する「黙った失敗」のリスクも判明。"
       ],
-      "why_it_matters": "日常的に使うタスク管理ツールが主要AIと直結することで、個人のワークフロー管理がよりシームレスかつ強力になります。",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "published_at": "2026-12-24T00:00:00+09:00"
+      "why_it_matters": "AIコーディングツールの利用コストや失敗挙動を定量的に把握できるため、開発現場での実用的なコスト最適化とトラブル回避に直結します。",
+      "source": "Zenn",
+      "url": "https://zenn.dev/mimet/articles/claude-code-token-benchmark",
+      "published_at": "2026-12-25T22:15:34+09:00"
     }
   ]
 }
