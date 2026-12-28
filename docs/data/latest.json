@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28T06:39:03.330028+09:00",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T06:44:25.802229+09:00",
   "estimated_minutes": 3,
-  "morning_brief": "今朝はGoogleによる最新モデルの安全対策から、行政・企業のAIエージェント導入の最前線まで幅広くお届けします。安全性の確保と現場での本格活用が同時に加速する、AI時代の潮流を素早く把握しましょう。",
+  "morning_brief": "年末を迎えてもAI業界の動きは激しく、Anthropicの3D設計ツール公開やOpenAIの実店舗進出などが話題です。行政でのAI活用や米国の半導体規制など、2027年に向けた重要な動向が目立ちます。",
   "is_sample": false,
   "articles": [
     {
-      "id": "20261228-01",
-      "title": "Google、Geminiの暗号解読リスクを防ぐ専用の安全ガードレールを導入",
-      "category": "最新モデル",
-      "importance": 3,
-      "reading_seconds": 30,
-      "summary_points": [
-        "Googleは最新AI「Gemini」における暗号解読機能への安全対策を強化すると発表しました。",
-        "モデルが暗号の安全性を弱める用途で悪用されないよう、専用のセーフガードが追加されます。",
-        "強力なAI能力の進歩に伴い、サイバーセキュリティ上のリスク予防策が急務となっています。"
-      ],
-      "why_it_matters": "AIモデルの高性能化に伴いセキュリティ上の危険が懸念される中、開発ベンダーが高度な悪用防止に踏み切った重要な動きとして注視されています。",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "published_at": "2026-12-28T04:32:22+09:00"
-    },
-    {
-      "id": "20261228-02",
-      "title": "デジタル庁がAIエージェント新方針を発表、全府省庁で導入が本格化へ",
-      "category": "ビジネス・動向",
-      "importance": 3,
-      "reading_seconds": 30,
-      "summary_points": [
-        "デジタル庁が先進的AI利活用アドバイザリーボードで今後のガイドライン改定方針案を示しました。",
-        "全25府省庁で300件以上のAIシステムが稼働し、日常業務インフラへと定着しつつあります。",
-        "政府の調達・活用基準の改定は、民間のシステム開発やRFPの新たな標準となる見通しです。"
-      ],
-      "why_it_matters": "政府機関でのAIエージェント利用が実証実験から本番運用に移行したことで、民間企業にとってもAI運用のデファクトスタンダードとして影響を与えます。",
-      "source": "Zenn",
-      "url": "https://zenn.dev/syoshida07/articles/f711b71c52a428",
-      "published_at": "2026-12-27T21:28:19+09:00"
-    },
-    {
-      "id": "20261228-03",
-      "title": "文部科学省、学校や事業者向けの生成AIガイドライン改定素案を公表",
-      "category": "ビジネス・動向",
-      "importance": 2,
-      "reading_seconds": 30,
-      "summary_points": [
-        "文部科学省は、教育現場や事業者向けに向けた生成AIガイドラインの改定素案を提示しました。",
-        "教科ごとの具体的な利用上の留意点や、提供事業者が配慮すべき事項などが明記されています。",
-        "学校教育におけるAI利活用の適正化と、児童・生徒の学びの質向上の両立を目指しています。"
-      ],
-      "why_it_matters": "教育分野での生成AI活用基準が整理されることで、今後の学習支援ツール開発や次世代の人材育成、利用ルールの策定に直接大きな影響を及ぼします。",
-      "source": "こどもとIT",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yTVRNMkZnNFpZa2NVSUZKVmJoakxVRUNiM2duOGU2U2dfMndySzVSZU5xZ25EMmJGNkpuSmZuTk5VUkN0V1ItVHZwMXpNQ0p6b3pPM0ZzTEZUTEJTM0tVMktNZDY?oc=5",
-      "published_at": "2026-12-28T06:30:00+09:00"
-    },
-    {
-      "id": "20261228-04",
-      "title": "電通、約2.2万人規模の社内問い合わせをTeamsとAI一次対応へ統合",
+      "id": "20261229-01",
+      "title": "Anthropicが「Claude 3D Builds」β版を公開！自然言語で3D設計が可能に",
       "category": "注目ツール",
-      "importance": 2,
+      "importance": 3,
       "reading_seconds": 30,
       "summary_points": [
-        "電通はITや経理、法務など膨大な社内問い合わせ窓口をTeamsへ一本化しました。",
-        "AIによる一次対応を前提とすることで、有人対応の人件費やツール維持費の削減を図ります。",
-        "月数千件に及ぶ社内サポート業務を効率化し、社内のAI活用インフラを再構築しました。"
+        "AnthropicはClaudeとの対話のみで3Dモデルの生成や編集ができる新機能をβ版として公開しました。",
+        "CADの専門的な操作経験がないユーザーでも、手軽に立体データの作成や変更を行うことが可能です。",
+        "物理シミュレーションによる動作確認や強度評価に対応し、3Dプリンターでの造形までを支援します。"
       ],
-      "why_it_matters": "大企業における社内ヘルプデスクのAI化事例として、問い合わせコスト削減と従業員の利便性向上を両立する具体的なモデルケースとなります。",
+      "why_it_matters": "専門知識が必要だった3D設計のハードルが劇的に下がります。製造業や個人制作において、アイデアのプロトタイプ化がこれまで以上に高速化すると期待されます。",
       "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
-      "published_at": "2026-12-27T08:00:00+09:00"
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
+      "published_at": "2026-12-28T11:00:00+09:00"
     },
     {
-      "id": "20261228-05",
-      "title": "履歴書にAIしか読めない隠し文字、自動選考を欺く不正手法が20万件調査で判明",
+      "id": "20261229-02",
+      "title": "OpenAIが実店舗事業に本格参入へ！担当人材を最高年俸7000万円で募集",
+      "category": "ビジネス・動向",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "OpenAIがリアル店舗事業の立ち上げを担う人材の募集を開始したことが明らかになりました。",
+        "提示された報酬額は最大で約7000万円に達し、同社が物理拠点に注力する姿勢がうかがえます。",
+        "オンライン中心だった生成AI体験が、リアルな体験型店舗へと広がる可能性が注目されています。"
+      ],
+      "why_it_matters": "AI大手がデジタル空間を飛び出し、ハードウェアや物理空間での顧客体験提供に本腰を入れ始めました。今後のリアル店舗ビジネスのあり方を変える可能性があります。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmN4OXI1bS1HZmZLXzdPanBoa0lpTTNhZ05IUnZCa2RYNjNFRTRMejA0X0tJTlEySWszbDh2UXZDMGY5dkQ2eVZQclZhamxaQi1lVnE0eFh6NTByUHphTGRyWUVKbmJ4eFk5ZHNSU3dQWlpEZlI3V205cFE0dTBQUjluN1dYQTg?oc=5",
+      "published_at": "2026-12-29T06:00:00+09:00"
+    },
+    {
+      "id": "20261229-03",
+      "title": "AWSがOpenAIモデル対応のAIエージェント管理基盤をプレビュー公開",
       "category": "開発・技術",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "米大学などの研究チームが履歴書スクリーニングAIに対するプロンプト注入攻撃を調査しました。",
-        "人間には見えない透明文字で指示を埋め込み、AI選考を有利に導く手口の実態が明かされました。",
-        "20万件規模の調査により、採用AIを対象にしたこのハック行為が現実で常態化していると判明しました。"
+        "AWSはOpenAIモデルを活用するAIエージェントの構築・管理基盤をプレビュー公開しました。",
+        "企業が自社クラウド環境内で安全にAIエージェントを制御・実行できる構成を実現しています。",
+        "企業のガバナンスとデータセキュリティを維持しながら、高度な自動化を導入可能にします。"
       ],
-      "why_it_matters": "AIを用いた書類選考の普及に伴い、自動評価を悪用する攻撃手法のリスクが浮き彫りになり、選考システムのセキュリティ強化が急務となっています。",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-      "published_at": "2026-12-27T12:00:00+09:00"
+      "why_it_matters": "エンタープライズ領域でAIエージェントを本番運用する際、セキュリティと集中管理が最大の課題でした。自社環境で動かせるインフラ整備により導入が一気に加速しそうです。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QdmVjR21hcW1wTWRqTlFXdVV3STdWLXBsOThEdVlkMi1sekJSWTBFMEQ3cjRQd2hWRmdHZ2ltWkN1engzM0NpTzFjR2lBSnRjT3ln?oc=5",
+      "published_at": "2026-12-29T04:45:00+09:00"
     },
     {
-      "id": "20261228-06",
-      "title": "安全懸念から研究者が離脱する「AI pace-quitting」現象が2026年に拡大",
+      "id": "20261229-04",
+      "title": "官僚の長時間労働は解消するか？2027年1月より国会答弁作成AIが本格始動",
       "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "政府職員向けに答弁作成を支援するAIアプリが2027年1月の通常国会から本格提供されます。",
+        "NTTドコモビジネスが開発し、過酷な過重労働が課題となっている官僚の答弁作成業務を効率化します。",
+        "過年度のデータや関連法令の参照を自動化し、正確かつ迅速な答弁作成を強力にアシストします。"
+      ],
+      "why_it_matters": "過酷な国家公務員の働き方改革に生成AIが直接導入されます。行政のDX事例として、他省庁や地方自治体の業務効率化への大きな波及効果が期待されます。",
+      "source": "ITmedia AI+",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
+      "published_at": "2026-12-28T11:00:00+09:00"
+    },
+    {
+      "id": "20261229-05",
+      "title": "トランプ米大統領、対中AI半導体輸出規制法案への署名を拒否も法案は成立へ",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "トランプ大統領は、中国への先進AIチップ輸出規制を強化する法案への署名を拒否しました。",
+        "同氏は法案が米中関係に害を及ぼすと批判したものの、拒否権は行使せず自動成立する見通しです。",
+        "米国による最先端AI技術の国外流出を抑え込む超党派の外交姿勢が浮き彫りとなっています。"
+      ],
+      "why_it_matters": "AIハードウェアを巡る米中対立は依然として世界のハイテク市場の決定要因です。半導体サプライチェーンやAIモデル開発の地政学リスクに直結する重要テーマです。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "published_at": "2026-12-29T00:13:10+09:00"
+    },
+    {
+      "id": "20261229-06",
+      "title": "llama.cppでMetaのMuse Glimmer 1.5要約・分類処理を3倍高速化",
+      "category": "開発・技術",
       "importance": 1,
       "reading_seconds": 30,
       "summary_points": [
-        "開発スピードが安全性置き去りで進むことを懸念し、退職するAI研究者が増加しました。",
-        "単なる感情的退職ではなく、開発ペースへの抗議を込めた退職行動として注目されています。",
-        "2027年以降の超人工知能開発に向け、規制強化を求める大きな原動力となっています。"
+        "補助モデルDFlash-2を活用し、llama.cppにわずか4行足す設定で処理速度が向上しました。",
+        "社内の文章要約処理が約3倍に高速化され、生成品質の低下もみられなかったと報告されています。",
+        "VRAMの追加消費は約2.4GBに抑えられており、ローカル環境での効率化手法として注目です。"
       ],
-      "why_it_matters": "トップ研究者の離脱動向は、今後のAI規制議論や安全性重視の倫理基準づくりに影響を与え、組織の技術開発体制にも変化をもたらします。",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "published_at": "2026-12-26T08:25:29+09:00"
+      "why_it_matters": "ローカルLLMを実運用する際のコストとレスポンス問題を解決する実践的な技術です。オンプレミスやエッジ環境でのAI活用を検討するエンジニアに強い影響を与えます。",
+      "source": "Zenn (AIトピック)",
+      "url": "https://zenn.dev/yellowback/articles/muse-glimmer-dflash2-llamacpp",
+      "published_at": "2026-12-29T00:47:55+09:00"
     }
   ]
 }
