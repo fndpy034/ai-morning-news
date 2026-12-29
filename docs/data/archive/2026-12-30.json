@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T06:46:55.228305+09:00",
+  "estimated_minutes": 3,
+  "morning_brief": "今朝はグーグルのコード流出やClaudeの端末情報収集削除など、セキュリティと信用に関する重要ニュースが目立ちます。一方でAIエージェントによる自律運営や新モデル登場など、実用性の進化も確実に加速しています。",
+  "is_sample": false,
+  "articles": [
+    {
+      "id": "20261230-01",
+      "title": "グーグル不正侵入被害、生成AI「Gemini」2モデルのコード流出",
+      "category": "ビジネス・動向",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "グーグルの社内システムに不正侵入があり、生成AI「Gemini」の2モデルのコードが流出しました。",
+        "流出したコードの詳細や影響範囲については、現在関係各所で詳しい調査が進められています。",
+        "最先端AIのコア技術や知的財産を巡るサイバー攻撃の脅威が、改めて浮き彫りとなっています。"
+      ],
+      "why_it_matters": "最先端モデルの知的財産保護とセキュリティは業界全体の急務であり、各社の開発・防衛体制に影響を与える可能性があります。",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjk3WWhQaVNIZlRyTVNOVktjT1c5WEthREQzVGlTd3hzQUl5c1hvRG5fdlU4ODNkN1dzNVJKSzU4VU0xU2ZycW9qbXFQY2RFaHlDQVB5TjNMbXJTMkFYa3ZYMVBFaUJaRzh2SlRQRWdIQUo3WFNYaVNRZl8zblcyYjE2NFh3OHFBWU56M3h3?oc=5",
+      "published_at": "2026-12-30T02:31:54+09:00"
+    },
+    {
+      "id": "20261230-02",
+      "title": "Anthropic、Claudeアプリの未公表端末情報収集を削除",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Claudeデスクトップアプリが事前説明なく端末情報を収集していた問題で、当該コードが削除されました。",
+        "個人向けプラン利用者の10％未満が対象で、不正利用防止を目的としたテストだったと説明しています。",
+        "同社は必要範囲を超えた収集だったと認め、これまでに収集されたデータの削除対応を進めています。"
+      ],
+      "why_it_matters": "デスクトップ版AIツールのプライバシー管理に注目が集まっており、社内導入時の監査や選定基準の再確認が求められます。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "published_at": "2026-12-29T11:54:02+09:00"
+    },
+    {
+      "id": "20261230-03",
+      "title": "AIに資金200万円を託しEC店舗を自律運営、資産14倍の事例も",
+      "category": "開発・技術",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Alibabaや香港科技大の研究チームが、AIに1年間ネットショップを経営させる検証を実施しました。",
+        "長期的なビジネス運用能力を検証したところ、シミュレーション内で資産を14倍に増やした例も確認されました。",
+        "単発のタスク処理にとどまらず、市場変化に応じた自律的な経営判断ができる可能性を示しています。"
+      ],
+      "why_it_matters": "AIエージェントが自律的に意思決定し長期ビジネスを回す実効性が示され、今後のバックオフィスやEC運用の無人化を後押ししそうです。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "published_at": "2026-12-29T12:00:00+09:00"
+    },
+    {
+      "id": "20261230-04",
+      "title": "XPengのCEO、ヒト型ロボット事業はEV事業より高収益になると予測",
+      "category": "注目ツール",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "中国EV大手XPengのCEOが、ヒト型ロボット事業の今後の収益性について見解を語りました。",
+        "同氏は3〜4年以内に、ロボット事業が生む利益が主力の自動車事業を上回るとの見通しを示しています。",
+        "自動運転で培ったAI技術や量産ノウハウをロボティクスへと横展開し、新たな成長柱に据える狙いです。"
+      ],
+      "why_it_matters": "EVメーカーによるフィジカルAIや人型ロボットへのシフトが加速しており、製造・物流現場の自動化市場の拡大を示唆しています。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published_at": "2026-12-30T05:15:00+09:00"
+    },
+    {
+      "id": "20261230-05",
+      "title": "2027年のAI動向予測：利用料は大幅低下、開発費はさらに高騰へ",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "2027年に向けてAIの利用コストが下がる一方、基盤モデルの開発費はさらに高騰すると予測されています。",
+        "インフラの集約と低価格化が進むことで、フロンティア研究所の価格支配力に圧力がかかる見通しです。",
+        "投資家やスタートアップは、モデル単体から応用レイヤーや独自価値の創出へと注力先をシフトしています。"
+      ],
+      "why_it_matters": "企業にとってはAI導入や運用のコスト削減が進む好機となる一方、サービス提供側は差別化要因の再設計が迫られます。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "published_at": "2026-12-30T00:45:00+09:00"
+    },
+    {
+      "id": "20261230-06",
+      "title": "NIIが学術特化モデル公開、大学院レベルの科学問題を解く推論力",
+      "category": "最新モデル",
+      "importance": 1,
+      "reading_seconds": 30,
+      "summary_points": [
+        "NIIのLLM-jpが、学術特化型の推論モデル「sci-llm-jp-4-8b-thinking」を公開しました。",
+        "日本語と英語に対応した8Bモデルで、科学問題の解決や研究向けコーディング用途を想定しています。",
+        "大学院レベルの難関科学ベンチマークであるGPQA Diamondでも高い評価スコアを記録しています。"
+      ],
+      "why_it_matters": "国内主導で研究用途に特化した小型かつ高推論なLLMが登場したことで、専門分野でのローカル活用や学術DXの進展が期待されます。",
+      "source": "Zenn (AIトピック)",
+      "url": "https://zenn.dev/hiouchiy/articles/5f70c2f32b4614",
+      "published_at": "2026-12-29T17:25:59+09:00"
+    }
+  ]
+}

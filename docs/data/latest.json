@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29T06:44:25.802229+09:00",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T06:46:55.228305+09:00",
   "estimated_minutes": 3,
-  "morning_brief": "年末を迎えてもAI業界の動きは激しく、Anthropicの3D設計ツール公開やOpenAIの実店舗進出などが話題です。行政でのAI活用や米国の半導体規制など、2027年に向けた重要な動向が目立ちます。",
+  "morning_brief": "今朝はグーグルのコード流出やClaudeの端末情報収集削除など、セキュリティと信用に関する重要ニュースが目立ちます。一方でAIエージェントによる自律運営や新モデル登場など、実用性の進化も確実に加速しています。",
   "is_sample": false,
   "articles": [
     {
-      "id": "20261229-01",
-      "title": "Anthropicが「Claude 3D Builds」β版を公開！自然言語で3D設計が可能に",
+      "id": "20261230-01",
+      "title": "グーグル不正侵入被害、生成AI「Gemini」2モデルのコード流出",
+      "category": "ビジネス・動向",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "グーグルの社内システムに不正侵入があり、生成AI「Gemini」の2モデルのコードが流出しました。",
+        "流出したコードの詳細や影響範囲については、現在関係各所で詳しい調査が進められています。",
+        "最先端AIのコア技術や知的財産を巡るサイバー攻撃の脅威が、改めて浮き彫りとなっています。"
+      ],
+      "why_it_matters": "最先端モデルの知的財産保護とセキュリティは業界全体の急務であり、各社の開発・防衛体制に影響を与える可能性があります。",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjk3WWhQaVNIZlRyTVNOVktjT1c5WEthREQzVGlTd3hzQUl5c1hvRG5fdlU4ODNkN1dzNVJKSzU4VU0xU2ZycW9qbXFQY2RFaHlDQVB5TjNMbXJTMkFYa3ZYMVBFaUJaRzh2SlRQRWdIQUo3WFNYaVNRZl8zblcyYjE2NFh3OHFBWU56M3h3?oc=5",
+      "published_at": "2026-12-30T02:31:54+09:00"
+    },
+    {
+      "id": "20261230-02",
+      "title": "Anthropic、Claudeアプリの未公表端末情報収集を削除",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Claudeデスクトップアプリが事前説明なく端末情報を収集していた問題で、当該コードが削除されました。",
+        "個人向けプラン利用者の10％未満が対象で、不正利用防止を目的としたテストだったと説明しています。",
+        "同社は必要範囲を超えた収集だったと認め、これまでに収集されたデータの削除対応を進めています。"
+      ],
+      "why_it_matters": "デスクトップ版AIツールのプライバシー管理に注目が集まっており、社内導入時の監査や選定基準の再確認が求められます。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "published_at": "2026-12-29T11:54:02+09:00"
+    },
+    {
+      "id": "20261230-03",
+      "title": "AIに資金200万円を託しEC店舗を自律運営、資産14倍の事例も",
+      "category": "開発・技術",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Alibabaや香港科技大の研究チームが、AIに1年間ネットショップを経営させる検証を実施しました。",
+        "長期的なビジネス運用能力を検証したところ、シミュレーション内で資産を14倍に増やした例も確認されました。",
+        "単発のタスク処理にとどまらず、市場変化に応じた自律的な経営判断ができる可能性を示しています。"
+      ],
+      "why_it_matters": "AIエージェントが自律的に意思決定し長期ビジネスを回す実効性が示され、今後のバックオフィスやEC運用の無人化を後押ししそうです。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "published_at": "2026-12-29T12:00:00+09:00"
+    },
+    {
+      "id": "20261230-04",
+      "title": "XPengのCEO、ヒト型ロボット事業はEV事業より高収益になると予測",
       "category": "注目ツール",
-      "importance": 3,
-      "reading_seconds": 30,
-      "summary_points": [
-        "AnthropicはClaudeとの対話のみで3Dモデルの生成や編集ができる新機能をβ版として公開しました。",
-        "CADの専門的な操作経験がないユーザーでも、手軽に立体データの作成や変更を行うことが可能です。",
-        "物理シミュレーションによる動作確認や強度評価に対応し、3Dプリンターでの造形までを支援します。"
-      ],
-      "why_it_matters": "専門知識が必要だった3D設計のハードルが劇的に下がります。製造業や個人制作において、アイデアのプロトタイプ化がこれまで以上に高速化すると期待されます。",
-      "source": "ITmedia AI+",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
-      "published_at": "2026-12-28T11:00:00+09:00"
-    },
-    {
-      "id": "20261229-02",
-      "title": "OpenAIが実店舗事業に本格参入へ！担当人材を最高年俸7000万円で募集",
-      "category": "ビジネス・動向",
-      "importance": 3,
-      "reading_seconds": 30,
-      "summary_points": [
-        "OpenAIがリアル店舗事業の立ち上げを担う人材の募集を開始したことが明らかになりました。",
-        "提示された報酬額は最大で約7000万円に達し、同社が物理拠点に注力する姿勢がうかがえます。",
-        "オンライン中心だった生成AI体験が、リアルな体験型店舗へと広がる可能性が注目されています。"
-      ],
-      "why_it_matters": "AI大手がデジタル空間を飛び出し、ハードウェアや物理空間での顧客体験提供に本腰を入れ始めました。今後のリアル店舗ビジネスのあり方を変える可能性があります。",
-      "source": "Google News (生成AI・最新AI)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmN4OXI1bS1HZmZLXzdPanBoa0lpTTNhZ05IUnZCa2RYNjNFRTRMejA0X0tJTlEySWszbDh2UXZDMGY5dkQ2eVZQclZhamxaQi1lVnE0eFh6NTByUHphTGRyWUVKbmJ4eFk5ZHNSU3dQWlpEZlI3V205cFE0dTBQUjluN1dYQTg?oc=5",
-      "published_at": "2026-12-29T06:00:00+09:00"
-    },
-    {
-      "id": "20261229-03",
-      "title": "AWSがOpenAIモデル対応のAIエージェント管理基盤をプレビュー公開",
-      "category": "開発・技術",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "AWSはOpenAIモデルを活用するAIエージェントの構築・管理基盤をプレビュー公開しました。",
-        "企業が自社クラウド環境内で安全にAIエージェントを制御・実行できる構成を実現しています。",
-        "企業のガバナンスとデータセキュリティを維持しながら、高度な自動化を導入可能にします。"
+        "中国EV大手XPengのCEOが、ヒト型ロボット事業の今後の収益性について見解を語りました。",
+        "同氏は3〜4年以内に、ロボット事業が生む利益が主力の自動車事業を上回るとの見通しを示しています。",
+        "自動運転で培ったAI技術や量産ノウハウをロボティクスへと横展開し、新たな成長柱に据える狙いです。"
       ],
-      "why_it_matters": "エンタープライズ領域でAIエージェントを本番運用する際、セキュリティと集中管理が最大の課題でした。自社環境で動かせるインフラ整備により導入が一気に加速しそうです。",
-      "source": "Google News (生成AI・最新AI)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5QdmVjR21hcW1wTWRqTlFXdVV3STdWLXBsOThEdVlkMi1sekJSWTBFMEQ3cjRQd2hWRmdHZ2ltWkN1engzM0NpTzFjR2lBSnRjT3ln?oc=5",
-      "published_at": "2026-12-29T04:45:00+09:00"
+      "why_it_matters": "EVメーカーによるフィジカルAIや人型ロボットへのシフトが加速しており、製造・物流現場の自動化市場の拡大を示唆しています。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published_at": "2026-12-30T05:15:00+09:00"
     },
     {
-      "id": "20261229-04",
-      "title": "官僚の長時間労働は解消するか？2027年1月より国会答弁作成AIが本格始動",
+      "id": "20261230-05",
+      "title": "2027年のAI動向予測：利用料は大幅低下、開発費はさらに高騰へ",
       "category": "ビジネス・動向",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "政府職員向けに答弁作成を支援するAIアプリが2027年1月の通常国会から本格提供されます。",
-        "NTTドコモビジネスが開発し、過酷な過重労働が課題となっている官僚の答弁作成業務を効率化します。",
-        "過年度のデータや関連法令の参照を自動化し、正確かつ迅速な答弁作成を強力にアシストします。"
+        "2027年に向けてAIの利用コストが下がる一方、基盤モデルの開発費はさらに高騰すると予測されています。",
+        "インフラの集約と低価格化が進むことで、フロンティア研究所の価格支配力に圧力がかかる見通しです。",
+        "投資家やスタートアップは、モデル単体から応用レイヤーや独自価値の創出へと注力先をシフトしています。"
       ],
-      "why_it_matters": "過酷な国家公務員の働き方改革に生成AIが直接導入されます。行政のDX事例として、他省庁や地方自治体の業務効率化への大きな波及効果が期待されます。",
-      "source": "ITmedia AI+",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
-      "published_at": "2026-12-28T11:00:00+09:00"
+      "why_it_matters": "企業にとってはAI導入や運用のコスト削減が進む好機となる一方、サービス提供側は差別化要因の再設計が迫られます。",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "published_at": "2026-12-30T00:45:00+09:00"
     },
     {
-      "id": "20261229-05",
-      "title": "トランプ米大統領、対中AI半導体輸出規制法案への署名を拒否も法案は成立へ",
-      "category": "ビジネス・動向",
-      "importance": 2,
-      "reading_seconds": 30,
-      "summary_points": [
-        "トランプ大統領は、中国への先進AIチップ輸出規制を強化する法案への署名を拒否しました。",
-        "同氏は法案が米中関係に害を及ぼすと批判したものの、拒否権は行使せず自動成立する見通しです。",
-        "米国による最先端AI技術の国外流出を抑え込む超党派の外交姿勢が浮き彫りとなっています。"
-      ],
-      "why_it_matters": "AIハードウェアを巡る米中対立は依然として世界のハイテク市場の決定要因です。半導体サプライチェーンやAIモデル開発の地政学リスクに直結する重要テーマです。",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "published_at": "2026-12-29T00:13:10+09:00"
-    },
-    {
-      "id": "20261229-06",
-      "title": "llama.cppでMetaのMuse Glimmer 1.5要約・分類処理を3倍高速化",
-      "category": "開発・技術",
+      "id": "20261230-06",
+      "title": "NIIが学術特化モデル公開、大学院レベルの科学問題を解く推論力",
+      "category": "最新モデル",
       "importance": 1,
       "reading_seconds": 30,
       "summary_points": [
-        "補助モデルDFlash-2を活用し、llama.cppにわずか4行足す設定で処理速度が向上しました。",
-        "社内の文章要約処理が約3倍に高速化され、生成品質の低下もみられなかったと報告されています。",
-        "VRAMの追加消費は約2.4GBに抑えられており、ローカル環境での効率化手法として注目です。"
+        "NIIのLLM-jpが、学術特化型の推論モデル「sci-llm-jp-4-8b-thinking」を公開しました。",
+        "日本語と英語に対応した8Bモデルで、科学問題の解決や研究向けコーディング用途を想定しています。",
+        "大学院レベルの難関科学ベンチマークであるGPQA Diamondでも高い評価スコアを記録しています。"
       ],
-      "why_it_matters": "ローカルLLMを実運用する際のコストとレスポンス問題を解決する実践的な技術です。オンプレミスやエッジ環境でのAI活用を検討するエンジニアに強い影響を与えます。",
+      "why_it_matters": "国内主導で研究用途に特化した小型かつ高推論なLLMが登場したことで、専門分野でのローカル活用や学術DXの進展が期待されます。",
       "source": "Zenn (AIトピック)",
-      "url": "https://zenn.dev/yellowback/articles/muse-glimmer-dflash2-llamacpp",
-      "published_at": "2026-12-29T00:47:55+09:00"
+      "url": "https://zenn.dev/hiouchiy/articles/5f70c2f32b4614",
+      "published_at": "2026-12-29T17:25:59+09:00"
     }
   ]
 }
