@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30T06:46:55.228305+09:00",
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T06:45:24.700779+09:00",
   "estimated_minutes": 3,
-  "morning_brief": "今朝はグーグルのコード流出やClaudeの端末情報収集削除など、セキュリティと信用に関する重要ニュースが目立ちます。一方でAIエージェントによる自律運営や新モデル登場など、実用性の進化も確実に加速しています。",
+  "morning_brief": "本日は、Googleの主力モデル「Gemini 4」のコード流出という重大なセキュリティインシデントが大きな波紋を呼んでいます。また、各社による新機能の投入や開発手法の進化など、AI業界の激しい動向が浮き彫りになっています。",
   "is_sample": false,
   "articles": [
     {
-      "id": "20261230-01",
-      "title": "グーグル不正侵入被害、生成AI「Gemini」2モデルのコード流出",
+      "id": "20261231-01",
+      "title": "Google、サイバー攻撃で「Gemini 4」のコードが流出",
       "category": "ビジネス・動向",
       "importance": 3,
       "reading_seconds": 30,
       "summary_points": [
-        "グーグルの社内システムに不正侵入があり、生成AI「Gemini」の2モデルのコードが流出しました。",
-        "流出したコードの詳細や影響範囲については、現在関係各所で詳しい調査が進められています。",
-        "最先端AIのコア技術や知的財産を巡るサイバー攻撃の脅威が、改めて浮き彫りとなっています。"
+        "独立したクラウドテスト環境への不正侵入により発生しました。",
+        "「Gemini 4 Hydrogen」などのコード流出が確認されています。",
+        "顧客データや一般サービスへの影響はないとGoogleは説明しています。"
       ],
-      "why_it_matters": "最先端モデルの知的財産保護とセキュリティは業界全体の急務であり、各社の開発・防衛体制に影響を与える可能性があります。",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSjk3WWhQaVNIZlRyTVNOVktjT1c5WEthREQzVGlTd3hzQUl5c1hvRG5fdlU4ODNkN1dzNVJKSzU4VU0xU2ZycW9qbXFQY2RFaHlDQVB5TjNMbXJTMkFYa3ZYMVBFaUJaRzh2SlRQRWdIQUo3WFNYaVNRZl8zblcyYjE2NFh3OHFBWU56M3h3?oc=5",
-      "published_at": "2026-12-30T02:31:54+09:00"
+      "why_it_matters": "大手AI企業のセキュリティ体制やインフラの脆弱性に関わる重大なインシデントであり、業界全体の安全基準に影響を与えます。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+      "published_at": "2026-12-30T07:29:31+09:00"
     },
     {
-      "id": "20261230-02",
-      "title": "Anthropic、Claudeアプリの未公表端末情報収集を削除",
+      "id": "20261231-02",
+      "title": "SpaceXがClaudeを蒸留してGrok学習か、マスク氏は反論",
       "category": "ビジネス・動向",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "Claudeデスクトップアプリが事前説明なく端末情報を収集していた問題で、当該コードが削除されました。",
-        "個人向けプラン利用者の10％未満が対象で、不正利用防止を目的としたテストだったと説明しています。",
-        "同社は必要範囲を超えた収集だったと認め、これまでに収集されたデータの削除対応を進めています。"
+        "SpaceXがClaudeのデータを蒸留してGrokの学習に利用したと報道されました。",
+        "モデルの効率化をめぐる大手AI企業間の開発競争の過熱を示しています。",
+        "イーロン・マスク氏はこの報道に対して反論を行っています。"
       ],
-      "why_it_matters": "デスクトップ版AIツールのプライバシー管理に注目が集まっており、社内導入時の監査や選定基準の再確認が求められます。",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-      "published_at": "2026-12-29T11:54:02+09:00"
+      "why_it_matters": "他社モデルの蒸留利用はモデル開発における権利や倫理の境界線をめぐる議論を呼び起こしており、今後の法整備への注目が集まります。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zR2xtc013d2VyWVU3aXJRclJWN0xaTHRQZE05RzhmZVJIb0xsTmtXOTFOYld4bkFzUFJPdkh0dFlWQWNUTHlKYW5aUzBWeFlUdWc?oc=5",
+      "published_at": "2026-12-31T06:09:00+09:00"
     },
     {
-      "id": "20261230-03",
-      "title": "AIに資金200万円を託しEC店舗を自律運営、資産14倍の事例も",
-      "category": "開発・技術",
-      "importance": 2,
-      "reading_seconds": 30,
-      "summary_points": [
-        "Alibabaや香港科技大の研究チームが、AIに1年間ネットショップを経営させる検証を実施しました。",
-        "長期的なビジネス運用能力を検証したところ、シミュレーション内で資産を14倍に増やした例も確認されました。",
-        "単発のタスク処理にとどまらず、市場変化に応じた自律的な経営判断ができる可能性を示しています。"
-      ],
-      "why_it_matters": "AIエージェントが自律的に意思決定し長期ビジネスを回す実効性が示され、今後のバックオフィスやEC運用の無人化を後押ししそうです。",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
-      "published_at": "2026-12-29T12:00:00+09:00"
-    },
-    {
-      "id": "20261230-04",
-      "title": "XPengのCEO、ヒト型ロボット事業はEV事業より高収益になると予測",
+      "id": "20261231-03",
+      "title": "Claudeオフィススイート登場がもたらすワークプレイスの変化",
       "category": "注目ツール",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "中国EV大手XPengのCEOが、ヒト型ロボット事業の今後の収益性について見解を語りました。",
-        "同氏は3〜4年以内に、ロボット事業が生む利益が主力の自動車事業を上回るとの見通しを示しています。",
-        "自動運転で培ったAI技術や量産ノウハウをロボティクスへと横展開し、新たな成長柱に据える狙いです。"
+        "Claude内で直接共有可能なドキュメント作成機能が提供されました。",
+        "チャットボットの隣でシームレスに文書やスライドを構築できます。",
+        "日常的な業務プロセスの効率化が進む一方で質の低下を懸念する声もあります。"
       ],
-      "why_it_matters": "EVメーカーによるフィジカルAIや人型ロボットへのシフトが加速しており、製造・物流現場の自動化市場の拡大を示唆しています。",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "published_at": "2026-12-30T05:15:00+09:00"
+      "why_it_matters": "チャットAIが単なる対話相手からドキュメント作成の統合プラットフォームへと進化し、日々のオフィスワークのあり方を大きく変える一歩となります。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "published_at": "2026-12-31T01:07:27+09:00"
     },
     {
-      "id": "20261230-05",
-      "title": "2027年のAI動向予測：利用料は大幅低下、開発費はさらに高騰へ",
+      "id": "20261231-04",
+      "title": "ソニーPlayStation、数ヶ月間ユーザーデータをAI学習に利用",
       "category": "ビジネス・動向",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "2027年に向けてAIの利用コストが下がる一方、基盤モデルの開発費はさらに高騰すると予測されています。",
-        "インフラの集約と低価格化が進むことで、フロンティア研究所の価格支配力に圧力がかかる見通しです。",
-        "投資家やスタートアップは、モデル単体から応用レイヤーや独自価値の創出へと注力先をシフトしています。"
+        "プライバシーポリシーの改定により自動収集データのAI学習利用が判明しました。",
+        "ユーザーへの通知が行われた直後から大きな議論を呼んでいます。",
+        "プラットフォーム側によるデータ収集の透明性が問われています。"
       ],
-      "why_it_matters": "企業にとってはAI導入や運用のコスト削減が進む好機となる一方、サービス提供側は差別化要因の再設計が迫られます。",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "published_at": "2026-12-30T00:45:00+09:00"
+      "why_it_matters": "エンターテインメント領域におけるパーソナルデータのAI学習利用が身近な問題となっており、プライバシー保護の観点で重要な事例です。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "published_at": "2026-12-29T23:14:03+09:00"
     },
     {
-      "id": "20261230-06",
-      "title": "NIIが学術特化モデル公開、大学院レベルの科学問題を解く推論力",
-      "category": "最新モデル",
+      "id": "20261231-05",
+      "title": "有料APIの無駄打ちは要求組み立ての直前で確実にブロックする",
+      "category": "開発・技術",
       "importance": 1,
       "reading_seconds": 30,
       "summary_points": [
-        "NIIのLLM-jpが、学術特化型の推論モデル「sci-llm-jp-4-8b-thinking」を公開しました。",
-        "日本語と英語に対応した8Bモデルで、科学問題の解決や研究向けコーディング用途を想定しています。",
-        "大学院レベルの難関科学ベンチマークであるGPQA Diamondでも高い評価スコアを記録しています。"
+        "従量課金の検索APIが意図せず重複して呼ばれる課題への対策手法です。",
+        "設定からの削除だけでは漏れるため、呼び出し前の単一関数で拒否します。",
+        "Android向けOSSエージェントのプログラム変更事例として共有されました。"
       ],
-      "why_it_matters": "国内主導で研究用途に特化した小型かつ高推論なLLMが登場したことで、専門分野でのローカル活用や学術DXの進展が期待されます。",
+      "why_it_matters": "AIエージェントの自律実行が進む中で、予期せぬAPIコストの暴走を防ぐための具体的な設計パターンとしてエンジニアの参考になります。",
       "source": "Zenn (AIトピック)",
-      "url": "https://zenn.dev/hiouchiy/articles/5f70c2f32b4614",
-      "published_at": "2026-12-29T17:25:59+09:00"
+      "url": "https://zenn.dev/ryoitabashi/articles/paid-api-block-at-request-builder",
+      "published_at": "2026-12-30T22:55:05+09:00"
+    },
+    {
+      "id": "20261231-06",
+      "title": "AIエージェント時代の形式検証と低コストな正しさの担保",
+      "category": "開発・技術",
+      "importance": 1,
+      "reading_seconds": 30,
+      "summary_points": [
+        "大量のコードを自動生成するAIエージェントの成果物を検証する課題です。",
+        "専門家による目視チェックは時間的に限界を迎えています。",
+        "機械的に正しいかを検査できる形式証明の活用が提唱されています。"
+      ],
+      "why_it_matters": "AIが大量の実装を一晩で書き上げる時代において、ソフトウェアの品質と正確性を担保するための次世代の検証アプローチを示しています。",
+      "source": "Zenn (AIトピック)",
+      "url": "https://zenn.dev/tao_zw/articles/d4ec6a0483442c",
+      "published_at": "2026-12-30T22:45:56+09:00"
     }
   ]
 }
