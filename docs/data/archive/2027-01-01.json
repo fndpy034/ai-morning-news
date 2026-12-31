@@ -1,0 +1,105 @@
+{
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T06:42:29.482959+09:00",
+  "estimated_minutes": 3,
+  "morning_brief": "本日はGoogleの主力AI「Gemini 4」のコード流出事件や、Anthropicに対する集団訴訟などセキュリティや法務に関する重大なニュースが相次ぎました。また、AIの学習効果や新しい応用事例などビジネス・開発の最前線も活発に動いています。",
+  "is_sample": false,
+  "articles": [
+    {
+      "id": "20270101-01",
+      "title": "Googleの「Gemini 4」コード流出、FBIが捜査開始",
+      "category": "ビジネス・動向",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "独立したクラウドテスト環境への不正アクセスが発生しました。",
+        "「Gemini 4 Hydrogen/Carbon」のソースコードが窃取されました。",
+        "米GoogleはFBIと協力し、サイバー攻撃についての捜査を進めています。"
+      ],
+      "why_it_matters": "次世代主力AIモデルのコード流出という極めて重大なセキュリティインシデントであり、今後の開発戦略や業界全体の安全対策に大きな影響を与えます。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "published_at": "2026-12-30T23:28:47+09:00"
+    },
+    {
+      "id": "20270101-02",
+      "title": "Anthropicのデスクトップ版に端末スキャン疑惑で集団訴訟",
+      "category": "ビジネス・動向",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Anthropicに対して全米で集団訴訟が提起されたことが分かりました。",
+        "Claudeデスクトップ版がユーザーの端末を密かにスキャンしていると指摘されています。",
+        "プライバシー侵害の懸念から、AIツールの安全な利用環境に注目が集まっています。"
+      ],
+      "why_it_matters": "生成AIクライアントアプリによるローカル端末の扱いが法的な問題に発展しており、企業や個人がAIツールを導入する際のセキュリティ評価に直結します。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zZFRQS0NxVGxEUVUwNm9rVzhBT09nNFFQTGc2Q09rZ0pfd3BRNEZnUTFrcDBIMF9LUk9BcUFlNmdPTXl1MHZxa2VBa09wSjZzWnpVNTd0ZDZGdjVkLTZvYTR3ckJDSnZpYWg0RUN6ZjQwbkJm?oc=5",
+      "published_at": "2027-01-01T02:55:00+09:00"
+    },
+    {
+      "id": "20270101-03",
+      "title": "ChatGPTの“使い放題”が縮小、共通利用枠へ移行か",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "ChatGPTの利用枠において大幅な縮小が実施されました。",
+        "画像生成や音声会話の機能も共通の利用枠に含まれる仕様となりました。",
+        "ヘビーユーザーにとっては利用頻度の見直しを迫られる変更となります。"
+      ],
+      "why_it_matters": "日常的に生成AIを業務や創作でフル活用しているユーザーのコストパフォーマンスや、具体的な運用プランに直接影響を与える重要な仕様変更です。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92NkF1V01HYmNXWTR1aHZlTzZSMWtUZFFVSEtZbmwyQVFQV0lhTGowbGJTZmQxQXdUX0JneGFFdzdBeWFGRVlGUldRZFlFUHdCZGR6cWFQSHpTbVFONWdNcXVMalF6VFNTRkloRlRCaXQ?oc=5",
+      "published_at": "2026-12-31T23:24:40+09:00"
+    },
+    {
+      "id": "20270101-04",
+      "title": "AIチャットと検索エンジン、学習効果が高いのはどちらか",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "米ジョージア工科大学などの研究チームが学習効果に関する実験結果を発表しました。",
+        "AIチャットボットと従来の検索エンジンを比較して調査が行われました。",
+        "情報探索の手段によってユーザーの学びや定着にどのような差が出るかが検証されています。"
+      ],
+      "why_it_matters": "ビジネスでの調査業務や教育現場において、AIと検索エンジンをどのように使い分けるべきか科学的な知見を提供する興味深い研究です。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "published_at": "2026-12-31T12:00:00+09:00"
+    },
+    {
+      "id": "20270101-05",
+      "title": "AIコーディングで記憶飛びを防ぐ軽量HANDOFF設計",
+      "category": "開発・技術",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "Claude CodeやCursorなどでの長時間の開発で発生する記憶の脱落を防ぎます。",
+        "自動圧縮時に制約が失われる問題を解決する軽量な手法が紹介されています。",
+        "コンテキストを圧迫しない効率的な引き継ぎ用の雛形がまとめられています。"
+      ],
+      "why_it_matters": "AIを活用したソフトウェア開発の現場で、セッションが長引いた際の精度の低下や指示忘れを防ぎ、生産性を維持するための実用的なノウハウです。",
+      "source": "Zenn (AIトピック)",
+      "url": "https://zenn.dev/takumimacaron/articles/ai-coding-lightweight-handoff-template",
+      "published_at": "2026-12-31T18:59:01+09:00"
+    },
+    {
+      "id": "20270101-06",
+      "title": "物理空間を理解する富士通の「フィジカルAI」戦略",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "AIをロボットや車両に組み込み現実世界で動かす技術への関心が急速に高まっています。",
+        "富士通が目指す、ロボットが人に応じて振る舞う空間理解の仕組みが解説されています。",
+        "あらゆる産業への展開を見据えたフィジカルAIの本質的な課題と展望に迫ります。"
+      ],
+      "why_it_matters": "ソフトウェアの枠を超えて現実世界のハードウェアや産業現場へAIが本格的に浸透していく動向を把握するうえで、見逃せない国内の先進事例です。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+      "published_at": "2026-12-30T08:00:00+09:00"
+    }
+  ]
+}

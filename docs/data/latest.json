@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T06:45:24.700779+09:00",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T06:42:29.482959+09:00",
   "estimated_minutes": 3,
-  "morning_brief": "本日は、Googleの主力モデル「Gemini 4」のコード流出という重大なセキュリティインシデントが大きな波紋を呼んでいます。また、各社による新機能の投入や開発手法の進化など、AI業界の激しい動向が浮き彫りになっています。",
+  "morning_brief": "本日はGoogleの主力AI「Gemini 4」のコード流出事件や、Anthropicに対する集団訴訟などセキュリティや法務に関する重大なニュースが相次ぎました。また、AIの学習効果や新しい応用事例などビジネス・開発の最前線も活発に動いています。",
   "is_sample": false,
   "articles": [
     {
-      "id": "20261231-01",
-      "title": "Google、サイバー攻撃で「Gemini 4」のコードが流出",
+      "id": "20270101-01",
+      "title": "Googleの「Gemini 4」コード流出、FBIが捜査開始",
       "category": "ビジネス・動向",
       "importance": 3,
       "reading_seconds": 30,
       "summary_points": [
-        "独立したクラウドテスト環境への不正侵入により発生しました。",
-        "「Gemini 4 Hydrogen」などのコード流出が確認されています。",
-        "顧客データや一般サービスへの影響はないとGoogleは説明しています。"
+        "独立したクラウドテスト環境への不正アクセスが発生しました。",
+        "「Gemini 4 Hydrogen/Carbon」のソースコードが窃取されました。",
+        "米GoogleはFBIと協力し、サイバー攻撃についての捜査を進めています。"
       ],
-      "why_it_matters": "大手AI企業のセキュリティ体制やインフラの脆弱性に関わる重大なインシデントであり、業界全体の安全基準に影響を与えます。",
-      "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
-      "published_at": "2026-12-30T07:29:31+09:00"
+      "why_it_matters": "次世代主力AIモデルのコード流出という極めて重大なセキュリティインシデントであり、今後の開発戦略や業界全体の安全対策に大きな影響を与えます。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "published_at": "2026-12-30T23:28:47+09:00"
     },
     {
-      "id": "20261231-02",
-      "title": "SpaceXがClaudeを蒸留してGrok学習か、マスク氏は反論",
+      "id": "20270101-02",
+      "title": "Anthropicのデスクトップ版に端末スキャン疑惑で集団訴訟",
       "category": "ビジネス・動向",
-      "importance": 2,
+      "importance": 3,
       "reading_seconds": 30,
       "summary_points": [
-        "SpaceXがClaudeのデータを蒸留してGrokの学習に利用したと報道されました。",
-        "モデルの効率化をめぐる大手AI企業間の開発競争の過熱を示しています。",
-        "イーロン・マスク氏はこの報道に対して反論を行っています。"
+        "Anthropicに対して全米で集団訴訟が提起されたことが分かりました。",
+        "Claudeデスクトップ版がユーザーの端末を密かにスキャンしていると指摘されています。",
+        "プライバシー侵害の懸念から、AIツールの安全な利用環境に注目が集まっています。"
       ],
-      "why_it_matters": "他社モデルの蒸留利用はモデル開発における権利や倫理の境界線をめぐる議論を呼び起こしており、今後の法整備への注目が集まります。",
+      "why_it_matters": "生成AIクライアントアプリによるローカル端末の扱いが法的な問題に発展しており、企業や個人がAIツールを導入する際のセキュリティ評価に直結します。",
       "source": "Google News (生成AI・最新AI)",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zR2xtc013d2VyWVU3aXJRclJWN0xaTHRQZE05RzhmZVJIb0xsTmtXOTFOYld4bkFzUFJPdkh0dFlWQWNUTHlKYW5aUzBWeFlUdWc?oc=5",
-      "published_at": "2026-12-31T06:09:00+09:00"
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zZFRQS0NxVGxEUVUwNm9rVzhBT09nNFFQTGc2Q09rZ0pfd3BRNEZnUTFrcDBIMF9LUk9BcUFlNmdPTXl1MHZxa2VBa09wSjZzWnpVNTd0ZDZGdjVkLTZvYTR3ckJDSnZpYWg0RUN6ZjQwbkJm?oc=5",
+      "published_at": "2027-01-01T02:55:00+09:00"
     },
     {
-      "id": "20261231-03",
-      "title": "Claudeオフィススイート登場がもたらすワークプレイスの変化",
-      "category": "注目ツール",
-      "importance": 2,
-      "reading_seconds": 30,
-      "summary_points": [
-        "Claude内で直接共有可能なドキュメント作成機能が提供されました。",
-        "チャットボットの隣でシームレスに文書やスライドを構築できます。",
-        "日常的な業務プロセスの効率化が進む一方で質の低下を懸念する声もあります。"
-      ],
-      "why_it_matters": "チャットAIが単なる対話相手からドキュメント作成の統合プラットフォームへと進化し、日々のオフィスワークのあり方を大きく変える一歩となります。",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "published_at": "2026-12-31T01:07:27+09:00"
-    },
-    {
-      "id": "20261231-04",
-      "title": "ソニーPlayStation、数ヶ月間ユーザーデータをAI学習に利用",
+      "id": "20270101-03",
+      "title": "ChatGPTの“使い放題”が縮小、共通利用枠へ移行か",
       "category": "ビジネス・動向",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "プライバシーポリシーの改定により自動収集データのAI学習利用が判明しました。",
-        "ユーザーへの通知が行われた直後から大きな議論を呼んでいます。",
-        "プラットフォーム側によるデータ収集の透明性が問われています。"
+        "ChatGPTの利用枠において大幅な縮小が実施されました。",
+        "画像生成や音声会話の機能も共通の利用枠に含まれる仕様となりました。",
+        "ヘビーユーザーにとっては利用頻度の見直しを迫られる変更となります。"
       ],
-      "why_it_matters": "エンターテインメント領域におけるパーソナルデータのAI学習利用が身近な問題となっており、プライバシー保護の観点で重要な事例です。",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "published_at": "2026-12-29T23:14:03+09:00"
+      "why_it_matters": "日常的に生成AIを業務や創作でフル活用しているユーザーのコストパフォーマンスや、具体的な運用プランに直接影響を与える重要な仕様変更です。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92NkF1V01HYmNXWTR1aHZlTzZSMWtUZFFVSEtZbmwyQVFQV0lhTGowbGJTZmQxQXdUX0JneGFFdzdBeWFGRVlGUldRZFlFUHdCZGR6cWFQSHpTbVFONWdNcXVMalF6VFNTRkloRlRCaXQ?oc=5",
+      "published_at": "2026-12-31T23:24:40+09:00"
     },
     {
-      "id": "20261231-05",
-      "title": "有料APIの無駄打ちは要求組み立ての直前で確実にブロックする",
-      "category": "開発・技術",
-      "importance": 1,
+      "id": "20270101-04",
+      "title": "AIチャットと検索エンジン、学習効果が高いのはどちらか",
+      "category": "ビジネス・動向",
+      "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "従量課金の検索APIが意図せず重複して呼ばれる課題への対策手法です。",
-        "設定からの削除だけでは漏れるため、呼び出し前の単一関数で拒否します。",
-        "Android向けOSSエージェントのプログラム変更事例として共有されました。"
+        "米ジョージア工科大学などの研究チームが学習効果に関する実験結果を発表しました。",
+        "AIチャットボットと従来の検索エンジンを比較して調査が行われました。",
+        "情報探索の手段によってユーザーの学びや定着にどのような差が出るかが検証されています。"
       ],
-      "why_it_matters": "AIエージェントの自律実行が進む中で、予期せぬAPIコストの暴走を防ぐための具体的な設計パターンとしてエンジニアの参考になります。",
-      "source": "Zenn (AIトピック)",
-      "url": "https://zenn.dev/ryoitabashi/articles/paid-api-block-at-request-builder",
-      "published_at": "2026-12-30T22:55:05+09:00"
+      "why_it_matters": "ビジネスでの調査業務や教育現場において、AIと検索エンジンをどのように使い分けるべきか科学的な知見を提供する興味深い研究です。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "published_at": "2026-12-31T12:00:00+09:00"
     },
     {
-      "id": "20261231-06",
-      "title": "AIエージェント時代の形式検証と低コストな正しさの担保",
+      "id": "20270101-05",
+      "title": "AIコーディングで記憶飛びを防ぐ軽量HANDOFF設計",
       "category": "開発・技術",
-      "importance": 1,
+      "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "大量のコードを自動生成するAIエージェントの成果物を検証する課題です。",
-        "専門家による目視チェックは時間的に限界を迎えています。",
-        "機械的に正しいかを検査できる形式証明の活用が提唱されています。"
+        "Claude CodeやCursorなどでの長時間の開発で発生する記憶の脱落を防ぎます。",
+        "自動圧縮時に制約が失われる問題を解決する軽量な手法が紹介されています。",
+        "コンテキストを圧迫しない効率的な引き継ぎ用の雛形がまとめられています。"
       ],
-      "why_it_matters": "AIが大量の実装を一晩で書き上げる時代において、ソフトウェアの品質と正確性を担保するための次世代の検証アプローチを示しています。",
+      "why_it_matters": "AIを活用したソフトウェア開発の現場で、セッションが長引いた際の精度の低下や指示忘れを防ぎ、生産性を維持するための実用的なノウハウです。",
       "source": "Zenn (AIトピック)",
-      "url": "https://zenn.dev/tao_zw/articles/d4ec6a0483442c",
-      "published_at": "2026-12-30T22:45:56+09:00"
+      "url": "https://zenn.dev/takumimacaron/articles/ai-coding-lightweight-handoff-template",
+      "published_at": "2026-12-31T18:59:01+09:00"
+    },
+    {
+      "id": "20270101-06",
+      "title": "物理空間を理解する富士通の「フィジカルAI」戦略",
+      "category": "ビジネス・動向",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "AIをロボットや車両に組み込み現実世界で動かす技術への関心が急速に高まっています。",
+        "富士通が目指す、ロボットが人に応じて振る舞う空間理解の仕組みが解説されています。",
+        "あらゆる産業への展開を見据えたフィジカルAIの本質的な課題と展望に迫ります。"
+      ],
+      "why_it_matters": "ソフトウェアの枠を超えて現実世界のハードウェアや産業現場へAIが本格的に浸透していく動向を把握するうえで、見逃せない国内の先進事例です。",
+      "source": "ITmedia AI+",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+      "published_at": "2026-12-30T08:00:00+09:00"
     }
   ]
 }
