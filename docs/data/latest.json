@@ -1,105 +1,105 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01T06:42:29.482959+09:00",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T06:41:01.543033+09:00",
   "estimated_minutes": 3,
-  "morning_brief": "本日はGoogleの主力AI「Gemini 4」のコード流出事件や、Anthropicに対する集団訴訟などセキュリティや法務に関する重大なニュースが相次ぎました。また、AIの学習効果や新しい応用事例などビジネス・開発の最前線も活発に動いています。",
+  "morning_brief": "新年早々、Anthropicのデータ誤送信問題やPlaudのデータ流出などプライバシーに関する重大なニュースが注目を集めています。一方で新モデルのベータ版登場や先進的な開発手法の共有など、AI実装に向けた動きも加速しています。",
   "is_sample": false,
   "articles": [
     {
-      "id": "20270101-01",
-      "title": "Googleの「Gemini 4」コード流出、FBIが捜査開始",
+      "id": "20270102-01",
+      "title": "Anthropic、Claudeのチャットタイトルなどを2年半にわたり外部へ誤送信",
       "category": "ビジネス・動向",
       "importance": 3,
       "reading_seconds": 30,
       "summary_points": [
-        "独立したクラウドテスト環境への不正アクセスが発生しました。",
-        "「Gemini 4 Hydrogen/Carbon」のソースコードが窃取されました。",
-        "米GoogleはFBIと協力し、サイバー攻撃についての捜査を進めています。"
+        "Anthropic社はClaudeのチャットタイトルや位置データを誤送信していたと発表しました。",
+        "不正防止プラットフォームのSiftに対し、約2年半にわたり意図せずデータが送られていました。",
+        "対象はWeb版やデスクトップ版の全プランに及び、同社は公式に謝罪と説明を行っています。"
       ],
-      "why_it_matters": "次世代主力AIモデルのコード流出という極めて重大なセキュリティインシデントであり、今後の開発戦略や業界全体の安全対策に大きな影響を与えます。",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "published_at": "2026-12-30T23:28:47+09:00"
-    },
-    {
-      "id": "20270101-02",
-      "title": "Anthropicのデスクトップ版に端末スキャン疑惑で集団訴訟",
-      "category": "ビジネス・動向",
-      "importance": 3,
-      "reading_seconds": 30,
-      "summary_points": [
-        "Anthropicに対して全米で集団訴訟が提起されたことが分かりました。",
-        "Claudeデスクトップ版がユーザーの端末を密かにスキャンしていると指摘されています。",
-        "プライバシー侵害の懸念から、AIツールの安全な利用環境に注目が集まっています。"
-      ],
-      "why_it_matters": "生成AIクライアントアプリによるローカル端末の扱いが法的な問題に発展しており、企業や個人がAIツールを導入する際のセキュリティ評価に直結します。",
-      "source": "Google News (生成AI・最新AI)",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zZFRQS0NxVGxEUVUwNm9rVzhBT09nNFFQTGc2Q09rZ0pfd3BRNEZnUTFrcDBIMF9LUk9BcUFlNmdPTXl1MHZxa2VBa09wSjZzWnpVNTd0ZDZGdjVkLTZvYTR3ckJDSnZpYWg0RUN6ZjQwbkJm?oc=5",
-      "published_at": "2027-01-01T02:55:00+09:00"
-    },
-    {
-      "id": "20270101-03",
-      "title": "ChatGPTの“使い放題”が縮小、共通利用枠へ移行か",
-      "category": "ビジネス・動向",
-      "importance": 2,
-      "reading_seconds": 30,
-      "summary_points": [
-        "ChatGPTの利用枠において大幅な縮小が実施されました。",
-        "画像生成や音声会話の機能も共通の利用枠に含まれる仕様となりました。",
-        "ヘビーユーザーにとっては利用頻度の見直しを迫られる変更となります。"
-      ],
-      "why_it_matters": "日常的に生成AIを業務や創作でフル活用しているユーザーのコストパフォーマンスや、具体的な運用プランに直接影響を与える重要な仕様変更です。",
-      "source": "Google News (生成AI・最新AI)",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92NkF1V01HYmNXWTR1aHZlTzZSMWtUZFFVSEtZbmwyQVFQV0lhTGowbGJTZmQxQXdUX0JneGFFdzdBeWFGRVlGUldRZFlFUHdCZGR6cWFQSHpTbVFONWdNcXVMalF6VFNTRkloRlRCaXQ?oc=5",
-      "published_at": "2026-12-31T23:24:40+09:00"
-    },
-    {
-      "id": "20270101-04",
-      "title": "AIチャットと検索エンジン、学習効果が高いのはどちらか",
-      "category": "ビジネス・動向",
-      "importance": 2,
-      "reading_seconds": 30,
-      "summary_points": [
-        "米ジョージア工科大学などの研究チームが学習効果に関する実験結果を発表しました。",
-        "AIチャットボットと従来の検索エンジンを比較して調査が行われました。",
-        "情報探索の手段によってユーザーの学びや定着にどのような差が出るかが検証されています。"
-      ],
-      "why_it_matters": "ビジネスでの調査業務や教育現場において、AIと検索エンジンをどのように使い分けるべきか科学的な知見を提供する興味深い研究です。",
+      "why_it_matters": "ビジネスでの利用も多い主要AIサービスでの長期間のデータ漏洩であり、機密情報を扱う企業にとって大きなセキュリティ上の教訓となります。",
       "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
-      "published_at": "2026-12-31T12:00:00+09:00"
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcTBQcmV4SkxLZGdXZzdURGZvcXN2eXZXVW85X1p4MEtDYlBQVkdIQ3RRbGx1MzNVbFBpT3g3Nnd2WFFLc1ZET01uWUYwdG1DZDU0RVdiM2phMkYwODktU1dIakdWRnQ3SWhYTVF6WDJqY2RWc3kzNTk0Sm5YaTBFZFp6LUhZTWJrZE1tSWJWelh3Q2lENlE?oc=5",
+      "published_at": "2027-01-02T00:51:28+09:00"
     },
     {
-      "id": "20270101-05",
-      "title": "AIコーディングで記憶飛びを防ぐ軽量HANDOFF設計",
+      "id": "20270102-02",
+      "title": "PlaudのAI音声レコーダーでデータ流出、ハッカーがプライベート録音にアクセスか",
+      "category": "注目ツール",
+      "importance": 3,
+      "reading_seconds": 30,
+      "summary_points": [
+        "人気のスタンドアロン型AI音声レコーダーを提供するPlaudがデータ侵害を公表しました。",
+        "ハッカーがプライベートな音声録音や文字起こし、AI要約データにアクセスした可能性があります。",
+        "利用者の機密性の高い会話データが流出した恐れがあり、早急な状況確認が求められています。"
+      ],
+      "why_it_matters": "議事録や日常の会話を自動で記録・要約するハードウェアツールが普及する中、物理デバイスを伴うデータ管理の脆弱性が浮き彫りになりました。",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published_at": "2027-01-02T06:08:47+09:00"
+    },
+    {
+      "id": "20270102-03",
+      "title": "「Grok 5」のベータ版が登場、他社最先端モデルと競合する高いコスパを実現",
+      "category": "最新モデル",
+      "importance": 2,
+      "reading_seconds": 30,
+      "summary_points": [
+        "最新の大規模言語モデル「Grok 5」のベータ版がいよいよリリースされました。",
+        "Claude Opus 5.6やGPT-6.3 Astraといった他社製トップモデルと肩を並べる性能を発揮します。",
+        "高性能でありながらコストパフォーマンスに優れている点も大きな特徴となっています。"
+      ],
+      "why_it_matters": "主要AIベンダー間でのモデル性能の競争がさらに激化しており、実務や開発における選択肢の幅が一段と広がります。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kLUZYRjBwaHZWZi1vWVN2QUZTUzlpSTlKSXhzeXZIOVFFb3llaER0VUtHS3c3QnhwSzNuZVJjcWFFdHVUMWRBUVdhbEg0RThaWlVmYVZqempjd1k?oc=5",
+      "published_at": "2027-01-02T04:31:24+09:00"
+    },
+    {
+      "id": "20270102-04",
+      "title": "OpenAIのAIが「宇宙検閲官仮説」の反例を提示、ブラックホール研究に新視点",
       "category": "開発・技術",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "Claude CodeやCursorなどでの長時間の開発で発生する記憶の脱落を防ぎます。",
-        "自動圧縮時に制約が失われる問題を解決する軽量な手法が紹介されています。",
-        "コンテキストを圧迫しない効率的な引き継ぎ用の雛形がまとめられています。"
+        "OpenAIのAIモデルが、物理学における難問「宇宙検閲官仮説」に対する反例を提示しました。",
+        "ブラックホールの外側に隠れない「裸の特異点」の可能性を示唆する内容となっています。",
+        "最先端のAIが高度な理論物理学の領域において、新たな研究の糸口を見出しています。"
       ],
-      "why_it_matters": "AIを活用したソフトウェア開発の現場で、セッションが長引いた際の精度の低下や指示忘れを防ぎ、生産性を維持するための実用的なノウハウです。",
-      "source": "Zenn (AIトピック)",
-      "url": "https://zenn.dev/takumimacaron/articles/ai-coding-lightweight-handoff-template",
-      "published_at": "2026-12-31T18:59:01+09:00"
+      "why_it_matters": "AIが単なる文書作成やコード生成を超え、高度な科学的仮説の検証や学術研究のブレイクスルーを支援するパートナーになりつつあることを示しています。",
+      "source": "Google News (生成AI・最新AI)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ON05PSzF3Uk1XUEtXQlpaZVAyVm1xLWFIT0dUY2lKOHVFM0VIMEswbURtQTRHb3ZaaU0zSXFRZ0R5a0QzOUFkaDNRdWJCaWQyTWc?oc=5",
+      "published_at": "2027-01-01T16:16:00+09:00"
     },
     {
-      "id": "20270101-06",
-      "title": "物理空間を理解する富士通の「フィジカルAI」戦略",
+      "id": "20270102-05",
+      "title": "2027年を「AI実装元年」に――実務上の課題を乗り越えるための変革のポイント",
       "category": "ビジネス・動向",
       "importance": 2,
       "reading_seconds": 30,
       "summary_points": [
-        "AIをロボットや車両に組み込み現実世界で動かす技術への関心が急速に高まっています。",
-        "富士通が目指す、ロボットが人に応じて振る舞う空間理解の仕組みが解説されています。",
-        "あらゆる産業への展開を見据えたフィジカルAIの本質的な課題と展望に迫ります。"
+        "生成AIやエージェントが普及する中で噴出した実務上のさまざまな課題が振り返られています。",
+        "テクノロジーへの期待と懸念が交錯する中、今年企業が目指すべき方向性が議論されています。",
+        "単なるツールの導入にとどまらず、現場での本格的な価値創出に向けた分かれ道を迎えています。"
       ],
-      "why_it_matters": "ソフトウェアの枠を超えて現実世界のハードウェアや産業現場へAIが本格的に浸透していく動向を把握するうえで、見逃せない国内の先進事例です。",
+      "why_it_matters": "企業がAIを一時的なブームで終わらせず、実業務に深く定着させて成果を出すための戦略や心構えを整理する上で必読のテーマです。",
       "source": "ITmedia AI+",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
-      "published_at": "2026-12-30T08:00:00+09:00"
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+      "published_at": "2027-01-02T05:00:00+09:00"
+    },
+    {
+      "id": "20270102-06",
+      "title": "既存の大規模コードベースでも安心、AIに「壊さない修正パッチ」を作らせる設計論",
+      "category": "開発・技術",
+      "importance": 1,
+      "reading_seconds": 30,
+      "summary_points": [
+        "SVNやC++などを用いた既存の大規模システム開発でのAI活用法が解説されています。",
+        "AIエージェントに安全な修正や仕様整合レビューを委譲するための具体的なSKILL設計を紹介しています。",
+        "品質ゲートや文字コード保護など、エンタープライズ特有の制約に対応する実践的な内容です。"
+      ],
+      "why_it_matters": "レガシーなシステムや大規模な既存コードを抱える現場において、AIエージェントを安全かつ実用的に組み込むための具体的なヒントが得られます。",
+      "source": "Zenn (AIトピック)",
+      "url": "https://zenn.dev/bean_circle_eng/articles/76c4b32131c6cd",
+      "published_at": "2027-01-01T21:38:49+09:00"
     }
   ]
 }
